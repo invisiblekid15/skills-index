@@ -1,0 +1,362 @@
+{
+ "categories": [
+  {
+   "slug": "ai-agents-automation",
+   "name": "AI agents & automation",
+   "group": "AI & Code",
+   "claims_only": false
+  },
+  {
+   "slug": "ai-models-llm-tools",
+   "name": "AI models & LLM tools",
+   "group": "AI & Code",
+   "claims_only": false
+  },
+  {
+   "slug": "coding-engineering",
+   "name": "Coding & engineering",
+   "group": "AI & Code",
+   "claims_only": false
+  },
+  {
+   "slug": "data-analytics",
+   "name": "Data & analytics",
+   "group": "AI & Code",
+   "claims_only": false
+  },
+  {
+   "slug": "security-privacy",
+   "name": "Security & privacy",
+   "group": "AI & Code",
+   "claims_only": false
+  },
+  {
+   "slug": "video-production",
+   "name": "Video production",
+   "group": "Media Production",
+   "claims_only": false
+  },
+  {
+   "slug": "motion-graphics-animation",
+   "name": "Motion graphics & animation",
+   "group": "Media Production",
+   "claims_only": false
+  },
+  {
+   "slug": "audio-production",
+   "name": "Audio production",
+   "group": "Media Production",
+   "claims_only": false
+  },
+  {
+   "slug": "music-production",
+   "name": "Music production",
+   "group": "Media Production",
+   "claims_only": false
+  },
+  {
+   "slug": "sound-engineering-design",
+   "name": "Sound engineering & design",
+   "group": "Media Production",
+   "claims_only": false
+  },
+  {
+   "slug": "3d-modelling",
+   "name": "3D & modelling",
+   "group": "Media Production",
+   "claims_only": false
+  },
+  {
+   "slug": "photography-image-editing",
+   "name": "Photography & image editing",
+   "group": "Media Production",
+   "claims_only": false
+  },
+  {
+   "slug": "film-making-storytelling",
+   "name": "Film-making & storytelling",
+   "group": "Media Production",
+   "claims_only": false
+  },
+  {
+   "slug": "graphic-brand-design",
+   "name": "Image, graphic & brand design",
+   "group": "Design",
+   "claims_only": false
+  },
+  {
+   "slug": "web-app-design",
+   "name": "Web & app design",
+   "group": "Design",
+   "claims_only": false
+  },
+  {
+   "slug": "game-dev",
+   "name": "Game dev",
+   "group": "Design",
+   "claims_only": false
+  },
+  {
+   "slug": "interior-architecture",
+   "name": "Interior design & architecture",
+   "group": "Design",
+   "claims_only": false
+  },
+  {
+   "slug": "marketing-growth",
+   "name": "Marketing & growth",
+   "group": "Business & Growth",
+   "claims_only": false
+  },
+  {
+   "slug": "content-creator-economy",
+   "name": "Content creation & creator economy",
+   "group": "Business & Growth",
+   "claims_only": false
+  },
+  {
+   "slug": "sales-outreach",
+   "name": "Sales & outreach",
+   "group": "Business & Growth",
+   "claims_only": false
+  },
+  {
+   "slug": "product-startups",
+   "name": "Product & startups",
+   "group": "Business & Growth",
+   "claims_only": false
+  },
+  {
+   "slug": "writing-copywriting",
+   "name": "Writing & copywriting",
+   "group": "Business & Growth",
+   "claims_only": false
+  },
+  {
+   "slug": "freelancing-remote-work",
+   "name": "Freelancing & remote work",
+   "group": "Business & Growth",
+   "claims_only": false
+  },
+  {
+   "slug": "public-speaking-communication",
+   "name": "Public speaking & communication",
+   "group": "Business & Growth",
+   "claims_only": false
+  },
+  {
+   "slug": "small-business-operations",
+   "name": "Small business operations",
+   "group": "Business & Growth",
+   "claims_only": false
+  },
+  {
+   "slug": "productivity-utilities",
+   "name": "Productivity & utilities",
+   "group": "Business & Growth",
+   "claims_only": false
+  },
+  {
+   "slug": "finance-investing",
+   "name": "Finance & investing",
+   "group": "Money & Law",
+   "claims_only": true
+  },
+  {
+   "slug": "law",
+   "name": "Law",
+   "group": "Money & Law",
+   "claims_only": true
+  },
+  {
+   "slug": "tax-gst-government",
+   "name": "Indian tax, GST & government services",
+   "group": "Money & Law",
+   "claims_only": true
+  },
+  {
+   "slug": "crypto-web3",
+   "name": "Crypto & web3",
+   "group": "Money & Law",
+   "claims_only": true
+  },
+  {
+   "slug": "real-estate",
+   "name": "Real estate & property",
+   "group": "Money & Law",
+   "claims_only": false
+  },
+  {
+   "slug": "health-medical",
+   "name": "Health & medical",
+   "group": "Health & Body",
+   "claims_only": true
+  },
+  {
+   "slug": "fitness-nutrition",
+   "name": "Fitness & nutrition",
+   "group": "Health & Body",
+   "claims_only": false
+  },
+  {
+   "slug": "mental-health-habits",
+   "name": "Mental health & habits",
+   "group": "Health & Body",
+   "claims_only": true
+  },
+  {
+   "slug": "cooking-food",
+   "name": "Cooking & food",
+   "group": "Home & Life",
+   "claims_only": false
+  },
+  {
+   "slug": "travel",
+   "name": "Travel",
+   "group": "Home & Life",
+   "claims_only": false
+  },
+  {
+   "slug": "diy-home-repair",
+   "name": "DIY & home repair",
+   "group": "Home & Life",
+   "claims_only": false
+  },
+  {
+   "slug": "cars-bikes-evs",
+   "name": "Cars, bikes & EVs",
+   "group": "Home & Life",
+   "claims_only": false
+  },
+  {
+   "slug": "home-automation",
+   "name": "Home automation & smart home",
+   "group": "Home & Life",
+   "claims_only": false
+  },
+  {
+   "slug": "fashion-grooming",
+   "name": "Fashion, grooming & style",
+   "group": "Home & Life",
+   "claims_only": false
+  },
+  {
+   "slug": "parenting-relationships",
+   "name": "Parenting & relationships",
+   "group": "Home & Life",
+   "claims_only": false
+  },
+  {
+   "slug": "gardening-farming",
+   "name": "Gardening & farming",
+   "group": "Home & Life",
+   "claims_only": false
+  },
+  {
+   "slug": "pets-animals",
+   "name": "Pets & animals",
+   "group": "Home & Life",
+   "claims_only": false
+  },
+  {
+   "slug": "events-wedding-planning",
+   "name": "Events & wedding planning",
+   "group": "Home & Life",
+   "claims_only": false
+  },
+  {
+   "slug": "hardware-electronics",
+   "name": "Hardware & electronics",
+   "group": "Home & Life",
+   "claims_only": false
+  },
+  {
+   "slug": "learning-careers-languages",
+   "name": "Learning, careers & languages",
+   "group": "Learning",
+   "claims_only": false
+  },
+  {
+   "slug": "exams-study",
+   "name": "Exams & study",
+   "group": "Learning",
+   "claims_only": false
+  },
+  {
+   "slug": "science-maths-explainers",
+   "name": "Science, maths & tech explainers",
+   "group": "Learning",
+   "claims_only": false
+  },
+  {
+   "slug": "history-geography-gk",
+   "name": "History, geography & general knowledge",
+   "group": "Learning",
+   "claims_only": false
+  },
+  {
+   "slug": "mindset-philosophy",
+   "name": "Mindset & philosophy",
+   "group": "Mindset & Culture",
+   "claims_only": false
+  },
+  {
+   "slug": "spirituality-indian-knowledge",
+   "name": "Spirituality & Indian knowledge",
+   "group": "Mindset & Culture",
+   "claims_only": false
+  },
+  {
+   "slug": "art-drawing",
+   "name": "Art & drawing",
+   "group": "Hobbies",
+   "claims_only": false
+  },
+  {
+   "slug": "instruments-singing",
+   "name": "Musical instruments & singing",
+   "group": "Hobbies",
+   "claims_only": false
+  },
+  {
+   "slug": "sports-athletics",
+   "name": "Sports & athletics",
+   "group": "Hobbies",
+   "claims_only": false
+  },
+  {
+   "slug": "chess-strategy-games",
+   "name": "Chess & strategy games",
+   "group": "Hobbies",
+   "claims_only": false
+  }
+ ],
+ "old_to_new": {
+  "ai-agents": "ai-agents-automation",
+  "video": "video-production",
+  "engineering": "coding-engineering",
+  "cloud": "coding-engineering",
+  "sales": "sales-outreach",
+  "marketing": "marketing-growth",
+  "product": "product-startups",
+  "web-design": "web-app-design",
+  "game-dev": "game-dev",
+  "philosophy": "mindset-philosophy",
+  "audio": "audio-production",
+  "design": "graphic-brand-design",
+  "legal": "law",
+  "music-production": "music-production",
+  "productivity": "productivity-utilities",
+  "utilities": "productivity-utilities",
+  "mac-apps": "productivity-utilities",
+  "image-ai": "graphic-brand-design",
+  "ai-models": "ai-models-llm-tools",
+  "ai-engineering": "ai-models-llm-tools",
+  "design-3d": "3d-modelling",
+  "business": "small-business-operations",
+  "ai-tools": "ai-agents-automation",
+  "automation": "ai-agents-automation",
+  "motion-design": "motion-graphics-animation",
+  "other": null
+ }
+}
