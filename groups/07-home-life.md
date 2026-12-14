@@ -7,12 +7,12 @@
 
 ## Travel
 
-| Name | What it does | Licence / price | Status | Links |
-|---|---|---|---|---|
-| **Offline Translator** | Android on-device translation app with live camera translation overlay, translating text from other apps and PDF/ODT files, on-device OCR and language detection. Language packs download once and then work with no internet. | GPL-3.0; free | verified | [link](https://github.com/DavidVentura/offline-translator) |
+| Name | Stars | What it does | Licence / price | Status | Links |
+|---|---|---|---|---|---|
+| **Offline Translator** | 1,449 | Android on-device translation app with live camera translation overlay, translating text from other apps and PDF/ODT files, on-device OCR and language detection. Language packs download once and then work with no internet. | GPL-3.0; free | verified | [link](https://github.com/DavidVentura/offline-translator) |
 
 ## Home automation & smart home
 
-| Name | What it does | Licence / price | Status | Links |
-|---|---|---|---|---|
-| **Clean Your TV** | Android app that debloats Android TV / Google TV over Wi-Fi via ADB without root and installs an Apple TV-style lightweight home screen. Disables apps with pm disable-user rather than uninstalling, so they can be restored. | GitHub lists licence as 'Other' (reel claims MIT); check before reuse | verified | — |
+| Name | Stars | What it does | Licence / price | Status | Links |
+|---|---|---|---|---|---|
+| **Clean Your TV** | — | Android app that debloats Android TV / Google TV over Wi-Fi via ADB without root and installs an Apple TV-style lightweight home screen. Disables apps with pm disable-user rather than uninstalling, so they can be restored. | GitHub lists licence as 'Other' (reel claims MIT); check before reuse | verified | — |

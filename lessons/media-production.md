@@ -5,9 +5,9 @@
 
 ## Video production
 
+- **AI Hindi explainer reel pipeline**: Claimed pipeline for a fully AI-made Hindi explainer: scenes designed in HyperFrames, Hindi voiceover from ElevenLabs, and a 2D character that lip-moves to the voice. ([link](https://github.com/heygen-com/hyperframes) [reel](https://www.instagram.com/reel/DfFWq-vgnMc/))
 - **5-skill Claude stack for faceless YouTube channels**: Reel stack: yt-script (script and hook score), Humanizer (strips AI-writing tells), Animated Shorts (story to 3D cartoon), Claude YouTube (title, SEO, thumbnail) and HyperFrames (HTML to video). Only Humanizer and Claude YouTube were tentatively matched to repos; install links were DM-only. ([link](https://github.com/blader/humanizer) [link2](https://github.com/AgriciDaniel/claude-youtube))
 - **7-step professional video editing sequence**: Seven-step editing order: ratio selection, cuts, colour grading, text and animation, B-rolls, sound effects, then music and export. Creator claims it makes simple edits look professional.
-- **AI Hindi explainer reel pipeline**: Claimed pipeline for a fully AI-made Hindi explainer: scenes designed in HyperFrames, Hindi voiceover from ElevenLabs, and a 2D character that lip-moves to the voice. ([link](https://github.com/heygen-com/hyperframes) [reel](https://www.instagram.com/reel/DfFWq-vgnMc/))
 - **AI video character consistency with a character sheet**: Technique: have ChatGPT build a character sheet from a photo, then in Google Flow upload the source scene video plus the sheet and ask it to replace the character. ([link](https://labs.google/flow))
 - **CapCut Beginner to Pro series (creator_lucky1)**: Telugu CapCut editing series with episodes on a text reveal effect and an easy underwater effect. Only episode titles were captured, not the steps.
 - **CapCut camera tracking to attach text to an object**: CapCut camera tracking can make text appear attached to an object in a video. Part 6 of 10 of a Telugu CapCut editing tutorial series; only the caption was available, so the steps were not captured.
