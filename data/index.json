@@ -15100,5 +15100,2644 @@
    "Orchestrator is a software-dev PM, UX, dev/QA, integration workflow"
   ],
   "date": "2026-11-07T00:00:00+00:00"
+ },
+ {
+  "doc_id": "9f30997a-581b-458a-9a39-3abd1d4385ce",
+  "kind": "tool",
+  "name": "taste-skill (Leonxlnx/taste-skill)",
+  "urls": [
+   "https://github.com/Leonxlnx/taste-skill"
+  ],
+  "summary": "Free Claude skill for web design that directs art style and checks the result in a browser. Shown in a list of six free design skills.",
+  "license_price": "MIT (GitHub, 2026-12-13)",
+  "category": "web-app-design",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "kittycode.ai"
+  ],
+  "source_reels": [
+   "Dfj0xQAsaEf"
+  ],
+  "facts": [
+   "GitHub API 2026-12-13: 128,738 stars, MIT, pushed 2026-12-13.",
+   "The reel's \"247 curated sites\" figure is not stated in the README (unverified)."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "f6262f8a-904e-493d-8e90-b6fe29edb714",
+  "kind": "tool",
+  "name": "file-naming-convention skill (Rachael Quisel)",
+  "urls": [
+   "https://github.com/RachaelQuisel/skills-library/tree/main/file-naming-convention"
+  ],
+  "summary": "Claude plugin that renames saved client documents to CLIENT-Type-YYYY-MM-DD[-topic][-vn], fixes vague names such as notes.md and leaves code and config files alone.",
+  "license_price": "No licence file detected; 0 stars (2026-12-13)",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "plugins_for_claude"
+  ],
+  "source_reels": [
+   "DgTu31jP8LE"
+  ],
+  "facts": [
+   "SKILL.md version 1.4.8 in github.com/RachaelQuisel/skills-library matches the reel, including the code/script/config exclusions (checked 2026-12-13).",
+   "Reel had no audio; the caption was the source."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "3f9e1822-9b0a-4814-99af-d6235ba3044e",
+  "kind": "tool",
+  "name": "Memos (usememos/memos)",
+  "urls": [
+   "https://github.com/usememos/memos",
+   "https://usememos.com/docs"
+  ],
+  "summary": "Open-source, self-hosted note-taking app with a chronological timeline. Runs from Docker, Docker Compose, Kubernetes or a binary, and keeps data in one folder.",
+  "license_price": "MIT; free to self-host",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "DgPdh4Wpl1N"
+  ],
+  "facts": [
+   "Checked against the official repo 2026-12-13: 65,064 stars, Go, pushed 2026-12-12, release 26.11.3.",
+   "Docs list an official web clipper for Chrome and Firefox.",
+   "Install was not tested."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "d4443adf-f2dd-4e44-8af5-9fb1478391e8",
+  "kind": "tool",
+  "name": "Claude Code mods",
+  "urls": [
+   "https://code.claude.com/docs/en/plugins/mods/overview"
+  ],
+  "summary": "Claude Code feature: a mod is a JavaScript/TypeScript plugin that reacts to events and changes the Claude Code interface. Used in the reel to install three add-ons.",
+  "license_price": "Part of Claude Code",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "ai_coding_agents"
+  ],
+  "source_reels": [
+   "DeOQ68fge--"
+  ],
+  "facts": [
+   "Described in the official docs page (checked 2026-12-13).",
+   "Reel claim of \"more than a thousand mods\" could not be verified from primary sources."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "5189e6fb-8be9-4d4b-bae3-3ffcbaef399c",
+  "kind": "tool",
+  "name": "Token Weather (Claude Code mod)",
+  "urls": [
+   "https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods/token-weather"
+  ],
+  "summary": "Claude Code mod from Anthropic that shows a context-usage band. Lives in the anthropics/claude-code-playground repo.",
+  "license_price": "Not stated in review",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "ai_coding_agents"
+  ],
+  "source_reels": [
+   "DeOQ68fge--"
+  ],
+  "facts": [
+   "Existence in the repo verified 2026-12-13; not installed or tested."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "3d143e93-4f73-450d-a9ed-4adeee19ea71",
+  "kind": "tool",
+  "name": "Image View (jarrodwatts/claude-image-view)",
+  "urls": [
+   "https://github.com/jarrodwatts/claude-image-view"
+  ],
+  "summary": "Claude Code mod that shows thumbnails of pasted images.",
+  "license_price": "MIT; 306 stars (2026-12-13)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "ai_coding_agents"
+  ],
+  "source_reels": [
+   "DeOQ68fge--"
+  ],
+  "facts": [
+   "Existence and author verified 2026-12-13; behaviour not installed or tested."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "4930d00c-36b1-419d-a84c-f504aa36f7ba",
+  "kind": "tool",
+  "name": "Mission Control (hamzafer/claude-code-mods)",
+  "urls": [
+   "https://github.com/hamzafer/claude-code-mods"
+  ],
+  "summary": "Claude Code mod showing live agent, subagent and tool-call activity and a file map.",
+  "license_price": "MIT; 555 stars, pushed 2026-12-10",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "ai_coding_agents"
+  ],
+  "source_reels": [
+   "DeOQ68fge--"
+  ],
+  "facts": [
+   "Existence and author verified 2026-12-13; behaviour not installed or tested."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "f9092573-5763-43d5-95a6-e030ca7cf91e",
+  "kind": "tool",
+  "name": "Blender Lab MCP (official Blender add-on)",
+  "urls": [
+   "https://projects.blender.org/lab/blender_mcp",
+   "https://github.com/ahujasid/mcp-for-blender"
+  ],
+  "summary": "Official Blender Lab MCP add-on that lets an AI build Blender scenes from plain-English prompts by running code in Blender. The reel contrasts it with the community MCP for Blender (ahujasid).",
+  "license_price": "GPL-3.0-or-later; needs Blender 5.1+",
+  "category": "3d-modelling",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "openbit_"
+  ],
+  "source_reels": [
+   "Dg1F27mme5o"
+  ],
+  "facts": [
+   "Manifest on projects.blender.org (checked 2026-12-13): maintainer Blender Lab, blender_version_min 5.1.0, network permission, 43 stars.",
+   "The AI executes code in Blender; the community plugin sends anonymous usage data by default (per caption).",
+   "Community repo had 38,619 stars, GPL-3.0, pushed 2026-12-08."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "31fe872b-ec55-42ef-8ce3-5a2260a8602b",
+  "kind": "unidentified",
+  "name": "Skill Maintenance plugin (Rachael Quisel, name unconfirmed)",
+  "urls": [
+   "https://github.com/RachaelQuisel/skills-library/blob/main/.claude-plugin/marketplace.json"
+  ],
+  "summary": "Caption-only announcement of a plugin said to keep agent skills tested and report what works and what needs fixing. No plugin with this name was found; identity not confirmed.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "plugins_for_claude"
+  ],
+  "source_reels": [
+   "DeYfURljy-F",
+   "DgTu31jP8LE"
+  ],
+  "facts": [
+   "Her skills-library marketplace lists 27 plugins, none named Skill Maintenance (2026-12-13).",
+   "Closest candidate is skillkeeper, but the name differs, so no capability is recorded."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "8b9fb498-9fd6-48b7-80bd-9d82b4ca8e4c",
+  "kind": "tool",
+  "name": "Automation Message Writer (Rachael Quisel)",
+  "urls": [
+   "https://github.com/RachaelQuisel/skills-library/tree/main/automation-message-writer"
+  ],
+  "summary": "Claude skill that writes clear, plain-language messages explaining the result of an automation to the people who use it.",
+  "license_price": "Not stated in review",
+  "category": "writing-copywriting",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "plugins_for_claude"
+  ],
+  "source_reels": [
+   "DeMyML8j1OE"
+  ],
+  "facts": [
+   "README, SKILL.md and agents/openai.yaml exist in the repo (checked 2026-12-13).",
+   "Reel had no audio; capability was not demonstrated."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "a5847752-5bf9-4429-91cb-9a4ab6bbf29d",
+  "kind": "tool",
+  "name": "Danish Exams (danish-exams.bhanuchaddha.com)",
+  "urls": [
+   "https://danish-exams.bhanuchaddha.com/"
+  ],
+  "summary": "Free personal web app for practising the Danish citizenship and permanent-residence exams: AI Q&A, spaced repetition, past papers and daily news; installable on a phone.",
+  "license_price": "Free per the reel",
+  "category": "learning-careers-languages",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "ai_coding_agents"
+  ],
+  "source_reels": [
+   "DS5F6najN5Z"
+  ],
+  "facts": [
+   "Site is live with sign-in and add-to-home-screen prompt (checked 2026-12-13).",
+   "No public repository found, so the build is unverified.",
+   "Made by a Copenhagen-based AI engineer; a Denmark-specific study aid."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "6e01b9ed-6d53-4a80-978d-18d0408d7cd7",
+  "kind": "tool",
+  "name": "ApkStart (RoutineMiku/apkstart)",
+  "urls": [
+   "https://github.com/RoutineMiku/apkstart"
+  ],
+  "summary": "Open-source Windows tool that installs an Android APK on double-click as a normal desktop app with its own icon and window, using Google's Android Emulator and an Android 14 image.",
+  "license_price": "MIT; 12,208 stars (2026-12-13)",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "openbit_"
+  ],
+  "source_reels": [
+   "DglpLliDJIv"
+  ],
+  "facts": [
+   "Windows 10/11 x64; first run downloads adb, the emulator and a ~1.1GB image.",
+   "README says early-stage with a Chinese-first UI (English in Settings); installer not code-signed."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "e6103b14-f708-45b7-98c9-727b08f1fe7d",
+  "kind": "tool",
+  "name": "WeVisOne-VL (Tencent/WeVisOne-VL)",
+  "urls": [
+   "https://github.com/Tencent/WeVisOne-VL"
+  ],
+  "summary": "Vision-language model from Tencent's WeChat Vision team that finds, counts, points at, reads text from and cuts out objects named in a text prompt. 2B and 4B weights.",
+  "license_price": "Apache-2.0; 1,403 stars (2026-12-13)",
+  "category": "photography-image-editing",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "openbit_"
+  ],
+  "source_reels": [
+   "Df53pdljbT_"
+  ],
+  "facts": [
+   "Checked against the official repo 2026-12-13.",
+   "The reel's \"45 holes\" counting example and ~2.9GB model size were not measured."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "ae258047-d4a6-421b-af67-af601368cbd2",
+  "kind": "tool",
+  "name": "ComfyUI WeVisOne-VL Detect node",
+  "urls": [
+   "https://docs.comfy.org/tutorials/utility/wevisone-vl",
+   "https://huggingface.co/Comfy-Org/WeVisOne-VL"
+  ],
+  "summary": "ComfyUI node that runs WeVisOne-VL for text-prompted cut-outs and detection. Needs ComfyUI 0.45.0 or newer.",
+  "license_price": "See WeVisOne-VL (Apache-2.0)",
+  "category": "photography-image-editing",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "openbit_"
+  ],
+  "source_reels": [
+   "Df53pdljbT_"
+  ],
+  "facts": [
+   "ComfyUI docs confirm the node, support added in PR #17632, weights repackaged as Comfy-Org/WeVisOne-VL (checked 2026-12-13)."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "b713c66d-35f4-4e91-a277-8b7e63a03aee",
+  "kind": "tool",
+  "name": "Skill & Plugin Namer (Rachael Quisel)",
+  "urls": [
+   "https://github.com/RachaelQuisel/skills-library/tree/main/skill-and-plugin-namer",
+   "https://agent-plugins.directory/rachaelquisel/skill-and-plugin-namer"
+  ],
+  "summary": "Claude skill/plugin that interviews the author and produces a name, tagline and listing copy for a new skill or plugin.",
+  "license_price": "Not stated in review",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "plugins_for_claude"
+  ],
+  "source_reels": [
+   "DeYICn7k3_-"
+  ],
+  "facts": [
+   "SKILL.md, README and references/listing-formula.md exist in the repo; also listed in a plugin directory (checked 2026-12-13).",
+   "Reel had no audio; capability not demonstrated."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "1df044e2-d1d4-4351-b4d6-f832ba668b8d",
+  "kind": "tool",
+  "name": "Gonic (sentriz/gonic)",
+  "urls": [
+   "https://github.com/sentriz/gonic"
+  ],
+  "summary": "Free, open-source music streaming server in Go that speaks the Subsonic API. Transcodes on the fly with ffmpeg, supports podcasts and last.fm/ListenBrainz scrobbling, and runs on a Raspberry Pi.",
+  "license_price": "GPL-3.0; 2,681 stars (2026-12-13)",
+  "category": "audio-production",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "DgP1bCqJhbp"
+  ],
+  "facts": [
+   "Checked against the official repo 2026-12-13; reel claims match.",
+   "Initial scan of ~50,000 tracks in about 10 minutes is the repo's figure."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "fcac956c-3e84-43da-9aa0-873b61659fb4",
+  "kind": "tool",
+  "name": "Archify (tt-a1i/archify)",
+  "urls": [
+   "https://github.com/tt-a1i/archify",
+   "https://archify.si/"
+  ],
+  "summary": "Open-source skill/agent tool that turns an idea, plan or real repository into interactive HTML diagrams, one-page answers, architecture diagnosis and video walkthroughs. Works with Claude Code, Codex, Cursor and others.",
+  "license_price": "Apache-2.0; 109,080 stars (2026-12-13)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "Dgwavfspsz_"
+  ],
+  "facts": [
+   "Official README v3.3.5 lists 10 diagram types (checked 2026-12-13).",
+   "Reel's one-minute repo mapping is a creator speed claim."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "f63d57d4-fd03-45d0-af6e-a2c561fd3f11",
+  "kind": "tool",
+  "name": "Seed Audio 1.5 (ByteDance)",
+  "urls": [
+   "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+   "https://www.capcut.com/tools/seed-audio-1-5"
+  ],
+  "summary": "ByteDance audio-creation model that generates up to 6 minutes of audio from text, audio or video references and separates voices, effects and ambience into tracks. Available in CapCut Web outside the US.",
+  "license_price": "Not stated in review",
+  "category": "audio-production",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "computer___programmer"
+  ],
+  "source_reels": [
+   "DgxcgohId-v"
+  ],
+  "facts": [
+   "ByteDance Seed blog dated 2026-11-30 and the CapCut page (checked 2026-12-13).",
+   "Also lists 30+ language dubbing."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "683fca5f-cfc4-44f5-b059-5be322e815aa",
+  "kind": "tool",
+  "name": "CapCut Web",
+  "urls": [
+   "https://www.capcut.com/tools/seed-audio-1-5"
+  ],
+  "summary": "ByteDance's browser version of CapCut. In the reel it is where Seed Audio 1.5 is used to generate and mix narration, music and effects for a product advert.",
+  "license_price": "Not stated in review",
+  "category": "audio-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "computer___programmer"
+  ],
+  "source_reels": [
+   "DgxcgohId-v"
+  ],
+  "facts": [
+   "Only known here from the Seed Audio 1.5 workflow demo; not separately researched."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "d3787783-e7c9-492c-8020-1fd675fadb1e",
+  "kind": "tool",
+  "name": "ppf-contact-solver (ZOZO's Contact Solver)",
+  "urls": [
+   "https://github.com/st-tech/ppf-contact-solver",
+   "https://st-tech.github.io/ppf-contact-solver/blender_addon/getting_started/install.html"
+  ],
+  "summary": "GPU contact solver with a Blender 5.0+ add-on that simulates cloth, ropes, soft and rigid bodies and sand with no intersections. Started as a ZOZO in-house engine; optional MCP-driven AI scene building.",
+  "license_price": "Apache-2.0; 4,658 stars (2026-12-13)",
+  "category": "3d-modelling",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "openbit_"
+  ],
+  "source_reels": [
+   "DgtXjbpE13A"
+  ],
+  "facts": [
+   "Checked against the official repo 2026-12-13.",
+   "Developer says it is not yet production-ready and slow on large scenes."
+  ],
+  "date": "2026-12-13"
+ },
+ {
+  "doc_id": "b53135e1-3c88-4dec-b9e7-851eb865b8a3",
+  "kind": "tool",
+  "name": "MiroFish Offline (nikmcfly/MiroFish-Offline)",
+  "urls": [
+   "https://github.com/nikmcfly/MiroFish-Offline"
+  ],
+  "summary": "Unofficial English fork of MiroFish that uses Ollama local models and Neo4j instead of cloud APIs. AI personas discuss an uploaded idea or report on simulated social platforms and a report is generated.",
+  "license_price": "AGPL-3.0; 2,808 stars (2026-12-14)",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "build.digest"
+  ],
+  "source_reels": [
+   "DgCCIY2i1Yb"
+  ],
+  "facts": [
+   "GitHub API 2026-12-14: last push 2026-03-24.",
+   "Third-party sources say Neo4j CE 5.15 replaces Zep Cloud; larger models need a lot of VRAM (unverified).",
+   "Simulations are not predictions; it is a fork of upstream MiroFish (666ghj)."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "76cc3f49-f025-4fda-9458-86cab4935828",
+  "kind": "tool",
+  "name": "ChainGPT (chaingpt.org)",
+  "urls": [
+   "https://docs.chaingpt.org/"
+  ],
+  "summary": "AI suite for crypto: chatbot, smart-contract generator and auditor, NFT generator, trading assistant and news feed, tied to the CGPT token. Creator's claim, not verified, not advice.",
+  "license_price": "Limited free tier; some tools paid in CGPT (pricing varies by source, unverified)",
+  "category": "crypto-web3",
+  "verification": "claim",
+  "claims_only": true,
+  "source_creators": [
+   "notionai_hub"
+  ],
+  "source_reels": [
+   "DM2uYRJqLKT"
+  ],
+  "facts": [
+   "Confirmed to exist via official docs and third-party explainers; feature claims such as 30-60 second NFT deployment are the creator's.",
+   "Reel is from Aug 2025 so features may have changed; AI auditing does not replace professional audits."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "04834a8e-6af0-4a61-b2f1-ffc7673f2ce4",
+  "kind": "tool",
+  "name": "Unsloth (unslothai/unsloth)",
+  "urls": [
+   "https://github.com/unslothai/unsloth"
+  ],
+  "summary": "Open-source tool to run and train LLMs and diffusion models locally on Windows, macOS and Linux (GGUF, MLX supported).",
+  "license_price": "Apache-2.0 per GitHub; 83,934 stars (2026-12-14)",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "DgpRhORSRrk"
+  ],
+  "facts": [
+   "The \"70% less VRAM\" figure is the project's/creator's claim, not verified."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "e69a136b-ce20-4848-a5b2-2cb4bdcf321e",
+  "kind": "tool",
+  "name": "Magnitude (magnitudedev/magnitude)",
+  "urls": [
+   "https://github.com/magnitudedev/magnitude"
+  ],
+  "summary": "Open-source inference engine that spreads large mixture-of-experts models across GPU, RAM and SSD, prefetching experts from SSD, so big models run on ordinary PCs and Macs.",
+  "license_price": "Apache-2.0; 19,292 stars (2026-12-14)",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "DgucXhmygcF"
+  ],
+  "facts": [
+   "Press reports (TechRadar, The Neuron) of 41 tok/s with a 66 GB Qwen on a 24 GB RTX 3090 are not independently verified.",
+   "\"No token costs\" holds only for local inference.",
+   "A similarly named repo (magnitude-local-llm/magnitude) is not the official one."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "70b9f439-526b-415a-806c-2d8a7a327fd5",
+  "kind": "tool",
+  "name": "public-apis (public-apis/public-apis)",
+  "urls": [
+   "https://github.com/public-apis/public-apis"
+  ],
+  "summary": "Curated list of free public APIs across many categories, with auth requirements. A directory, not a hosted service.",
+  "license_price": "MIT; 504,744 stars (2026-12-14)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "build.digest"
+  ],
+  "source_reels": [
+   "DfJw2jsOh1U"
+  ],
+  "facts": [
+   "Availability of individual APIs on the list was not checked."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "b1271a71-8dd1-436d-b060-98b007af7d42",
+  "kind": "tool",
+  "name": "Roll: AI for Video (roll.ai)",
+  "urls": [
+   "https://www.roll.ai/",
+   "https://apps.apple.com/app/id1615909124"
+  ],
+  "summary": "iPhone app that records wide and close-up multi-camera shots from one phone, uses generative AI to rebuild the scene for virtual camera moves, then auto-edits.",
+  "license_price": "Pricing not verified",
+  "category": "video-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "notionai_hub"
+  ],
+  "source_reels": [
+   "DMiBpAlqoGx"
+  ],
+  "facts": [
+   "Existence confirmed via App Store page and 2023 launch coverage (TechCrunch, PetaPixel); current features and pricing not verified.",
+   "Reel caption spells it \"Role ai\"."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "754c6bcc-b268-4f0c-b61c-47bb7827a19c",
+  "kind": "unidentified",
+  "name": "Flare AI (product photoshoot tool, name unverified)",
+  "urls": [],
+  "summary": "Reel says \"Flare AI\" turns a product photo plus a scene description into professional product photoshoots. No product with this name was found; Flair AI is only a similar-sounding guess.",
+  "license_price": "",
+  "category": "photography-image-editing",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "notionai_hub"
+  ],
+  "source_reels": [
+   "DMugnoeKob0"
+  ],
+  "facts": [
+   "Ends with a \"free blueprint to make money with AI\" lead-gen pitch."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "ec508859-0e9c-4510-b33f-f82930bf757e",
+  "kind": "tool",
+  "name": "Viseron (roflcoopter/viseron)",
+  "urls": [
+   "https://github.com/roflcoopter/viseron"
+  ],
+  "summary": "Self-hosted, local-only network video recorder with AI object detection, face recognition and licence-plate recognition for RTSP cameras. Installed via Docker.",
+  "license_price": "MIT; 3,753 stars (2026-12-14)",
+  "category": "home-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "DgWnYEmJzDW"
+  ],
+  "facts": [
+   "Checked against GitHub 2026-12-14; active development."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "ccd974a6-9f6f-4d36-8992-408c4680c8bc",
+  "kind": "tool",
+  "name": "wacrm (ArnasDon/wacrm)",
+  "urls": [
+   "https://github.com/ArnasDon/wacrm"
+  ],
+  "summary": "Self-hostable WhatsApp CRM template: shared inbox, kanban pipelines, broadcasts with approved templates, automations and an AI reply assistant using your own OpenAI or Anthropic key. Built on Next.js, Supabase and the Meta Cloud API.",
+  "license_price": "MIT; 4,737 stars (2026-12-14)",
+  "category": "small-business-operations",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "DgrR4ejyOjO"
+  ],
+  "facts": [
+   "Needs Meta WhatsApp Business credentials and a Supabase project.",
+   "A third-party scanner flagged a Next.js advisory; check dependency versions before deploying.",
+   "Several similarly named forks exist; the match rests on the stack and feature list."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "8bf2bd7e-8536-4965-ba11-8c2f0a4485cd",
+  "kind": "tool",
+  "name": "PocketBase (pocketbase/pocketbase)",
+  "urls": [
+   "https://github.com/pocketbase/pocketbase"
+  ],
+  "summary": "Open-source backend in a single Go binary: embedded SQLite, admin dashboard, realtime subscriptions, auth and file storage. Usable standalone or as a Go framework.",
+  "license_price": "MIT; 61,533 stars (2026-12-14)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "DgXX1HNpypt"
+  ],
+  "facts": [
+   "The GitHub repo was archived by its owner on 2026-10-26 and is read-only; the README says the project moved (move target not checked). The reel does not mention this.",
+   "Still pre-1.0 with no backward-compatibility guarantee."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "bbcaa018-873f-4a56-b315-68897a571c40",
+  "kind": "tool",
+  "name": "FaceFusion (facefusion/facefusion)",
+  "urls": [
+   "https://github.com/facefusion/facefusion",
+   "https://docs.facefusion.io/installation"
+  ],
+  "summary": "Open-source tool that swaps faces in images and video locally, with face-enhancement options, so photos are not uploaded to web services.",
+  "license_price": "OpenRAIL-AS licence (use restrictions; GitHub shows NOASSERTION); 31,114 stars (2026-12-14)",
+  "category": "video-production",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "build.digest"
+  ],
+  "source_reels": [
+   "Df7F7ySu_KC"
+  ],
+  "facts": [
+   "Install needs technical skills; Windows and macOS installers offered.",
+   "Face swapping real people raises consent and deepfake concerns; not legal advice."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "b54576a6-b339-43e9-b63d-4435acfe9910",
+  "kind": "tool",
+  "name": "Meetily (Zackriya-Solutions/meetily)",
+  "urls": [
+   "https://github.com/Zackriya-Solutions/meetily",
+   "https://meetily.ai"
+  ],
+  "summary": "Open-source, locally run meeting recorder and transcriber with speaker identification and AI summaries, pitched as a private alternative to Otter and Fireflies. No meeting bot.",
+  "license_price": "MIT; 33,489 stars (2026-12-14)",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "build.digest"
+  ],
+  "source_reels": [
+   "DfTt_nLCRCm"
+  ],
+  "facts": [
+   "Summary quality with local models was not tested.",
+   "README badge lists macOS and Windows while the repo description also mentions Linux."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "05c440c6-1b7f-4c6b-85b4-08c5f86332e2",
+  "kind": "unidentified",
+  "name": "Motion Tools 2 (After Effects plugin, vendor not named)",
+  "urls": [],
+  "summary": "Paid After Effects plugin used in a logo-reveal tutorial for quick anchor and easing tools. The reel does not name the vendor and no product called Motion Tools 2 was confirmed.",
+  "license_price": "",
+  "category": "motion-graphics-animation",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "motiongraphics.agency"
+  ],
+  "source_reels": [
+   "CmOvX-AolMd"
+  ],
+  "facts": [
+   "Search found aescripts Motion Tools Pro and a free Motion Tools Classic, but neither is attributed to the reel."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "da0c8f55-abd4-426f-82d9-3a4f3fddfb36",
+  "kind": "tool",
+  "name": "vidIQ (vidiq.com)",
+  "urls": [
+   "https://vidiq.com/plans/"
+  ],
+  "summary": "YouTube helper for scripts, titles and keywords. Listed in a reel on free tools for an AI-made YouTube channel.",
+  "license_price": "Free plan $0 with 150 AI credits/month; paid Boost $19/mo and MAX $49/mo (US list, 2026-12-14)",
+  "category": "content-creator-economy",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "notionai_hub"
+  ],
+  "source_reels": [
+   "DMiAl1rKYEI"
+  ],
+  "facts": [
+   "Prices read from the vendor plans page."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "e6c0629a-4c87-4d36-85c8-1da8e2042631",
+  "kind": "tool",
+  "name": "Adobe Express: Animate from audio",
+  "urls": [
+   "https://helpx.adobe.com/express/using/how-to-animate-from-audio.html"
+  ],
+  "summary": "Adobe Express feature that animates a character from an audio recording (cartoon from voice).",
+  "license_price": "Free, up to 2 minutes of audio (Adobe help page, 2026-12-14)",
+  "category": "content-creator-economy",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "notionai_hub"
+  ],
+  "source_reels": [
+   "DMiAl1rKYEI"
+  ],
+  "facts": [],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "bf0e9f47-fde3-432d-9302-c4f2423462d4",
+  "kind": "tool",
+  "name": "Bing Image Creator (Image Creator from Designer)",
+  "urls": [
+   "https://www.microsoft.com/en-us/bing/features/bing-image-creator"
+  ],
+  "summary": "Microsoft text-to-image tool, now called Image Creator from Designer; used for thumbnails in the reel.",
+  "license_price": "Free with a Microsoft account (15 fast creations a day per Microsoft); commercial-use terms not confirmed",
+  "category": "content-creator-economy",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "notionai_hub"
+  ],
+  "source_reels": [
+   "DMiAl1rKYEI"
+  ],
+  "facts": [
+   "The reel says only \"Bing\"; mapping to Image Creator is an inference."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "e386cb2e-fe2f-45eb-921b-9f9d687177cf",
+  "kind": "tool",
+  "name": "Pexels (free stock video)",
+  "urls": [
+   "https://pexels.com/terms-of-service"
+  ],
+  "summary": "Free stock photo and video site.",
+  "license_price": "Free commercial use without attribution (per its licence)",
+  "category": "content-creator-economy",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "notionai_hub"
+  ],
+  "source_reels": [
+   "DMiAl1rKYEI"
+  ],
+  "facts": [],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "20ac1831-3fa2-4712-9986-ae405ebdfb2a",
+  "kind": "tool",
+  "name": "Pixabay (free music and sound effects)",
+  "urls": [
+   "https://pixabay.com/service/faq/"
+  ],
+  "summary": "Free stock media site used for music and sound effects.",
+  "license_price": "Content licence allows free commercial use with some restrictions; check each item",
+  "category": "content-creator-economy",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "notionai_hub"
+  ],
+  "source_reels": [
+   "DMiAl1rKYEI"
+  ],
+  "facts": [],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "afa899b0-46c2-4ee8-962a-cf9c4237c17c",
+  "kind": "tool",
+  "name": "DaVinci Resolve",
+  "urls": [
+   "https://sourceforge.net/app/davinci-resolve/"
+  ],
+  "summary": "Video editor named in the reel as an alternative to CapCut.",
+  "license_price": "Free version exists; Studio about $295 one-time (third-party sources)",
+  "category": "content-creator-economy",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "notionai_hub"
+  ],
+  "source_reels": [
+   "DMiAl1rKYEI"
+  ],
+  "facts": [],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "479a5f0e-b236-42ef-8ae0-4f189159b262",
+  "kind": "unidentified",
+  "name": "Snapsave (online YouTube downloader, exact site unconfirmed)",
+  "urls": [],
+  "summary": "Reel uses \"Snapsave\" to download a YouTube video's audio. Several unrelated sites share the name and the reel gives no domain. Downloading YouTube videos with third-party tools is against YouTube's terms; not advice.",
+  "license_price": "",
+  "category": "content-creator-economy",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "notionai_hub"
+  ],
+  "source_reels": [
+   "DNapEVHqnJM"
+  ],
+  "facts": [
+   "Part of a workflow that re-voices another creator's video, which can breach terms and copyright."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "a450984a-4446-48eb-81ae-ea8c2e19aece",
+  "kind": "tool",
+  "name": "Replicate (replicate.com)",
+  "urls": [
+   "https://blog.cloudflare.com/why-replicate-joining-cloudflare/"
+  ],
+  "summary": "AI model hosting and API platform with 50,000+ models. Used in the reel to transcribe audio with a hosted model.",
+  "license_price": "Not stated in review",
+  "category": "content-creator-economy",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "notionai_hub"
+  ],
+  "source_reels": [
+   "DNapEVHqnJM"
+  ],
+  "facts": [
+   "Cloudflare announced the acquisition on 2025-11-17; Replicate joined Cloudflare on 2025-12-01.",
+   "The reel's claim that it is \"powered by OpenAI\" is not supported."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "63f1a880-2b79-48c3-a77c-eb7dfb9a859d",
+  "kind": "tool",
+  "name": "CrossDesk (kunkundi/crossdesk)",
+  "urls": [
+   "https://github.com/kunkundi/crossdesk",
+   "https://github.com/kunkundi/crossdesk-server"
+  ],
+  "summary": "Open-source remote-desktop tool with a wall of live previews of all your machines, Direct IP connections over LAN and self-hosting. Clients for desktop, browser, mobile and terminal.",
+  "license_price": "GPL-3.0; 13,866 stars (2026-12-14)",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "Dg1vwfEpD4P"
+  ],
+  "facts": [
+   "README read, not installed or tested; project is China-based.",
+   "ID-based connections need a signalling server (self-host or the project's); only Direct IP is cloud-free.",
+   "Hosts must be secured with passwords and trusted devices."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "9c5cc500-25dc-4c8e-ae66-0928372066f6",
+  "kind": "tool",
+  "name": "AFFiNE (toeverything/AFFiNE)",
+  "urls": [
+   "https://github.com/toeverything/AFFiNE",
+   "https://docs.affine.pro/self-host-affine"
+  ],
+  "summary": "Open-source, local-first workspace combining docs, whiteboards and tables, with AI for slides and mind maps; pitched as a privacy-focused alternative to Notion.",
+  "license_price": "Mixed licence: most code MIT, backend packages under AFFiNE Enterprise Edition terms; 82,896 stars (2026-12-14)",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "Dghzfmly88J"
+  ],
+  "facts": [
+   "\"Free\" holds for the client; self-hosting the backend in production has licence terms to check."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "9877d36e-8c47-45f3-aa5f-39515fd8a538",
+  "kind": "tool",
+  "name": "OpenBot (CopilotKit/OpenBot)",
+  "urls": [
+   "https://github.com/CopilotKit/OpenBot",
+   "https://open.bot"
+  ],
+  "summary": "Self-hostable workspace for AI agents: bring your own model or agent, run on a laptop or Kubernetes, with Mac, Windows, iOS and Android apps. Built on CopilotKit and AG-UI.",
+  "license_price": "MIT; 15,744 stars (2026-12-14)",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "Dg4F3cuJfPD"
+  ],
+  "facts": [
+   "Slack and Teams links in the README point to early-access sign-ups; company sign-in and audit features are \"OpenBot for Business\" (early access).",
+   "\"Used by most of the Fortune 500\" is CopilotKit's own claim about CopilotKit, not OpenBot."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "f31c27f5-a3e6-43c1-be4d-d99d9638edef",
+  "kind": "tool",
+  "name": "Claude for Apple Watch",
+  "urls": [
+   "https://claude.com/changelog/claude-comes-to-apple-watch"
+  ],
+  "summary": "Official Claude app on Apple Watch on all plans (Free to Enterprise): start voice chats and approve actions Claude wants to take. Off by default on Enterprise until an owner enables it.",
+  "license_price": "Available on all plans incl. Free",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "claudedrop"
+  ],
+  "source_reels": [
+   "DgsHWSPgU5x"
+  ],
+  "facts": [
+   "Launch on 2026-12-01 confirmed by the official Claude changelog; watchOS 26+ and a paired iPhone per press.",
+   "Approve-actions and Enterprise-off-by-default details rest on press and the reel.",
+   "A third-party \"Rover\" watch app is not the official one."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "bc88d3ee-c6dc-4208-89fb-cbba0ffa7691",
+  "kind": "tool",
+  "name": "Meta Ads Manager automated rules",
+  "urls": [
+   "https://klientboost.com/facebook/facebook-ads-automated-rules/"
+  ],
+  "summary": "Meta Ads Manager feature that can switch off ads when cost per result gets too high and notify on changes. Reel is an agency lead-gen pitch.",
+  "license_price": "Built into Ads Manager",
+  "category": "marketing-growth",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "marketingtipswithaashray"
+  ],
+  "source_reels": [
+   "DgaVBkJzFHm"
+  ],
+  "facts": [
+   "Confirmed only by third-party guides (cropink, KlientBoost, WordStream), not Meta's own docs.",
+   "One source says cost conditions cannot turn off ads under campaign budget optimisation."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "e8cfb27b-ccd8-4271-a5cc-4f4628bf1f64",
+  "kind": "tool",
+  "name": "Meta Ads Manager change history",
+  "urls": [],
+  "summary": "Ads Manager account history shows what was changed, when and by whom. Mentioned in a reel by a creator who sells ad services.",
+  "license_price": "Built into Ads Manager",
+  "category": "marketing-growth",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "marketingtipswithaashray"
+  ],
+  "source_reels": [
+   "DgaVBkJzFHm"
+  ],
+  "facts": [
+   "Known Ads Manager feature but not confirmed by the web search done for this review."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "6fd82f6b-f66e-4d13-83bb-72a9c27f5017",
+  "kind": "tool",
+  "name": "GymMane (InlitX/GymMane)",
+  "urls": [
+   "https://github.com/InlitX/GymMane"
+  ],
+  "summary": "Free, offline, open-source Android gym log: muscle body-map session builder, rest timer, personal records, strength curves with estimated 1RM, 500+ exercises, and import from Hevy, Strong, JEFIT and FitNotes. No account, ads or internet permission (per the repo).",
+  "license_price": "GPL-3.0; 2,522 stars (2026-12-14)",
+  "category": "fitness-nutrition",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "rich_mindset_666"
+  ],
+  "source_reels": [
+   "DgkzTVkv7z_"
+  ],
+  "facts": [
+   "Derivatives must credit \"Based on GymMane by InlitX\" (per caption).",
+   "Feature list, 22 languages and \"no internet permission\" are repo/creator claims not independently checked.",
+   "Fitness information is the creator's description, not medical advice."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "78f21126-ca5b-4e9e-8301-de3eb4ceec33",
+  "kind": "tool",
+  "name": "Clipchamp (clipchamp.com)",
+  "urls": [
+   "https://clipchamp.com"
+  ],
+  "summary": "Microsoft online video editor with AI tools, screen and webcam recording and a stock library.",
+  "license_price": "Free tier exists; pricing page not read; desktop premium features tie to Microsoft 365",
+  "category": "video-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "aitools.forbusiness"
+  ],
+  "source_reels": [
+   "C5uv6sVtrSF"
+  ],
+  "facts": [
+   "Page fetched 2026-12-14; reel is a 2024 aggregator list."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "f1a06636-8da1-4a63-84e5-0e759cb23d7f",
+  "kind": "tool",
+  "name": "FlexClip (flexclip.com)",
+  "urls": [
+   "https://www.flexclip.com"
+  ],
+  "summary": "Online video editor with 6,000+ templates, AI generation from prompts or URLs, text-to-speech, auto subtitles and 4K export.",
+  "license_price": "Free plan and pricing not stated on the page",
+  "category": "video-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "aitools.forbusiness"
+  ],
+  "source_reels": [
+   "C5uv6sVtrSF"
+  ],
+  "facts": [
+   "Page fetched 2026-12-14."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "bec038f2-f89d-42c5-be85-859eb02f250c",
+  "kind": "unidentified",
+  "name": "imager.com (said to show trending videos by topic)",
+  "urls": [],
+  "summary": "Reel names a site \"imager.com\" for finding trending videos by topic. No matching site was found; the name may be misheard.",
+  "license_price": "",
+  "category": "video-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "aitools.forbusiness"
+  ],
+  "source_reels": [
+   "C5uv6sVtrSF"
+  ],
+  "facts": [
+   "Left unidentified rather than guessed."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "931f5ace-0c4b-4159-8539-efbe1df11f66",
+  "kind": "tool",
+  "name": "AssetBench Reduce Polys",
+  "urls": [
+   "https://www.assetbench.co.uk/reduce-polys"
+  ],
+  "summary": "Browser tool that reduces the polygon count of GLB, glTF, FBX and OBJ models, with presets or a custom target and a wireframe preview. Says nothing is uploaded.",
+  "license_price": "Vendor says free in browser; price and licence not verified; not open source as far as seen",
+  "category": "game-dev",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "1349assetbench"
+  ],
+  "source_reels": [
+   "DghOZFgTXTM"
+  ],
+  "facts": [
+   "Product page fetched 2026-12-14.",
+   "Keeping UVs, normals and edges is a vendor claim."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "202687c5-4c80-474c-8c37-5998892023a5",
+  "kind": "tool",
+  "name": "AssetBench Model Splitter",
+  "urls": [
+   "https://www.assetbench.co.uk"
+  ],
+  "summary": "Browser tool that splits a model into loose parts, materials or objects and exports each as its own GLB.",
+  "license_price": "Not verified",
+  "category": "game-dev",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "1349assetbench"
+  ],
+  "source_reels": [
+   "Dggsr_kTX8a"
+  ],
+  "facts": [
+   "Caption-only evidence; \"runs locally\" is a vendor claim. The tool page itself was not fetched."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "66bce6f2-396b-4374-89e7-79f8b9ecf7fb",
+  "kind": "tool",
+  "name": "AssetBench Optimise GLB",
+  "urls": [
+   "https://www.assetbench.co.uk/optimise-glb"
+  ],
+  "summary": "Browser tool for GLB optimisation: mesh decimation, Draco/Meshopt compression, KTX2 textures, LOD generation and readiness checks.",
+  "license_price": "Site meta says 3 free downloads per tool (2026-12-14); closed web service",
+  "category": "game-dev",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "1349assetbench"
+  ],
+  "source_reels": [
+   "Dgf9I7Rvo3a"
+  ],
+  "facts": [
+   "Page says it runs in the browser with nothing uploaded.",
+   "Walkthrough numbers (327,946 triangles) are vendor demo claims."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "fd0f27a6-4815-4751-bbca-ab298ee5e8ad",
+  "kind": "tool",
+  "name": "AssetBench 3D Model Viewer",
+  "urls": [
+   "https://www.assetbench.co.uk"
+  ],
+  "summary": "Browser viewer for GLB, glTF, FBX, OBJ and STL files: orbit, play animations and view the rig.",
+  "license_price": "Site meta says 3 free downloads per tool; viewer page limits not confirmed",
+  "category": "3d-modelling",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "1349assetbench"
+  ],
+  "source_reels": [
+   "DgjuAtXP0zE"
+  ],
+  "facts": [
+   "Free and no-upload claims are vendor claims."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "fa6569f8-8a98-4243-8971-cffe1aadb091",
+  "kind": "tool",
+  "name": "AutoClip (zhouxiaoka/autoclip)",
+  "urls": [
+   "https://github.com/zhouxiaoka/autoclip"
+  ],
+  "summary": "Free desktop app that cuts long videos into 9:16 clips with burned-in captions. AI picks the moments, can run offline with Ollama or LM Studio. Described as an open-source OpusClip alternative with an MCP server.",
+  "license_price": "MIT; 24,149 stars (2026-12-14)",
+  "category": "video-production",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "openbit_"
+  ],
+  "source_reels": [
+   "DgoN-ONAbZw"
+  ],
+  "facts": [
+   "Creator says about 20 minutes per 8-minute video on a laptop CPU with Qwen3 8B, telemetry on by default and an unsigned installer.",
+   "OpusClip price in the caption was not checked."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "f9022441-872d-4627-a188-1f929008857d",
+  "kind": "tool",
+  "name": "HandsOff (1Stalk/HandsOff)",
+  "urls": [
+   "https://github.com/1Stalk/HandsOff"
+  ],
+  "summary": "Small Windows 10/11 tool that adds the holding app's name and a Kill/Unlock button to the \"file is open in another program\" dialog so delete, move or rename finishes in one click.",
+  "license_price": "MIT; 77 stars (2026-12-14)",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "openbit_"
+  ],
+  "source_reels": [
+   "Dg6PhSWjSCe"
+  ],
+  "facts": [
+   "Single-developer, unsigned; Kill can lose unsaved work.",
+   "Size and \"no background process\" are caption claims; the release was not inspected."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "1614108d-e0d9-4b8f-8a0b-ff837ae3663d",
+  "kind": "tool",
+  "name": "Ucupaint (ucupumar/ucupaint)",
+  "urls": [
+   "https://github.com/ucupumar/ucupaint",
+   "https://extensions.blender.org/add-ons/ucupaint/"
+  ],
+  "summary": "Blender add-on for Photoshop-style texture layers on 3D models (paint, masks, adjustment layers, decals, height layer), working in Eevee and Cycles.",
+  "license_price": "GPL-3.0; 2,366 stars (2026-12-14)",
+  "category": "3d-modelling",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "openbit_"
+  ],
+  "source_reels": [
+   "DgyhIIeDj7O"
+  ],
+  "facts": [
+   "PSD import/export is sponsors-only (per caption).",
+   "The 300,000+ downloads figure is from the caption, not re-checked."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "76d31f5d-6a63-4683-abcd-ff0299264581",
+  "kind": "tool",
+  "name": "Game-Anything (HKUDS/Game-Anything)",
+  "urls": [
+   "https://github.com/HKUDS/Game-Anything",
+   "https://agx.cool"
+  ],
+  "summary": "Open-source project that turns a topic into a playable learning game where the rules are the lesson. 16 launch games on a browser GameHub; building your own needs a coding assistant and Node 20.10+.",
+  "license_price": "MIT; 7,270 stars (2026-12-14)",
+  "category": "game-dev",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "rich_mindset_666"
+  ],
+  "source_reels": [
+   "DguD_F_uvkA"
+  ],
+  "facts": [
+   "Not the same project as CLI-Anything or OpenGame.",
+   "Game and field counts are creator figures; not tried."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "bfa61190-aeff-4be2-84d0-cf474f25efa9",
+  "kind": "tool",
+  "name": "OpenUI (thesysdev/openui)",
+  "urls": [
+   "https://github.com/thesysdev/openui",
+   "https://www.openui.com"
+  ],
+  "summary": "Open standard for generative UI: components define what a model may generate, the model streams OpenUI Lang and a renderer mounts real UI. Runtimes for React, Vue, Svelte, Angular and more.",
+  "license_price": "MIT; 23,600 stars (2026-12-14)",
+  "category": "web-app-design",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "rich_mindset_666"
+  ],
+  "source_reels": [
+   "Dgo8Jukuodc"
+  ],
+  "facts": [
+   "Needs a coding agent and your own model key.",
+   "The \"67% fewer tokens\" figure is the README author's benchmark, not checked."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "2cef0b9b-8e34-4f41-878c-5eafb92a9462",
+  "kind": "tool",
+  "name": "DesignTaste (ethanplusai/designtaste)",
+  "urls": [
+   "https://github.com/ethanplusai/designtaste",
+   "https://designtaste.wtf"
+  ],
+  "summary": "Gallery of 274+ hand-picked websites with an MCP server and shareable moodboards, so a coding agent can see real reference sites.",
+  "license_price": "MIT; 352 stars (2026-12-14)",
+  "category": "web-app-design",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "rich_mindset_666"
+  ],
+  "source_reels": [
+   "Dgj4A_PuCZs"
+  ],
+  "facts": [
+   "The reel claims no account or API key is needed, but the live MCP endpoint on 2026-12-14 asked for a free token.",
+   "Site count is from the caption, not counted."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "dde4375f-0c49-432b-9477-e95065be948b",
+  "kind": "tool",
+  "name": "Adobe Photoshop Generative Fill",
+  "urls": [
+   "https://helpx.adobe.com/photoshop/using/generative-credits-access-and-use.html"
+  ],
+  "summary": "Photoshop text-prompt AI that extends images, swaps backgrounds or adds generated objects with matched lighting. Pitched for YouTube thumbnails.",
+  "license_price": "About 1 generative credit per generation; paid Creative Cloud Pro/Firefly plans include unlimited standard generations (Adobe help, 2026-12-14)",
+  "category": "photography-image-editing",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "aitools.forbusiness"
+  ],
+  "source_reels": [
+   "C5_LB2ItJW5"
+  ],
+  "facts": [
+   "Reel is from 2024; features and pricing have changed.",
+   "Claim that thumbnails get more clicks is the creator's, not verified."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "242ae07c-1cc6-4609-ad7e-81b470e3e68c",
+  "kind": "tool",
+  "name": "StarTree ThirdEye",
+  "urls": [
+   "https://startree.ai/docs/concepts/what-is-startree/about-startree-thirdeye"
+  ],
+  "summary": "Commercial anomaly-detection and root-cause-analysis product from StarTree for business metrics. Originated as LinkedIn's open-source ThirdEye and is no longer part of Apache Pinot.",
+  "license_price": "Commercial; pricing not stated in review",
+  "category": "product-startups",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "productmanagementbymadhumita"
+  ],
+  "source_reels": [
+   "CxrIV4Nv-9O"
+  ],
+  "facts": [
+   "Mentioned only in the creator's comment, not in the video.",
+   "StarTree docs and LinkedIn engineering blog (2019) checked 2026-12-14."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "abf8ad84-6d22-494d-8322-ad3ab7c99534",
+  "kind": "tool",
+  "name": "SketchCraft (jasonsutter87/sketchcraft)",
+  "urls": [
+   "https://github.com/jasonsutter87/sketchcraft",
+   "https://trysketchcraft.com"
+  ],
+  "summary": "Free open-source SketchUp-style 3D modeller written in Rust for houses, rooms and furniture: push/pull modelling, exact sizes, door and window library, renders and sun study. Desktop app, CLI and MCP server; Windows, Mac, Linux.",
+  "license_price": "MIT; 294 stars (2026-12-14)",
+  "category": "3d-modelling",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "openbit_"
+  ],
+  "source_reels": [
+   "Dg3qwDaEq-1"
+  ],
+  "facts": [
+   "Unsigned installers warn on first run; not affiliated with SketchUp.",
+   "Not tried."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "6d1ea7b7-3d85-42f9-b115-31bed2b74b52",
+  "kind": "tool",
+  "name": "Blueprint (Nyxera0x/blueprint)",
+  "urls": [
+   "https://github.com/Nyxera0x/blueprint"
+  ],
+  "summary": "Claude Code skill that reads a pen sketch, floor plan or reference pictures and writes a 3D house as Blender code, rendering a build-up animation. Needs Blender 4.2+, Python, ffmpeg and a paid Claude Code plan.",
+  "license_price": "MIT; 505 stars (2026-12-14)",
+  "category": "3d-modelling",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "openbit_"
+  ],
+  "source_reels": [
+   "DgqyxHJgBpl"
+  ],
+  "facts": [
+   "Example houses render without AI; new houses need Claude Code plus image-model reference pictures.",
+   "Last push 2026-11-24."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "baf0ab6f-1efc-44d9-8c49-09e22cb6bfae",
+  "kind": "tool",
+  "name": "rustyfiles (gelenmedya/rustyfiles)",
+  "urls": [
+   "https://github.com/gelenmedya/rustyfiles",
+   "https://rustyfiles.com"
+  ],
+  "summary": "Free open-source Rust file manager for Windows and macOS with tabs, dual panes, ZIPs opened like folders and quick preview. Positioned as a File Explorer alternative.",
+  "license_price": "MIT; 9,904 stars (2026-12-14)",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "openbit_"
+  ],
+  "source_reels": [
+   "Dge2AQxq4SN"
+  ],
+  "facts": [
+   "Author's speed test: 168 ms vs 1,186 ms for File Explorer on one PC; not independently checked.",
+   "Caption's star count (1.5k+) differs from GitHub; unsigned installer warns on first run."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "40c43d99-5b47-40c3-94ae-c1a8d770ae3e",
+  "kind": "tool",
+  "name": "Crawl4AI (unclecode/crawl4ai)",
+  "urls": [
+   "https://github.com/unclecode/crawl4ai"
+  ],
+  "summary": "Open-source web crawler/scraper built for AI use, with a hosted API that has a free tier of 1,000 credits a month.",
+  "license_price": "Apache-2.0; 88,983 stars (2026-12-14)",
+  "category": "sales-outreach",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "marketingtipswithaashray"
+  ],
+  "source_reels": [
+   "DfUtKqUgbT3"
+  ],
+  "facts": [
+   "Part of a 7-tool \"zero-ad client pipeline\" reel; scraping may breach site terms."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "4d898418-ad65-4630-877c-1876149d5349",
+  "kind": "tool",
+  "name": "Listmonk (knadh/listmonk)",
+  "urls": [
+   "https://github.com/knadh/listmonk"
+  ],
+  "summary": "Self-hosted newsletter and mailing-list manager shipped as a single binary.",
+  "license_price": "AGPL-3.0; 24,694 stars (2026-12-14)",
+  "category": "sales-outreach",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "marketingtipswithaashray"
+  ],
+  "source_reels": [
+   "DfUtKqUgbT3"
+  ],
+  "facts": [
+   "Cold email needs compliance with local law; not legal advice."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "172a353c-b3fe-439f-9e10-ca312925f9cf",
+  "kind": "tool",
+  "name": "Twenty CRM (twentyhq/twenty)",
+  "urls": [
+   "https://github.com/twentyhq/twenty"
+  ],
+  "summary": "Open-source alternative to Salesforce.",
+  "license_price": "Mixed licence (GitHub reports NOASSERTION); 62,237 stars (2026-12-14)",
+  "category": "sales-outreach",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "marketingtipswithaashray"
+  ],
+  "source_reels": [
+   "DfUtKqUgbT3"
+  ],
+  "facts": [],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "30cd2768-be01-48ce-8891-0e91d2ea2c5e",
+  "kind": "unidentified",
+  "name": "Google Maps Scraper (specific repo not named)",
+  "urls": [
+   "https://github.com/gosom/google-maps-scraper"
+  ],
+  "summary": "The reel lists a generic \"Google Maps Scraper\" for finding leads without naming it. gosom/google-maps-scraper (MIT) is a plausible candidate but is not confirmed. Scraping Google Maps may breach Google's terms.",
+  "license_price": "",
+  "category": "sales-outreach",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "marketingtipswithaashray"
+  ],
+  "source_reels": [
+   "DfUtKqUgbT3"
+  ],
+  "facts": [
+   "Candidate repo had 8,778 stars (2026-12-14), per review; not matched to the reel."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "99f99163-52de-4965-80bb-75e1ed20991a",
+  "kind": "tool",
+  "name": "besidee (besidee.com)",
+  "urls": [
+   "https://besidee.com"
+  ],
+  "summary": "Digital business card and link-in-bio page shared by link, QR code or NFC, with templates, analytics and one-tap contact save.",
+  "license_price": "Free to start; separate pricing page (prices not seen); NFC cards \"launching soon\"",
+  "category": "productivity-utilities",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "funntechh"
+  ],
+  "source_reels": [
+   "Dc8YHssx9GH"
+  ],
+  "facts": [
+   "Site fetched 2026-12-14; owner not named (\"Made with love in India\").",
+   "Creator claim that others charge Rs 500-1000 is unverified."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "ca078e43-39d3-4326-ad53-ceac5921dc05",
+  "kind": "tool",
+  "name": "Unity vertex snapping (hold V while moving)",
+  "urls": [
+   "https://docs.unity.com/en-us/engine/current/manual/working-with-scenes/scenes-manage-gameobjects/positioning-game-objects"
+  ],
+  "summary": "Unity editor feature: with the Move tool, hold V to snap objects by vertex. Shift+V toggles it; Shift+Ctrl/Cmd snaps to a surface.",
+  "license_price": "Built into Unity",
+  "category": "game-dev",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "unitytips"
+  ],
+  "source_reels": [
+   "BaHg15zh24w"
+  ],
+  "facts": [
+   "Checked against Unity docs 2026-12-14; docs describe it for meshes, the reel's \"2D tiling\" use is not verified.",
+   "2017 reel; the demonstration was not viewed."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "10e1b10d-9103-43f9-bd9b-157222304758",
+  "kind": "tool",
+  "name": "Line-art animation workflow: Freepik vector, Illustrator, After Effects",
+  "urls": [],
+  "summary": "2022 tutorial: take a free Freepik vector, trim it onto separate layers in Illustrator and animate it in After Effects. The transcript stops partway, so the animation steps were not heard.",
+  "license_price": "Adobe tools are paid; Freepik vector site",
+  "category": "motion-graphics-animation",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "motiongraphics.agency"
+  ],
+  "source_reels": [
+   "CmjtXS9Imng"
+  ],
+  "facts": [
+   "Tools are well-known commercial products; not re-researched."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "803c7267-60fb-4173-ba7d-21b5d473b79b",
+  "kind": "tool",
+  "name": "Fake 3D bottle rotation: PSD mockup in Photoshop, animate in After Effects",
+  "urls": [],
+  "summary": "2022 tutorial: edit a Freepik bottle mockup PSD smart object in Photoshop, then fake a 3D rotation in After Effects. The transcript stops during the Photoshop part.",
+  "license_price": "Adobe tools are paid",
+  "category": "motion-graphics-animation",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "motiongraphics.agency"
+  ],
+  "source_reels": [
+   "Cl-8ob9N0CM"
+  ],
+  "facts": [
+   "The rotation steps were not heard."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "3584a871-cb05-4113-8e9e-43c0e14dd36c",
+  "kind": "unidentified",
+  "name": "Unnamed Chrome extension for recreating an existing website",
+  "urls": [],
+  "summary": "Promo for a Chrome extension that opens an existing website and recreates its layout as a starting point. The extension is never named (DM-gated), so it could not be identified. Recreating sites may raise copyright and trademark issues.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "jk.techverse.ai"
+  ],
+  "source_reels": [
+   "Dfn_y6mTC_B"
+  ],
+  "facts": [
+   "Many site-cloner extensions exist on the Chrome Web Store; none is attributed to this reel."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "11a56b04-7060-4998-baef-59b390043485",
+  "kind": "unidentified",
+  "name": "Unnamed free open-source Claude Code video-editing skills",
+  "urls": [],
+  "summary": "Creator says Claude Code edited a whole reel (motion graphics, captions, B-roll, sound effects) using free open-source skills. Skill names and prompts are behind a comment-DM gate.",
+  "license_price": "",
+  "category": "video-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "marketingtipswithaashray"
+  ],
+  "source_reels": [
+   "DfpaZtMAJrT"
+  ],
+  "facts": [
+   "Hours-saved claims are the creator's."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "bd18f73c-cc83-4460-a52e-9cbfd002b03c",
+  "kind": "guide",
+  "name": "Career: build and evaluate AI workflows and show them as a portfolio",
+  "urls": [],
+  "summary": "Career advice: every tech job becomes an AI job. Learn basic AI tools, learn to judge their output, move from prompts to workflows, and turn a redesigned workflow into a portfolio piece. Creator opinion, not verified.",
+  "license_price": "",
+  "category": "learning-careers-languages",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "productcareer"
+  ],
+  "source_reels": [
+   "Dc-ny4DK1bI"
+  ],
+  "facts": [
+   "Caption was the only source; the video did not play.",
+   "Job-market claims are opinion."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "68bda589-a191-4702-8624-3ba3a96ed677",
+  "kind": "guide",
+  "name": "Post types drive different social media results",
+  "urls": [],
+  "summary": "Creator opinion from a Turkish-language short: post videos, carousel posts, content that builds empathy and useful information to turn viewers into customers. Detail is incomplete; the on-screen text was not captured.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "marketingtipsberlin"
+  ],
+  "source_reels": [
+   "DUX9UcBDSFe"
+  ],
+  "facts": [
+   "No data shown; the creator's claim."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "75a31bf0-cb3a-4fed-ae36-cdb8237abbdb",
+  "kind": "guide",
+  "name": "Empty states: educate and delight (Slack sad-emoji example)",
+  "urls": [],
+  "summary": "2017 product tip: use your own product to educate users. Example is Slack showing a sad emoji when emoji search finds nothing (empty-state microcopy).",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "productmanagertips"
+  ],
+  "source_reels": [
+   "BYLikpxgGyW"
+  ],
+  "facts": [
+   "Slack behaviour is as described in the caption, not re-verified."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "43e24eeb-648c-4e35-b239-86cc10b4bce9",
+  "kind": "guide",
+  "name": "Unity: lock the Inspector, then multi-drag into an array field",
+  "urls": [
+   "https://docs.unity3d.com/Manual/InspectorOptions.html"
+  ],
+  "summary": "2017 Unity tip: lock the Inspector window, select many objects and drag them all at once into an array or list field instead of one by one.",
+  "license_price": "",
+  "category": "game-dev",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "unitytips"
+  ],
+  "source_reels": [
+   "BZ39XKoBO_b"
+  ],
+  "facts": [
+   "Technique inferred from the creator's comment; the video steps were not inspected.",
+   "Built-in Unity feature (Inspector lock icon)."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "9ab8793a-05fb-48c1-bbe6-18e335565b98",
+  "kind": "guide",
+  "name": "Animate Instagram Stories in After Effects (teaser)",
+  "urls": [
+   "https://www.youtube.com/watch?v=3hyGseWmJms"
+  ],
+  "summary": "Teaser for a YouTube tutorial on animating Instagram Stories in After Effects. The reel shows only the result; the steps are in the linked video, which was not watched.",
+  "license_price": "",
+  "category": "motion-graphics-animation",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "motiongraphics.agency"
+  ],
+  "source_reels": [
+   "CnexBDnKhtN"
+  ],
+  "facts": [
+   "Needs Adobe After Effects (commercial software)."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "f1db3fe2-0eb2-402e-815f-7e3c21541df4",
+  "kind": "guide",
+  "name": "After Effects stroke-dash tunnel effect",
+  "urls": [],
+  "summary": "After Effects tutorial for a space-tunnel effect: Full HD comp, an ellipse with no fill and a 20px stroke, add Dashes to the stroke, round line cap, dash 0. The transcript stops partway through the steps.",
+  "license_price": "",
+  "category": "motion-graphics-animation",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "motiongraphics.agency"
+  ],
+  "source_reels": [
+   "CmOnyx2ta81"
+  ],
+  "facts": [
+   "Standard shape-layer technique; later steps (repeaters, scaling) were not heard."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "c51fe35d-d673-4116-93d5-3141fe7decf9",
+  "kind": "guide",
+  "name": "Periodically delete and audit your CLAUDE.md",
+  "urls": [
+   "https://github.com/multica-ai/andrej-karpathy-skills"
+  ],
+  "summary": "Creator references advice attributed to Boris Cherny to delete your CLAUDE.md from time to time, alongside a promo for the Karpathy-inspired CLAUDE.md repo. Advice is a creator claim.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "rk.codex"
+  ],
+  "source_reels": [
+   "DgXmMChBkEw"
+  ],
+  "facts": [
+   "The promoted repo is multica-ai/andrej-karpathy-skills: 241,050 stars, no licence declared, last push 2026-04-20 (GitHub API 2026-12-14); derived from Karpathy's observations, not written by him.",
+   "The \"65 lines\" figure was not checked."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "302b4c98-df32-419d-b9a1-3fd7599c7bec",
+  "kind": "guide",
+  "name": "Mobile web: input font 16px, svh units, 44pt targets, keep zoom",
+  "urls": [],
+  "summary": "Mobile-web checklist from a skit: iOS Safari zooms inputs under 16px; h-screen (100vh) hides content under the address bar, so use min-h-[100svh]; touch targets should be at least 44pt; do not fix zoom with maximum-scale=1 or user-scalable=no.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "aitipsbyai"
+  ],
+  "source_reels": [
+   "DgcYHikhsEu"
+  ],
+  "facts": [
+   "Matches common browser and Apple guidance but was not re-fetched; treat as creator-stated.",
+   "Caption was the source; the reel is an audio skit."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "7dfa0d4b-256d-4a2a-ae19-517d701958ef",
+  "kind": "guide",
+  "name": "PM portfolio: show the problem, decisions and trade-offs",
+  "urls": [],
+  "summary": "Advice for product managers: a resume shows what you worked on, a portfolio shows how you think. Pick a project and show the problem, your decisions, trade-offs and product judgment.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "productcareer"
+  ],
+  "source_reels": [
+   "DdIQjumKlgZ"
+  ],
+  "facts": [
+   "Creator's advice; the promised examples and framework are behind a comment gate."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "8ba6e243-a961-4344-898f-2a7b0311d099",
+  "kind": "guide",
+  "name": "Retention curve recipe: hook, short explanation, visual, payoff",
+  "urls": [],
+  "summary": "Short-video advice from a Turkish-language account: a good audience-retention curve comes from a strong hook, a short explanation, a visual and an ending that gives the viewer something.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "marketingtipsberlin"
+  ],
+  "source_reels": [
+   "DUnggmYjXFh"
+  ],
+  "facts": [
+   "Creator's claim; the retention-curve graphics were not viewed."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "1f9a36d2-1f22-465d-895f-08e3c58ca2d0",
+  "kind": "guide",
+  "name": "Start Google, social media and ads early to build a rhythm",
+  "urls": [],
+  "summary": "Marketing opinion: do not wait until business is bad to start Google and social-media activity and ads; start early to build a rhythm, though it is never too late.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "marketingtipsberlin"
+  ],
+  "source_reels": [
+   "DT7w4pxDfCw"
+  ],
+  "facts": [
+   "Generic creator advice, no data."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "fbb50d7b-1edd-4cd1-af1d-1d693f0b7a65",
+  "kind": "guide",
+  "name": "Entertain and connect on social media, not just show the product",
+  "urls": [],
+  "summary": "Marketing opinion: people go to social media to be entertained, so make content that grabs attention and builds a connection instead of only showing what you sell.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "marketingtipsberlin"
+  ],
+  "source_reels": [
+   "DT5GgrZjYfc"
+  ],
+  "facts": [
+   "Creator opinion; \"more engagement\" is unquantified."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "ad7417d9-6023-4a35-80e2-2de3d542c73d",
+  "kind": "guide",
+  "name": "Show the customer problem you solve, with humour and empathy",
+  "urls": [],
+  "summary": "Marketing opinion: people check you on social media first, so show the problem you solve and why to choose you, using humour and empathy rather than dry product posts.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "marketingtipsberlin"
+  ],
+  "source_reels": [
+   "DTqR6fyDRym"
+  ],
+  "facts": [
+   "Creator opinion; no figures or tools."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "21ee8ed8-2e50-43a5-b326-97a0c217b7e9",
+  "kind": "guide",
+  "name": "Unity: copy a component in Play mode, paste its values after exit",
+  "urls": [
+   "https://github.com/inkle/Unity-Save-Play-Mode-Changes",
+   "https://discussions.unity.com/t/copy-play-mode-values-to-scene/842841"
+  ],
+  "summary": "2017 Unity tip: to keep changes made during Play mode, use Copy Component while playing, then Paste Component Values in edit mode. Works one component at a time.",
+  "license_price": "",
+  "category": "game-dev",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "unitytips"
+  ],
+  "source_reels": [
+   "BZmErDBh5hE"
+  ],
+  "facts": [
+   "Confirmed by Unity forum and community posts 2026-12-14; known bugs with some components and, on older versions, prefabs.",
+   "Alternatives found: Play Mode Saver (Asset Store), inkle/Unity-Save-Play-Mode-Changes.",
+   "2017 reel; menu wording may differ in current Unity."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "067bdb21-5142-4aee-86ff-97da36710415",
+  "kind": "guide",
+  "name": "Unity: hold Ctrl (Cmd on macOS) while dragging a gizmo to snap",
+  "urls": [
+   "https://docs.unity3d.com/Manual/GridSnapping.html"
+  ],
+  "summary": "2017 Unity tip: with incremental snapping off, hold Ctrl (Cmd on macOS) while dragging a transform gizmo to move, rotate or scale by the snap increment.",
+  "license_price": "",
+  "category": "game-dev",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "unitytips"
+  ],
+  "source_reels": [
+   "BYdVVP3Bwnn"
+  ],
+  "facts": [
+   "Confirmed in the official Unity manual (Snap increments, Grid snapping) 2026-12-14.",
+   "2017 reel; the UI differs in current Unity versions."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "d6c80db0-1fbe-49ad-a152-4cb02f65ba00",
+  "kind": "guide",
+  "name": "List your business consistently in 5 source groups so AI assistants recommend it",
+  "urls": [],
+  "summary": "Local AI-visibility tip: assistants answer from sources they trust, so list your business in map listings, review sites, industry directories, Q&A sites and business databases with the same name, address and description everywhere. Full 30-site list is behind a comment gate.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "orca.agentics"
+  ],
+  "source_reels": [
+   "DgT8rw8hKJ2"
+  ],
+  "facts": [
+   "Creator's claim that assistants quote these sources is not independently verified."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "d3262332-5bd1-4b8e-9b5b-505ec2da8efa",
+  "kind": "guide",
+  "name": "Claude Code v2.1.312: large-file overwrite fix",
+  "urls": [
+   "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+  ],
+  "summary": "Claude Code 2.1.312 fixed Claude overwriting a very large CLAUDE.md, rules file or @-included file after reading only its start; Write now asks to read it all or edit in place. Advice: update and keep big instruction files in git.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "claudedrop"
+  ],
+  "source_reels": [
+   "DfE-jpmFV0F"
+  ],
+  "facts": [
+   "Quoted from anthropics/claude-code CHANGELOG.md (fetched 2026-12-14); the changelog gives no date."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "df6a5c0d-afc6-4503-b0d3-e4bf3debd8a4",
+  "kind": "guide",
+  "name": "Claude Code v2.1.309: sandbox startup-files fix",
+  "urls": [
+   "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+  ],
+  "summary": "Claude Code 2.1.309 fixed sandboxed Bash on macOS and Linux running the shell's startup files outside the sandbox before each command. Advice: update and check what the sandbox covers.",
+  "license_price": "",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "claudedrop"
+  ],
+  "source_reels": [
+   "De6gVwSEkwU"
+  ],
+  "facts": [
+   "Quoted from the official CHANGELOG.md (fetched 2026-12-14); the reel's Oct 22 date is unverified."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "4da51a80-0093-466e-aa8f-2c5a5f8349c7",
+  "kind": "guide",
+  "name": "Export Claude Design projects before the standalone app closes",
+  "urls": [
+   "https://claude.com/changelog/claude-design-has-moved-into-claude"
+  ],
+  "summary": "Deadline alert: standalone Claude Design (claude.ai/design) closes on 14 Dec 2026 and now lives inside Claude. Chats, comments and public links are not carried over; projects and design systems must be moved or exported.",
+  "license_price": "",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "claudedrop"
+  ],
+  "source_reels": [
+   "DfHywPKCR_z"
+  ],
+  "facts": [
+   "Closure date confirmed by Anthropic's changelog \"Claude Design has moved into Claude\" (2026-12-01).",
+   "Time-sensitive: the date is 2026-12-14."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "187936ac-9c77-4886-bb95-a6ce6b1229ee",
+  "kind": "guide",
+  "name": "Cold email from a separate domain; build a pipeline before ads",
+  "urls": [],
+  "summary": "Creator advice: never cold-email from your main domain, and build a client pipeline with free tools before paying for ads. Cold email needs local-law compliance; not legal advice.",
+  "license_price": "",
+  "category": "sales-outreach",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "marketingtipswithaashray"
+  ],
+  "source_reels": [
+   "DfUtKqUgbT3"
+  ],
+  "facts": [
+   "Creator's advice, not verified."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "6f757bb8-3db7-40c8-af27-27188da2f700",
+  "kind": "guide",
+  "name": "Recreate a trend video in Google Flow from a reference video and your photo",
+  "urls": [
+   "https://labs.google/flow"
+  ],
+  "summary": "Technique for a viral car-driving AI trend: upload the reference video and your photo in Google Flow, mention both in chat, add a product or image and generate. The improved prompt is behind a DM gate.",
+  "license_price": "",
+  "category": "video-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "funntechh"
+  ],
+  "source_reels": [
+   "Dd7zVO6TLLJ"
+  ],
+  "facts": [
+   "Trend and virality are the creator's claims; the prompt was not captured."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "65cd763d-2b89-4022-931a-ae9370da3b54",
+  "kind": "guide",
+  "name": "One engine plus a playbook per job (brief, library, check)",
+  "urls": [],
+  "summary": "Lead-gen lesson: instead of many half-set-up AI tools, run one engine with a playbook per job made of a brief (the AI interviews you), a library (saved templates) and a check (done-criteria it self-checks). The product is never named; setup is comment-gated.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "orca.agentics"
+  ],
+  "source_reels": [
+   "Dgl__APhRfj"
+  ],
+  "facts": [
+   "Creator's own framework; effectiveness unverified."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "6b832d9f-c411-4d7b-9d45-215ce120e059",
+  "kind": "guide",
+  "name": "Nine-agent small-business automation set",
+  "urls": [],
+  "summary": "Promo listing nine small-business AI agent roles: receptionist, booker, quote writer, follow-up chaser, invoice chaser, review getter, content team, stock keeper and manager. Generic role list; no tool or pricing named.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "orca.agentics"
+  ],
+  "source_reels": [
+   "DgUMP3SpoZH"
+  ],
+  "facts": [
+   "Details are behind a comment gate."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "0e261ec8-4f70-4e26-bada-57fcc32e57e8",
+  "kind": "guide",
+  "name": "Faceless sleep-content channel run by an automated pipeline",
+  "urls": [],
+  "summary": "Case-file promo: faceless \"history to sleep to\" YouTube channels run by a research-script-voice-edit pipeline, with earnings of up to $60K a month claimed. Creator's claim, not verified, not advice.",
+  "license_price": "",
+  "category": "content-creator-economy",
+  "verification": "claim",
+  "claims_only": true,
+  "source_creators": [
+   "orca.agentics"
+  ],
+  "source_reels": [
+   "DgVDE-qB5lv"
+  ],
+  "facts": [
+   "Earnings and cost figures ($60K/month, $6.5K costs) are the creator's claim citing Fortune; not verified.",
+   "The \"content engine\" product is not named."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "db2a09dc-b8ef-441b-a467-4219ffb310d0",
+  "kind": "guide",
+  "name": "Claude Code v2.1.325: audit your Bash allow rules",
+  "urls": [
+   "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+  ],
+  "summary": "Claude Code 2.1.325 fixed a case where a Bash allow rule could run a different program than the one it names. Advice: update and audit your allow rules.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "claudedrop"
+  ],
+  "source_reels": [
+   "DfuQHr-CIPg"
+  ],
+  "facts": [
+   "Allow-rule fix confirmed in the official CHANGELOG.md (2026-12-14); the compound-command and Nov 13 date claims were not verified."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "d18d28bb-51a6-4f4c-946c-a6c7058ce125",
+  "kind": "guide",
+  "name": "Claude Code: type \"ultrathink\" for xhigh effort on a turn",
+  "urls": [
+   "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+  ],
+  "summary": "In the interactive Claude Code terminal, typing \"ultrathink\" runs that turn at xhigh effort; typed mid-task it raises the rest of the turn. It costs more thinking tokens. Added in v2.1.311.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "claudedrop"
+  ],
+  "source_reels": [
+   "De_wNuZjKeN"
+  ],
+  "facts": [
+   "Verified in CHANGELOG.md 2.1.311 (2026-12-14); CLAUDE_CODE_DISABLE_ULTRATHINK turns it off in a later entry.",
+   "Oct 26 date not checked."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "27be094d-68f9-4bad-83ce-39de8d94262f",
+  "kind": "guide",
+  "name": "Claude Code v2.1.328: cheaper subagent progress summaries",
+  "urls": [
+   "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+  ],
+  "summary": "Claude Code 2.1.328 writes subagent progress summaries in terminal sessions on the Anthropic API with the small fast model from short notes, using far fewer tokens. Nothing to enable.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "claudedrop"
+  ],
+  "source_reels": [
+   "DgYAojCgMOi"
+  ],
+  "facts": [
+   "Verified in CHANGELOG.md 2.1.328 (2026-12-14); no savings figure published."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "5590892d-ab4f-4dd3-8832-163cc67d51c5",
+  "kind": "guide",
+  "name": "claude mcp add --web adds a remote MCP server as a claude.ai connector",
+  "urls": [
+   "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+  ],
+  "summary": "Claude Code 2.1.335 added `claude mcp add --web`, which adds a remote MCP server as a claude.ai connector from the terminal, on paid plans.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "claudedrop"
+  ],
+  "source_reels": [
+   "DgecaHbB08I"
+  ],
+  "facts": [
+   "Verified in CHANGELOG.md 2.1.335 (2026-12-14); the Dec 3 date was not checked."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "519ceb3f-ba1f-4dc9-8341-f6a9eab78068",
+  "kind": "guide",
+  "name": "Meta commercial terms: website-crawling clause and robots.txt",
+  "urls": [
+   "https://ppc.land/metas-new-terms-let-it-crawl-business-websites-to-train-ai-from-oct-30/"
+  ],
+  "summary": "Warning that Meta's commercial terms (effective about Oct 30) let Meta crawl websites tied to business accounts. Press says explicit AI-training wording was reportedly removed and robots.txt is respected, but broad crawling permission remains. Creator's claim, not verified, not advice.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "claim",
+  "claims_only": true,
+  "source_creators": [
+   "marketingtipswithaashray"
+  ],
+  "source_reels": [
+   "DfXX_CsAX2u"
+  ],
+  "facts": [
+   "Based on Nieman Lab, PPC Land and Unite.ai coverage; final text of Meta's terms was not opened.",
+   "Not legal advice."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "56626f2e-d501-4797-a948-13f73236744c",
+  "kind": "guide",
+  "name": "Google Flow: image plus prompt to a short AI animal video",
+  "urls": [
+   "https://labs.google/flow"
+  ],
+  "summary": "Workflow: open Google Flow, upload an image, paste a video prompt and generate; a clip is ready in seconds. The image and prompt are sent by DM for a link comment.",
+  "license_price": "",
+  "category": "video-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "funntechh"
+  ],
+  "source_reels": [
+   "Dc5WEFrxixS"
+  ],
+  "facts": [
+   "Follower and views claims are the creator's, unverified."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "d0787c5d-3491-4b1c-83f9-96054bec7291",
+  "kind": "guide",
+  "name": "Claude Wrapped needs cleanupPeriodDays=400 to keep a year of sessions",
+  "urls": [
+   "https://github.com/nateherkai/claude-wrapped"
+  ],
+  "summary": "Claude Wrapped (/claude-wrapped) builds a year-in-review from local Claude Code history, so set cleanupPeriodDays to 400 in settings.json to retain a year of sessions. Needs Node 18+.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "rich_mindset_666"
+  ],
+  "source_reels": [
+   "DgnNH9iupsn"
+  ],
+  "facts": [
+   "GitHub API 2026-12-14: nateherkai/claude-wrapped 263 stars, MIT, pushed 2026-12-01.",
+   "Reel and author claims (23 slides, local-only) not tested; unofficial."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "24db4120-e8df-46a9-bb3c-f6be169bb42a",
+  "kind": "guide",
+  "name": "Undo toast instead of an \"Are you sure?\" dialog",
+  "urls": [],
+  "summary": "UX tip: confirmation dialogs get clicked through unread. Delete immediately and show a toast with Undo for a few seconds; keep real confirmation only for weighty actions such as deleting an account.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "getstir.dev"
+  ],
+  "source_reels": [
+   "DgvLPAZBkVd"
+  ],
+  "facts": [
+   "Creator's UX advice from a vendor promo reel; not independently sourced."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "22c64ffc-dc65-4558-9925-bf54f6f4d126",
+  "kind": "guide",
+  "name": "Optical centring of pill buttons: add radius x (1 - pi/4)",
+  "urls": [],
+  "summary": "UI tip: pill buttons look centred but are not. Centre the icon in the curve and add back radius x (1 - pi/4) at the round end because the curve visually eats space.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "getstir.dev"
+  ],
+  "source_reels": [
+   "DgqdO7Mp1Rp"
+  ],
+  "facts": [
+   "The formula is the area allowance for a quarter-circle corner; not from an official standard.",
+   "From a vendor promo reel."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "f8bd16b2-c6fd-4c77-92e8-9c3edc72491c",
+  "kind": "guide",
+  "name": "Tooltip delay: about 500 ms first, then instant for neighbours",
+  "urls": [],
+  "summary": "UX tip: delay a tooltip about 500 ms on first hover so passing the mouse shows nothing, then show later tooltips instantly while one is open.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "getstir.dev"
+  ],
+  "source_reels": [
+   "Dgn4T7ttBW2"
+  ],
+  "facts": [
+   "Creator's advice from a vendor promo reel; not independently sourced."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "075fda4a-8588-4a23-9599-16652f1bef36",
+  "kind": "guide",
+  "name": "CSS gradients in oklch avoid the grey midpoint",
+  "urls": [
+   "https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/linear-gradient"
+  ],
+  "summary": "A blue-to-orange gradient shows a grey middle band because browsers blend in sRGB. Writing linear-gradient(in oklch, ...) interpolates by lightness, chroma and hue and keeps it bright.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "getstir.dev"
+  ],
+  "source_reels": [
+   "DgyLrgvJFe-"
+  ],
+  "facts": [
+   "MDN documents \"in <color-space>\" interpolation with oklab and oklch (checked 2026-12-14); the grey-band explanation is consistent with it."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "06521115-8547-412e-b9fa-b4dff4cd7c32",
+  "kind": "guide",
+  "name": "Scroll-triggered cursor-swarm section (use sparingly)",
+  "urls": [],
+  "summary": "Vendor demo of a landing page that builds itself section by section as the visitor scrolls, with a swarm of cursors drawing and typing; one Claude Code instruction and a script tag. Advice is to use it on one or two sections only.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "getstir.dev"
+  ],
+  "source_reels": [
+   "Dg5C8eXhry1"
+  ],
+  "facts": [
+   "Free prompt is comment-gated and was not captured."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "b4a74f4d-e99e-437b-9342-e3e19b9f1e05",
+  "kind": "guide",
+  "name": "Building 0-to-1 anomaly detection products: rewards and challenges",
+  "urls": [],
+  "summary": "Product-management talk on anomaly detection products (fraud, supply chain, delivery times): rewards are solving real problems, business value and a strong team; challenges are technical first.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "productmanagementbymadhumita"
+  ],
+  "source_reels": [
+   "CxrIV4Nv-9O"
+  ],
+  "facts": [
+   "Only the first ~75 s of a ~362 s video was transcribed."
+  ],
+  "date": "2026-12-14"
+ },
+ {
+  "doc_id": "8340a8e9-104f-4428-8f8a-d1c97fcd328d",
+  "kind": "guide",
+  "name": "Motion graphics: squash-and-stretch logo reveal in After Effects",
+  "urls": [],
+  "summary": "2022 tutorial: build a logo reveal in After Effects using squash and stretch (circle layer, anchor at centre, keyframes on position, circle bouncing in). Uses a paid plugin for anchor and easing tools. Only the first ~75 s was transcribed.",
+  "license_price": "",
+  "category": "motion-graphics-animation",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "motiongraphics.agency"
+  ],
+  "source_reels": [
+   "CmOvX-AolMd"
+  ],
+  "facts": [
+   "Squash and stretch is a standard animation principle."
+  ],
+  "date": "2026-12-14"
  }
 ]

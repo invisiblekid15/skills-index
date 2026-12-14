@@ -19,18 +19,23 @@
 - **Face-tracking effect in Instagram Edits**: How to make an effect follow a face in Instagram Edits: import the video, tap it, open the tracker tool in the bottom bar, pick a tracking type and track the face.
 - **Fix only the flawed part of an AI video (CapCut Web AI Edit)**: Instead of regenerating a whole AI video, use CapCut Web's AI Edit to highlight the section needing change and describe it by text prompt, saving time and credits. Example: adding floating strawberries, ice and a pink splash to a product video.
 - **Free open-source creator video pipeline**: Suggested free toolchain for short-form creators: record with OBS Studio, trim without re-encoding in LosslessCut, edit in Kdenlive or OpenShot, and clean voiceover audio in Audacity.
+- **Google Flow: image plus prompt to a short AI animal video**: Workflow: open Google Flow, upload an image, paste a video prompt and generate; a clip is ready in seconds. The image and prompt are sent by DM for a link comment. ([link](https://labs.google/flow))
 - **Higgsfield talking-character workflow**: Claimed workflow: one photo of a character plus a pasted prompt in Higgsfield gives a 1080p talking video in about 4 minutes. The exact prompt is gated behind a comment, so it was not captured.
 - **Higgsfield: Seedance 2.0 and Arena Zero (promo claims)**: Reel claims that Seedance 2.0 is on Higgsfield (Business Plan) with better physics, lip sync and native audio, and that Higgsfield launched an AI series platform called Arena Zero. ([link](https://higgsfield.ai/series))
 - **Learn video editing: cuts, typography, music**: Advice to skip random tutorials when starting video editing and first learn three things: cuts, typography and music. The recommended playlist is DM-gated.
 - **Mobile video editing apps list**: Reel recommending CapCut and VN Video Editor for cutting and colour grading, a motion-graphics app (possibly Alight Motion), a background eraser app and Pinterest for ideas. Most apps not fully identified.
+- **Recreate a trend video in Google Flow from a reference video and your photo**: Technique for a viral car-driving AI trend: upload the reference video and your photo in Google Flow, mention both in chat, add a product or image and generate. The improved prompt is behind a DM gate. ([link](https://labs.google/flow))
 - **Three websites for creators and editors**: Reel listing three sites for editors: Swishy AI (AI motion design and overlays), MyInstants (free meme and sound-effect buttons) and a transitions site that could not be identified. ([link](https://swishy.ai/overlays) [link2](https://myinstants.com))
 - **Turn Claude Code into an AI video editor (5 steps)**: Workflow from an Instagram reel: create a project folder, give Claude four tools (HyperFrames, FFmpeg, Whisper, yt-dlp), add 3-5 reference reels to build a style guide, drop in raw footage and ask Claude to edit to the guide, then review and export.
 
 ## Motion graphics & animation
 
 - **5-step AI motion reel workflow with Claude Code**: Workflow for professional AI-generated motion reels: CLAUDE.md with brand colours and style; a per-reel folder structure; ElevenLabs voice with exact per-word timestamps; AI-generated scene code synced to those timestamps; then self-review of every scene and export.
+- **After Effects stroke-dash tunnel effect**: After Effects tutorial for a space-tunnel effect: Full HD comp, an ellipse with no fill and a 20px stroke, add Dashes to the stroke, round line cap, dash 0. The transcript stops partway through the steps.
+- **Animate Instagram Stories in After Effects (teaser)**: Teaser for a YouTube tutorial on animating Instagram Stories in After Effects. The reel shows only the result; the steps are in the linked video, which was not watched. ([link](https://www.youtube.com/watch?v=3hyGseWmJms))
 - **Free 6-step motion-graphics video workflow**: Six-step workflow for making motion-graphics videos free: tight AI script (~30s), free AI voiceover (ElevenLabs, Hindi), fixed design, animation (blink, bob, lip sync), light sound, Full HD render. Full guide is gated behind commenting "MOTION". ([reel](https://www.instagram.com/reel/DfPvH2JDl78/))
 - **Kinetic typography with Claude (free 3-step method)**: Claimed free method for motion-graphics videos: ask Claude for the style, paste a reference video or frame, then generate and fix in the browser as code. Google Antigravity can do the same.
+- **Motion graphics: squash-and-stretch logo reveal in After Effects**: 2022 tutorial: build a logo reveal in After Effects using squash and stretch (circle layer, anchor at centre, keyframes on position, circle bouncing in). Uses a paid plugin for anchor and easing tools. Only the first ~75 s was transcribed.
 
 ## Audio production
 
