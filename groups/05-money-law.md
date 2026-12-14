@@ -9,6 +9,6 @@
 
 _Claims only: summaries are the creators' claims, not advice._
 
-| Name | What it does | Licence / price | Status | Links |
-|---|---|---|---|---|
-| **ChatGPT Finances** | Feature inside ChatGPT that links bank, card and brokerage accounts through Plaid (12,000+ institutions) and optionally Experian credit info, then shows spending, subscriptions, upcoming payments and portfolio and answers questions about them. Read-only: it cannot move money, pay bills or trade. | US Pro users first (May 2026), rolling out to more US plans | creator's claim | [link](https://chatgpt.com) |
+| Name | Stars | What it does | Licence / price | Status | Links |
+|---|---|---|---|---|---|
+| **ChatGPT Finances** | — | Feature inside ChatGPT that links bank, card and brokerage accounts through Plaid (12,000+ institutions) and optionally Experian credit info, then shows spending, subscriptions, upcoming payments and portfolio and answers questions about them. Read-only: it cannot move money, pay bills or trade. | US Pro users first (May 2026), rolling out to more US plans | creator's claim | [link](https://chatgpt.com) |

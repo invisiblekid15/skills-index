@@ -6,6 +6,7 @@ from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 cfg = json.load(open(R / 'data' / 'categories.json'))
 entries = json.load(open(R / 'data' / 'index.json'))
+STARS = json.load(open(R / 'data' / 'stars.json')) if (R / 'data' / 'stars.json').exists() else {}
 cats = cfg['categories']; cname = {c['slug']: c['name'] for c in cats}
 groups = []
 for c in cats:
@@ -15,6 +16,14 @@ def cell(s, n=300):
     s = re.sub(r'\s+', ' ', str(s or '')).replace('|', '\\|').strip()
     return s if len(s) <= n else s[:n - 1].rstrip() + '…'
 STATUS = {'verified': 'verified', 'claim': "creator's claim", 'unverified': 'unverified'}
+def stars(e):
+    for u in e.get('urls') or []:
+        m = re.match(r'https://github\.com/([^/\s]+)/([^/#?\s]+)', u)
+        if m:
+            v = STARS.get(f'{m.group(1)}/{m.group(2).removesuffix(".git")}')
+            return v['stars'] if v and v.get('stars') is not None else None
+    return None
+def rank(e): return (-(stars(e) if stars(e) is not None else -1), e['name'].lower())
 def links(e):
     u = e.get('urls') or []
     proj = [x for x in u if 'instagram.com' not in x][:3]; reel = [x for x in u if 'instagram.com' in x][:1]
@@ -23,7 +32,7 @@ def links(e):
 for d in ('groups', 'lessons'):
     shutil.rmtree(R / d, ignore_errors=True); (R / d).mkdir()
 tools = [e for e in entries if e['kind'] == 'tool']; guides = [e for e in entries if e['kind'] == 'guide']; unid = [e for e in entries if e['kind'] == 'unidentified']
-bycat = lambda es: {c['slug']: sorted([e for e in es if e['category'] == c['slug']], key=lambda e: e['name'].lower()) for c in cats}
+bycat = lambda es: {c['slug']: sorted([e for e in es if e['category'] == c['slug']], key=rank) for c in cats}
 T, G = bycat(tools), bycat(guides)
 NOTE = "> Entries come from Instagram reels and the public web. **verified** = checked against the project's own page or repo; **creator's claim** = repeated from the creator or vendor, not checked; finance, law, tax, crypto and health items are claims only and not advice. Not affiliated with any listed project.\n"
 rows = []
@@ -38,8 +47,8 @@ for gi, g in enumerate(groups, 1):
         if ts:
             out.append(f'\n## {c["name"]}\n')
             if c.get('claims_only'): out.append("_Claims only: summaries are the creators' claims, not advice._\n")
-            out += ['| Name | What it does | Licence / price | Status | Links |', '|---|---|---|---|---|']
-            for e in ts: out.append(f'| **{cell(e["name"], 80)}** | {cell(e["summary"])} | {cell(e.get("license_price"), 120) or "—"} | {STATUS.get(e.get("verification"), "unverified")} | {links(e)} |')
+            out += ['| Name | Stars | What it does | Licence / price | Status | Links |', '|---|---|---|---|---|---|']
+            for e in ts: out.append(f'| **{cell(e["name"], 80)}** | {(format(stars(e), ",") if stars(e) is not None else "—")} | {cell(e["summary"])} | {cell(e.get("license_price"), 120) or "—"} | {STATUS.get(e.get("verification"), "unverified")} | {links(e)} |')
         if gl:
             les.append(f'\n## {c["name"]}\n')
             for e in gl: les.append(f'- **{cell(e["name"], 90)}**: {cell(e["summary"], 380)}' + (f' ({links(e)})' if e.get('urls') else ''))
@@ -55,6 +64,6 @@ for g, gs, nt, ng, gi in rows: rd.append(f'| [{g}](groups/{gi:02d}-{gs}.md) | {n
 rd += ['', '[Unidentified teasers](unidentified.md) · [Machine-readable index](data/index.json)\n', '## Categories\n']
 for g, gs, nt, ng, gi in rows:
     rd.append(f'- **{g}**: ' + ', '.join(f'{c["name"]} ({len(T[c["slug"]])})' for c in cats if c['group'] == g))
-rd += ['', '## Rebuild\n', '`python3 scripts/build_index.py` regenerates all pages from `data/index.json`.\n']
+rd += ['', '## Rebuild\n', 'Tools in each category are ranked by GitHub stars (tools without a GitHub repo follow, A–Z). `python3 scripts/refresh_stars.py` refreshes `data/stars.json`; `python3 scripts/build_index.py` regenerates all pages from `data/index.json`.\n']
 (R / 'README.md').write_text('\n'.join(rd) + '\n')
 print(len(tools), len(guides), len(unid))

@@ -38,5 +38,5 @@ A catalogue of AI tools, agent skills, repos and practical techniques collected 
 
 ## Rebuild
 
-`python3 scripts/build_index.py` regenerates all pages from `data/index.json`.
+Tools in each category are ranked by GitHub stars (tools without a GitHub repo follow, A–Z). `python3 scripts/refresh_stars.py` refreshes `data/stars.json`; `python3 scripts/build_index.py` regenerates all pages from `data/index.json`.
 
