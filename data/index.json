@@ -10317,7 +10317,10 @@
    "getstir.dev"
   ],
   "source_reels": [
-   "https://www.instagram.com/reel/Dglb1kmzLpl/"
+   "https://www.instagram.com/reel/Dglb1kmzLpl/",
+   "DgsmhCYBAwZ",
+   "Dg25zbEB6pn",
+   "Dg7nvfjwA97"
   ],
   "facts": [
    "Only source is the vendor's own reel; no independent page or repository found.",
@@ -17739,5 +17742,2500 @@
    "Squash and stretch is a standard animation principle."
   ],
   "date": "2026-12-14"
+ },
+ {
+  "doc_id": "04735115-ad54-40ca-9842-55a24f65b493",
+  "kind": "tool",
+  "name": "Azure SRE Agent (Microsoft)",
+  "urls": [
+   "https://sre.azure.com/docs/reference/pricing-billing"
+  ],
+  "summary": "Microsoft AI operations assistant that detects issues, investigates logs and telemetry, suggests probable causes, recommends or performs approved actions and checks the fix, across AKS/Kubernetes, apps, VMs and networking.",
+  "license_price": "Proprietary Microsoft service; billed in Azure Agent Units (4 AAU per agent-hour plus token-based charges), no free tier per pricing page",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "cloud_enginnering"
+  ],
+  "source_reels": [
+   "DciNAxXoGQW"
+  ],
+  "facts": [
+   "Microsoft announced general availability (Tech Community post).",
+   "Capabilities beyond the caption were not tested."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "b7ede114-6816-44c4-85fd-5763b99d51e9",
+  "kind": "tool",
+  "name": "RPG in a Box",
+  "urls": [
+   "https://zeromatrix.itch.io/rpginabox",
+   "https://godotengine.org/showcase/rpg-in-a-box"
+  ],
+  "summary": "Voxel-style RPG creation tool for 3D grid-based games, built on the Godot engine as its own project (not a plugin), with map and voxel editors. Camera options include rotation locked at 90 degrees.",
+  "license_price": "Commercial: listed on itch.io at USD 49.99 minimum with a free demo limited to two maps per project; current price unverified",
+  "category": "game-dev",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "godot_engine"
+  ],
+  "source_reels": [
+   "Bn5TZIeFmyB",
+   "Bo4IaykFYWd"
+  ],
+  "facts": [
+   "Identity confirmed via Godot showcase and gamefromscratch (2026-12-15).",
+   "Reels are from 2018 and show 2018-era versions; v0.6.4.0 notes add orthographic camera rotation options (locked 90, 45, free).",
+   "Current status and price unverified."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "1a885396-4446-4531-9900-0a1500a08d21",
+  "kind": "tool",
+  "name": "HandsOnLLM/Hands-On-Large-Language-Models",
+  "urls": [
+   "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models"
+  ],
+  "summary": "Companion notebooks for the Hands-On Large Language Models book. One of seven repos in a list reel.",
+  "license_price": "Apache-2.0; 30.7k stars (2026-12-15)",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "ai_coding_agents"
+  ],
+  "source_reels": [
+   "DOp0XhKD98h"
+  ],
+  "facts": [
+   "Stars, licence and push date from the GitHub API on 2026-12-15; the reel used lnkd.in short links that were not resolved, so the repo was matched by name.",
+   "Last push 2026-04-24. Identified as the Alammar/Grootendorst book companion by name match.",
+   "Descriptions are the caption's; not independently tested."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "5ea6c919-9f77-49f3-b3ec-c12b4432db15",
+  "kind": "tool",
+  "name": "punkpeye/awesome-mcp-servers",
+  "urls": [
+   "https://github.com/punkpeye/awesome-mcp-servers"
+  ],
+  "summary": "Curated list of MCP servers. One of seven repos in a list reel.",
+  "license_price": "MIT; 99.2k stars (2026-12-15)",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "ai_coding_agents"
+  ],
+  "source_reels": [
+   "DOp0XhKD98h"
+  ],
+  "facts": [
+   "Stars, licence and push date from the GitHub API on 2026-12-15; the reel used lnkd.in short links that were not resolved, so the repo was matched by name.",
+   "Last push 2026-12-14.",
+   "Descriptions are the caption's; not independently tested."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "16097e53-49f5-4ca1-a488-4229d37c194f",
+  "kind": "tool",
+  "name": "punkpeye/awesome-mcp-clients",
+  "urls": [
+   "https://github.com/punkpeye/awesome-mcp-clients"
+  ],
+  "summary": "Curated list of MCP clients. One of seven repos in a list reel.",
+  "license_price": "MIT; 6.7k stars (2026-12-15)",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "ai_coding_agents"
+  ],
+  "source_reels": [
+   "DOp0XhKD98h"
+  ],
+  "facts": [
+   "Stars, licence and push date from the GitHub API on 2026-12-15; the reel used lnkd.in short links that were not resolved, so the repo was matched by name.",
+   "Last push 2026-06-07.",
+   "Descriptions are the caption's; not independently tested."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "c73a7d9b-2ff0-4c37-93f7-99943c1f970f",
+  "kind": "tool",
+  "name": "dair-ai/Prompt-Engineering-Guide",
+  "urls": [
+   "https://github.com/dair-ai/Prompt-Engineering-Guide"
+  ],
+  "summary": "Guide, papers and notebooks on prompt engineering. One of seven repos in a list reel.",
+  "license_price": "MIT; 80.8k stars (2026-12-15)",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "ai_coding_agents"
+  ],
+  "source_reels": [
+   "DOp0XhKD98h"
+  ],
+  "facts": [
+   "Stars, licence and push date from the GitHub API on 2026-12-15; the reel used lnkd.in short links that were not resolved, so the repo was matched by name.",
+   "Last push 2026-03-11.",
+   "Descriptions are the caption's; not independently tested."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "efba5301-a1d5-4369-8379-4964148c86bc",
+  "kind": "tool",
+  "name": "NirDiamant/GenAI_Agents",
+  "urls": [
+   "https://github.com/NirDiamant/GenAI_Agents"
+  ],
+  "summary": "Tutorials and implementations for generative AI agents. One of seven repos in a list reel.",
+  "license_price": "Custom licence (GitHub reports NOASSERTION); 25.3k stars (2026-12-15)",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "ai_coding_agents"
+  ],
+  "source_reels": [
+   "DOp0XhKD98h"
+  ],
+  "facts": [
+   "Stars, licence and push date from the GitHub API on 2026-12-15; the reel used lnkd.in short links that were not resolved, so the repo was matched by name.",
+   "Last push 2026-11-24. Author inferred as NirDiamant by name only.",
+   "Descriptions are the caption's; not independently tested."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "a6a03f63-9854-49c9-95a0-d45a8efbae86",
+  "kind": "tool",
+  "name": "GokuMohandas/Made-With-ML",
+  "urls": [
+   "https://github.com/GokuMohandas/Made-With-ML"
+  ],
+  "summary": "Tutorials on designing, developing, deploying and iterating production machine learning. One of seven repos in a list reel.",
+  "license_price": "MIT; 50.4k stars (2026-12-15)",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "ai_coding_agents"
+  ],
+  "source_reels": [
+   "DOp0XhKD98h"
+  ],
+  "facts": [
+   "Stars, licence and push date from the GitHub API on 2026-12-15; the reel used lnkd.in short links that were not resolved, so the repo was matched by name.",
+   "Last push 2026-03-04.",
+   "Descriptions are the caption's; not independently tested."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "e46b23b4-4f70-4e36-9964-18bd70cc6ac6",
+  "kind": "tool",
+  "name": "microsoft/ai-agents-for-beginners",
+  "urls": [
+   "https://github.com/microsoft/ai-agents-for-beginners"
+  ],
+  "summary": "Beginner course on building AI agents. One of seven repos in a list reel.",
+  "license_price": "MIT; 83.2k stars (2026-12-15)",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "ai_coding_agents"
+  ],
+  "source_reels": [
+   "DOp0XhKD98h"
+  ],
+  "facts": [
+   "Stars, licence and push date from the GitHub API on 2026-12-15; the reel used lnkd.in short links that were not resolved, so the repo was matched by name.",
+   "Last push 2026-12-13.",
+   "Descriptions are the caption's; not independently tested."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "9216ca5e-e514-479b-9d74-c1164c659613",
+  "kind": "tool",
+  "name": "FileCR (filecr.com) - WARNING",
+  "urls": [
+   "https://www.trustpilot.com/review/filecr.com"
+  ],
+  "summary": "Warning entry: FileCR is a cracked-software download site with reports of malware in hosted cracks. Likely piracy and a security risk; not recommended.",
+  "license_price": "Free downloads of cracked software (not recommended)",
+  "category": "productivity-utilities",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "hidden.tools.ai"
+  ],
+  "source_reels": [
+   "DbBCyZxtNJ-"
+  ],
+  "facts": [
+   "Reel only lists it as a software download site for Windows/Android.",
+   "Not formally audited; malware reports and mixed Trustpilot reviews found by search."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "9cf2a416-1a6e-4d5f-9179-a8bb853be12c",
+  "kind": "tool",
+  "name": "Microsoft Paint 3D (deprecated)",
+  "urls": [
+   "https://www.ghacks.net/2024/11/04/today-marks-the-end-of-microsoft-paint-3d-but-not-for-everyone/"
+  ],
+  "summary": "Microsoft's simple 3D modelling app. Deprecated and removed from the Microsoft Store on 2024-11-04; installed copies keep working with no updates. Microsoft points to Paint, Photos and 3D Viewer instead.",
+  "license_price": "Free Windows app; no longer updated",
+  "category": "3d-modelling",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "godot_engine"
+  ],
+  "source_reels": [
+   "BpWi7wZlUgx"
+  ],
+  "facts": [
+   "Reel is a 2018 hobbyist clip where a user builds a 3D shark in it for a small Godot game.",
+   "Legacy app, low value."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "1467acf7-bb5e-49bc-bcdc-adea76068f5f",
+  "kind": "tool",
+  "name": "NVIDIA Broadcast (formerly RTX Voice)",
+  "urls": [
+   "https://www.nvidia.com/broadcast-app-faq",
+   "https://nvidia.com/en-us/geforce/guides/nvidia-rtx-voice-setup-guide"
+  ],
+  "summary": "Free NVIDIA app that removes background noise from a microphone using AI on RTX Tensor Cores; Windows only.",
+  "license_price": "Free; needs a GeForce RTX 2060-class or better GPU (current FAQ says GTX not supported)",
+  "category": "audio-production",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "music_production_tips_"
+  ],
+  "source_reels": [
+   "CQdhrurNo9I"
+  ],
+  "facts": [
+   "The 2021 reel never names the tool; the identification as RTX Voice/Broadcast is inferred from the \"RTX filter\" wording.",
+   "Older RTX Voice material allowed GTX cards with variable results."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "842d6845-4423-4312-83ae-96f6688d76b4",
+  "kind": "tool",
+  "name": "Apache Kafka",
+  "urls": [
+   "https://github.com/apache/kafka"
+  ],
+  "summary": "Open-source distributed event streaming platform; an append-only commit log with partitions, offsets and consumer groups.",
+  "license_price": "Apache-2.0; ~34.5k stars (2026-12-15)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DfEqfWBCCMp",
+   "DfEUkZDio-c"
+  ],
+  "facts": [
+   "GitHub API 2026-12-15: last push 2026-12-15.",
+   "Two backendlore reels explain why Kafka is fast and how its log model works."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "719e0342-edc8-47f5-8285-48c84024088a",
+  "kind": "tool",
+  "name": "Strata (Niko1221/Strata)",
+  "urls": [
+   "https://github.com/Niko1221/Strata"
+  ],
+  "summary": "Free desktop and terminal app for running large local AI models on Windows, Linux or Apple Silicon Mac with Intel, AMD, NVIDIA or Apple hardware; no account needed.",
+  "license_price": "MIT; ~63.7k stars (2026-12-15)",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "DgmOzEryYyx"
+  ],
+  "facts": [
+   "README says model packs start at a 6 GiB GPU or 16 GiB Mac, but other packs need 64-128 GiB RAM; third-party sources conflict on real hardware needs.",
+   "A second repo Agnuxo1/Strata exists; relation unclear."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "990e331c-ebb6-4bb7-a2bf-5a38f06a4345",
+  "kind": "tool",
+  "name": "Plug-N-Meet (plugNmeet)",
+  "urls": [
+   "https://github.com/mynaparrot/plugNmeet-server"
+  ],
+  "summary": "Free self-hosted video conferencing built on LiveKit WebRTC, with a Go server and React client; whiteboard, polls, breakout rooms, SIP dial-in, recording, optional end-to-end encryption and WordPress/Moodle/Joomla plugins.",
+  "license_price": "MIT; ~587 stars (2026-12-15)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "DgecbRryck6"
+  ],
+  "facts": [
+   "README lists AI agents (voice agent, moderator co-pilot, transcription, translation, summaries, MCP support).",
+   "AI features appear to need external model API keys (inference from README)."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "8ab74451-f7ba-4407-891e-992c8b558721",
+  "kind": "tool",
+  "name": "oMLX (jundot/omlx)",
+  "urls": [
+   "https://github.com/jundot/omlx"
+  ],
+  "summary": "LLM inference server for Apple Silicon with continuous batching and tiered RAM plus SSD KV cache, managed from the macOS menu bar; OpenAI- and Anthropic-compatible APIs.",
+  "license_price": "Apache-2.0; ~25.8k stars (2026-12-15)",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "Dg7QG-pJOJ2"
+  ],
+  "facts": [
+   "Needs macOS 15+ and Python 3.11-3.13; Homebrew install per README.",
+   "Reel claims splitting a model across several Macs and \"30x faster\"; not found in sources, creator claims, not verified.",
+   "Apple-only, so not usable on non-Apple hardware."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "864f19bf-6568-45e9-9345-8c83eb4a2bba",
+  "kind": "tool",
+  "name": "ActivityWatch (ActivityWatch/activitywatch)",
+  "urls": [
+   "https://github.com/ActivityWatch/activitywatch",
+   "https://activitywatch.net/"
+  ],
+  "summary": "Free, open-source, privacy-focused automated time tracker that records active apps, browser tabs and AFK state locally; extensible with watchers; Windows, macOS, Linux.",
+  "license_price": "MPL-2.0; ~20.1k stars (2026-12-15)",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "githubfinds.ai"
+  ],
+  "source_reels": [
+   "DgZrHKUp3mn"
+  ],
+  "facts": [
+   "GitHub API 2026-12-15: last push 2026-12-14.",
+   "Reel transcript says \"over 19,000 watchers\", likely a garbled stars figure; not verified."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "f8d49c5d-ee6e-4572-9da5-0e3562db2778",
+  "kind": "tool",
+  "name": "Lenny's Newsletter and Podcast",
+  "urls": [
+   "https://www.lennysnewsletter.com"
+  ],
+  "summary": "Product and growth newsletter and podcast by Lenny Rachitsky, a former Airbnb product lead, named as a free source for becoming a PM.",
+  "license_price": "Free and paid tiers (details not verified)",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "aishwaryainproduct"
+  ],
+  "source_reels": [
+   "DdwZ4YdKnx9"
+  ],
+  "facts": [
+   "Publisher page cites over 1.2M subscribers (Sept 2026)."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "7b7a14ff-a85b-4318-ad72-2c13f5b3b34c",
+  "kind": "tool",
+  "name": "Product Growth newsletter (Aakash Gupta)",
+  "urls": [
+   "https://www.aakashg.com/product-management-newsletters/"
+  ],
+  "summary": "Product management and AI PM newsletter by Aakash Gupta, named as a learning source for PMs.",
+  "license_price": "Paid tier ~USD 150/year per an aggregator (unverified)",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "aishwaryainproduct"
+  ],
+  "source_reels": [
+   "DdwZ4YdKnx9"
+  ],
+  "facts": [
+   "About 241k subscribers per an aggregator (unverified)."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "bdc4ff06-5861-4563-a04f-720535134fa6",
+  "kind": "tool",
+  "name": "The Product Compass (Pawel Huryn)",
+  "urls": [
+   "https://www.productcompass.pm"
+  ],
+  "summary": "AI and product management newsletter by Pawel Huryn, named as a learning source for PMs.",
+  "license_price": "Free and paid tiers (details not verified)",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "aishwaryainproduct"
+  ],
+  "source_reels": [
+   "DdwZ4YdKnx9"
+  ],
+  "facts": [
+   "About 141k subscribers per an aggregator (unverified).",
+   "Whisper misspelt the names in the reel; matched by context."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "911e29d6-c12c-4c8f-a76e-e8a1d2d02cc7",
+  "kind": "tool",
+  "name": "The Batch (Andrew Ng, deeplearning.ai)",
+  "urls": [],
+  "summary": "Weekly AI newsletter from deeplearning.ai by Andrew Ng, named as a learning source for AI PMs.",
+  "license_price": "",
+  "category": "ai-models-llm-tools",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "aishwaryainproduct"
+  ],
+  "source_reels": [
+   "DdwZ4YdKnx9"
+  ],
+  "facts": [
+   "Identity is from general knowledge; search did not return it in this review, so unverified."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "5c038acf-7336-4d7c-9031-5d563a356d26",
+  "kind": "tool",
+  "name": "math-olympiad plugin (anthropics/claude-plugins-official)",
+  "urls": [
+   "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/math-olympiad"
+  ],
+  "summary": "Claude Code plugin where a solver writes a proof, reasoning is stripped, and up to five fresh verifiers attack it blind to each other; verdicts are confirm, refute or \"no confident solution\", followed by a clean write-up. Uses more Claude usage.",
+  "license_price": "Repo-wide Apache-2.0 (plugin-level LICENSE not read); parent repo ~49.9k stars (2026-12-15)",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "skillcrate.ai"
+  ],
+  "source_reels": [
+   "DfALR_YEjGw"
+  ],
+  "facts": [
+   "Install: /plugin install math-olympiad@claude-plugins-official.",
+   "README reports 17/18 IMO and Putnam 2025 problems with 0 false positives (Anthropic's own claim, not independently verified); cites arXiv:2503.21934."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "76b6dc3b-cc71-4a2b-ba86-58b454434af7",
+  "kind": "tool",
+  "name": "Anthropic Academy (free Claude courses)",
+  "urls": [
+   "https://www.anthropic.com/learn",
+   "https://anthropic.skilljar.com/"
+  ],
+  "summary": "Anthropic's free course catalogue for Claude, hosted on Skilljar; the reel says it covers Claude Code, MCP and Agent Skills.",
+  "license_price": "Free courses (per reel and site; not fully verified)",
+  "category": "learning-careers-languages",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "pankajjyadavvv_"
+  ],
+  "source_reels": [
+   "Dg2LI9fzuUv"
+  ],
+  "facts": [
+   "Sources disagree on the course count (13 to 21).",
+   "The reel's \"Forward Deployed Engineer\" 11-course path is a creator claim, not confirmed."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "0d138b99-8a1a-4c14-b7b6-4c9776eb843c",
+  "kind": "tool",
+  "name": "Luma Flythroughs (Luma AI)",
+  "urls": [
+   "https://apps.apple.com/app/luma-flythroughs/id6450376609"
+  ],
+  "summary": "Free iPhone app from Luma AI (formerly FlyThru) that builds a 3D scene from phone footage and renders a drone-style fly-through video on Luma's servers; pitched at real-estate agents.",
+  "license_price": "Free with in-app purchases (Flythroughs Unlimited USD 12.99, Export USD 6.99 per App Store listing; current prices unverified)",
+  "category": "video-production",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "aitoolsforbusiness"
+  ],
+  "source_reels": [
+   "CwatHwHBKAs"
+  ],
+  "facts": [
+   "Verified via App Store listing and The Decoder.",
+   "One user review reports slow uploads (anecdote)."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "8b3845a5-5897-4ab2-a79e-cc84ad5c02c6",
+  "kind": "tool",
+  "name": "Claude Mythos Preview (Anthropic; not publicly available)",
+  "urls": [
+   "https://www.anthropic.com/glasswing"
+  ],
+  "summary": "Anthropic model announced for defensive cybersecurity use only; Anthropic says it does not plan general availability. Reference only, not usable by the public.",
+  "license_price": "Not publicly available",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "aifastlaners"
+  ],
+  "source_reels": [
+   "DW4iLU6O_0a"
+  ],
+  "facts": [
+   "Anthropic pages confirm Mythos Preview and Project Glasswing.",
+   "Reel claims about sandbox escape and \"scrubbed history\" are the creator's, not verified.",
+   "Later claims seen in search (export-control suspension, \"Mythos 5.1\") were not confirmed."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "21b22cb0-79c0-4192-bebe-0b6bd27f1e1c",
+  "kind": "tool",
+  "name": "Project Glasswing (Anthropic)",
+  "urls": [
+   "https://www.anthropic.com/engineering/project-glasswing"
+  ],
+  "summary": "Anthropic defensive-security programme launched 2026-04-07 that gives selected partners access to Claude Mythos Preview.",
+  "license_price": "Invite-only; $100M usage credits announced",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "aifastlaners"
+  ],
+  "source_reels": [
+   "DW4iLU6O_0a"
+  ],
+  "facts": [
+   "Launch partners include AWS, Apple, Google, Microsoft and NVIDIA (Anthropic pages)."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "57a0576d-8552-4643-8f99-79d65e8bd8bf",
+  "kind": "tool",
+  "name": "Coder (coder/coder)",
+  "urls": [
+   "https://github.com/coder/coder",
+   "https://coder.com/docs"
+  ],
+  "summary": "Self-hosted platform for cloud development environments and AI coding agents; workspaces are defined by Terraform templates and run on VMs, Kubernetes or Docker, with idle shutdown and VS Code/JetBrains support.",
+  "license_price": "AGPL-3.0 (paid Premium exists); ~17.6k stars (2026-12-15)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "gitsnacks"
+  ],
+  "source_reels": [
+   "Dg17veUMriQ"
+  ],
+  "facts": [
+   "WireGuard-based connectivity per GitHub page."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "647482bd-0534-4443-8a1e-e800303f7e7d",
+  "kind": "tool",
+  "name": "OpenWA (rmyndharis/OpenWA)",
+  "urls": [
+   "https://github.com/rmyndharis/OpenWA"
+  ],
+  "summary": "Free self-hosted WhatsApp API gateway run in Docker and called over REST, with a dashboard and webhooks. Unofficial, so WhatsApp can restrict connected numbers.",
+  "license_price": "MIT; ~17.9k stars (2026-12-15)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "gitsnacks"
+  ],
+  "source_reels": [
+   "DfzMtfRDRqu"
+  ],
+  "facts": [
+   "Uses whatsapp-web.js/Baileys (reverse-engineered clients); README warns a proxy is not a licence to spam and to keep a fallback.",
+   "Matched to the reel by name and description; several unrelated repos share the name."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "9fffda89-f9d6-423c-9cc6-da763339b0cc",
+  "kind": "tool",
+  "name": "Paperless-ngx",
+  "urls": [
+   "https://github.com/paperless-ngx/paperless-ngx"
+  ],
+  "summary": "Open-source document management system that turns scanned receipts and bills into a searchable self-hosted archive using OCR.",
+  "license_price": "GPL-3.0; ~49.3k stars (2026-12-15)",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "gitsnacks"
+  ],
+  "source_reels": [
+   "DgsRvK7IqQG"
+  ],
+  "facts": [
+   "Docker Compose recommended; the repo warns data is stored unencrypted, so run it on a trusted host with backups."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "43cc19d3-8ee1-4091-893d-7915457788e1",
+  "kind": "tool",
+  "name": "AgentVerse-OS (agentverse-os/AgentVerse-OS)",
+  "urls": [
+   "https://github.com/agentverse-os/AgentVerse-OS"
+  ],
+  "summary": "Alpha, single-user personal workspace on your own server, reachable from a browser, with Coder-based VS Code workspaces and Claude Code/Codex support.",
+  "license_price": "Licence and stars not verified",
+  "category": "ai-agents-automation",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "gitsnacks"
+  ],
+  "source_reels": [
+   "DgwyKsLi2ao"
+  ],
+  "facts": [
+   "Details come from a secondary source (byteiota.com): v0.2.0, Tailscale-only access, needs Ubuntu 22.04+, 8 GB RAM and a separate ZFS disk.",
+   "The GitHub repo itself was not opened."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "ac1cea27-98d4-483a-a4a0-af080b461746",
+  "kind": "tool",
+  "name": "OXR (SoMarkAI/OXR)",
+  "urls": [
+   "https://github.com/SoMarkAI/OXR"
+  ],
+  "summary": "Open document-parsing model that splits a PDF page into elements, picks out tables and formulas and works out reading order.",
+  "license_price": "Licence not confirmed (GitHub reports NOASSERTION; reel says Apache plus extra model terms); ~4.7k stars (2026-12-15)",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "gitsnacks"
+  ],
+  "source_reels": [
+   "DgXCHUVsE-0"
+  ],
+  "facts": [
+   "README lists 13 element types and a pluggable layout module; last push 2026-11-06.",
+   "Claims of #1 on olmOCR-Bench and OmniDocBench are the vendor's.",
+   "Reel advises checking output and reading the model licence."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "83d14f57-cbeb-4f58-8f45-2448657e8a53",
+  "kind": "tool",
+  "name": "DeskBox (Tianyu199509/DeskBox)",
+  "urls": [
+   "https://github.com/Tianyu199509/DeskBox"
+  ],
+  "summary": "Free open-source Windows desktop organiser: widgets backed by real folders (Fences-style), plus to-dos, notes, weather, media controls, clipboard history and Everything-based search. No account or cloud; Windows 10 2004+/11.",
+  "license_price": "GPL-3.0-only plus commercial dual licence from v1.6.0; ~11.2k stars (2026-12-15)",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "gitsnacks"
+  ],
+  "source_reels": [
+   "DfkgGSRmqe_"
+  ],
+  "facts": [
+   "The reel never says the name; resolved from the transcript (\"Desk box\") and an AlternativeTo listing, a good but not caption-confirmed match.",
+   "Installers signed from 1.6.3 per README; the reel says to check the installer hash."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "0ccacfbc-efa5-4ade-8347-43dc5b291e11",
+  "kind": "tool",
+  "name": "Open Vetta (openvetta/open-vetta)",
+  "urls": [
+   "https://github.com/openvetta/open-vetta"
+  ],
+  "summary": "Open-source, local-first desktop AI agent workspace: bring your own model (OpenAI-compatible or local), MCP, plugins with declared permissions, approval before sensitive commands and SSH host projects.",
+  "license_price": "Apache-2.0; ~863 stars (2026-12-15)",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "gitsnacks"
+  ],
+  "source_reels": [
+   "Dg0AJOmpPLI"
+  ],
+  "facts": [
+   "Transcript says \"Open VEDA\", treated as a transcription error given the caption."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "8e5e1739-bf82-4380-9e17-16e73d9ea0bf",
+  "kind": "tool",
+  "name": "Photoroom Video Ad Maker",
+  "urls": [
+   "https://www.photoroom.com/tools/video-generator/ad-maker"
+  ],
+  "summary": "Photoroom tool that turns a product photo into a 5-10 second video ad using an AI director that plans and scripts it; web, iOS and Android.",
+  "license_price": "Max and Ultra plans only per Photoroom; ~USD 40/month figure is marketing copy, not confirmed",
+  "category": "marketing-growth",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "jenniusmarketing"
+  ],
+  "source_reels": [
+   "Dg1bEqsy4m1",
+   "DgoSemLyK9y"
+  ],
+  "facts": [
+   "Photo limits conflict across Photoroom pages.",
+   "Both reels are endorsements/collabs by jenniusmarketing."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "d78f79e9-3374-4097-abfb-ded296521d4e",
+  "kind": "tool",
+  "name": "VPC3000 (SoundsForSamplers)",
+  "urls": [
+   "https://soundsforsamplers.sellfy.store/p/vpc3000-audio-video-daw/"
+  ],
+  "summary": "MPC-3000-style beat-making, sampling and sequencing web app that also chops and sequences video samples; runs as a standalone web app/PWA, not a plugin.",
+  "license_price": "Pay-what-you-want from USD 0 for the initial release; licence not stated",
+  "category": "music-production",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "soundsforsamplers"
+  ],
+  "source_reels": [
+   "DeW-s0ySDVb"
+  ],
+  "facts": [
+   "Vendor page only; no independent reviews found.",
+   "v1.2 adds offline mode and Bluetooth MIDI; needs a tablet or computer; project transfer to MPC 2000+ hardware."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "69b95605-1d85-42c2-bf49-da64e969d8f5",
+  "kind": "guide",
+  "name": "Kubernetes: Running is not Ready",
+  "urls": [],
+  "summary": "A Pod can be Running without being Ready; only Ready pods are added as Service endpoints and receive traffic.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "cloud_enginnering"
+  ],
+  "source_reels": [
+   "DcTrMFFoO_s"
+  ],
+  "facts": [
+   "Caption only; the reel has no audio.",
+   "Matches standard Kubernetes readiness behaviour."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "17f4773e-1665-4926-ac9c-c39011f9df96",
+  "kind": "guide",
+  "name": "Reel tip: hook viewers in the first phrase",
+  "urls": [],
+  "summary": "Creator tip: open every reel with a strong first phrase.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "weglowsocial"
+  ],
+  "source_reels": [
+   "CW3TqukFTeY"
+  ],
+  "facts": [
+   "Generic creator advice; creator opinion, not verified."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "0959d60e-4993-49fe-b2c4-ab1ca787069c",
+  "kind": "guide",
+  "name": "Reel tip: use your own personal flair and format",
+  "urls": [],
+  "summary": "Creator tip: develop your own style and format for reels.",
+  "license_price": "",
+  "category": "content-creator-economy",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "weglowsocial"
+  ],
+  "source_reels": [
+   "CW3TqukFTeY"
+  ],
+  "facts": [
+   "Generic creator advice; creator opinion, not verified."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "33fb5ad7-ddfd-4a95-87d1-35dcc1452be1",
+  "kind": "guide",
+  "name": "Reel tip: make viewers feel something",
+  "urls": [],
+  "summary": "Creator tip: reels that spark emotion perform better.",
+  "license_price": "",
+  "category": "content-creator-economy",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "weglowsocial"
+  ],
+  "source_reels": [
+   "CW3TqukFTeY"
+  ],
+  "facts": [
+   "Generic creator advice; creator opinion, not verified."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "1cb527f9-9801-4972-801f-545906509346",
+  "kind": "guide",
+  "name": "Pixel-art sword attack animation",
+  "urls": [],
+  "summary": "Pixel-art tutorial on animating a sword attack, from Slynyrd's Pixelblog (tutorial 17). Only the title was captured; the steps were not shown.",
+  "license_price": "",
+  "category": "art-drawing",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "godot_engine"
+  ],
+  "source_reels": [
+   "Bn6WNsDFs8O"
+  ],
+  "facts": [
+   "2018 repost; caption is the only source."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "058209a8-f12f-4d73-83e1-d59574a44a94",
+  "kind": "guide",
+  "name": "Bullet-impact particles and a dynamic crosshair in Godot",
+  "urls": [],
+  "summary": "Showcase of bullet-impact particle effects and a dynamically updated crosshair in a low-poly Godot shooter. Shows the result only, no how-to.",
+  "license_price": "",
+  "category": "game-dev",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "godot_engine"
+  ],
+  "source_reels": [
+   "BlHqEdmDSP3"
+  ],
+  "facts": [
+   "2018 repost; no method detail."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "7f316b3a-abbc-4927-a5b3-b5ef47f76aa3",
+  "kind": "guide",
+  "name": "Vitamin or painkiller: a product test",
+  "urls": [],
+  "summary": "Ask whether your product is a vitamin (nice to have) or a painkiller (solves a pain).",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "productmanagerjob"
+  ],
+  "source_reels": [
+   "CqvOt_DLLTg"
+  ],
+  "facts": [
+   "Well-known product management heuristic; caption is the whole content."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "b1c7b678-e57a-4340-9095-834cfb960c32",
+  "kind": "guide",
+  "name": "Cinematic look in CapCut with Warm Film filter and colour grading",
+  "urls": [],
+  "summary": "Add the Warm Film filter then adjust colour grading in CapCut for a cinematic look, shown with before and after. Exact slider values were not captured.",
+  "license_price": "",
+  "category": "video-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "creator_lucky1"
+  ],
+  "source_reels": [
+   "DfgRG_dTl5r"
+  ],
+  "facts": [
+   "Caption names the filter but not the settings."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "79647a44-182a-4791-9934-00a87e061f2c",
+  "kind": "guide",
+  "name": "Counter melody for instant mood",
+  "urls": [],
+  "summary": "Add a counter melody that complements the main melody to give a simple idea mood; the demo uses melody, counter melody and bass line.",
+  "license_price": "",
+  "category": "music-production",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "music_production_tips_"
+  ],
+  "source_reels": [
+   "CQ_lGvsLPJl"
+  ],
+  "facts": [
+   "Common composition technique; credited to SolState."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "675ddb53-0e5a-4614-8d53-6b386666dd2a",
+  "kind": "guide",
+  "name": "Layer different MIDI parts instead of doubling",
+  "urls": [],
+  "summary": "When layering sounds, have each layer play different MIDI rather than the same part, for richer textures.",
+  "license_price": "",
+  "category": "music-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "music_production_tips_"
+  ],
+  "source_reels": [
+   "CQ9AWMJNoho"
+  ],
+  "facts": [
+   "Producer opinion, not verified; credited to SolState."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "18526a1d-c246-4ae6-8dd5-4a3836a72fb0",
+  "kind": "guide",
+  "name": "A subtle arp layer adds movement",
+  "urls": [],
+  "summary": "A quiet, slightly wobbly arpeggio layer adds movement to a sound.",
+  "license_price": "",
+  "category": "music-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "music_production_tips_"
+  ],
+  "source_reels": [
+   "CQ9AWMJNoho"
+  ],
+  "facts": [
+   "Producer opinion, not verified."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "c9732309-df9a-4c98-8405-19af643c11cc",
+  "kind": "guide",
+  "name": "Add a layer underneath for a fuller sound",
+  "urls": [],
+  "summary": "Adding a layer underneath the main sound makes it smoother and fuller.",
+  "license_price": "",
+  "category": "sound-engineering-design",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "music_production_tips_"
+  ],
+  "source_reels": [
+   "CQ9AWMJNoho"
+  ],
+  "facts": [
+   "Producer opinion, not verified."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "3a1f8d2d-a586-463b-80fc-3534bbfedda2",
+  "kind": "guide",
+  "name": "After Effects: day-to-night from layered Illustrator art",
+  "urls": [],
+  "summary": "Take a free vector with day and night versions, split it into layers in Illustrator, save as .ai, import into After Effects as a composition, then colour-grade the layers. The grading steps were not captured.",
+  "license_price": "",
+  "category": "motion-graphics-animation",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "motiongraphics.agency"
+  ],
+  "source_reels": [
+   "CmbPGNJo3PP"
+  ],
+  "facts": [
+   "Transcript covers only the first ~75 s."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "fb8c1ae7-d3d6-4be5-9a28-77ddd1bb862e",
+  "kind": "guide",
+  "name": "After Effects: shape-layer morph animation (table to closet)",
+  "urls": [],
+  "summary": "Morph one object into another by redrawing the photo with shape layers (rectangle tool, eyedropper fill, no stroke), animating parts and finishing with a bounce.",
+  "license_price": "",
+  "category": "motion-graphics-animation",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "motiongraphics.agency"
+  ],
+  "source_reels": [
+   "Cl3Zg8cNJ4c"
+  ],
+  "facts": [
+   "Transcript is cut off at 75 s."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "00f2c8f1-1617-46c6-925b-ca274bd94395",
+  "kind": "guide",
+  "name": "After Effects bounce (overshoot) expression",
+  "urls": [],
+  "summary": "Bounce expression using amp, freq and decay with velocityAtTime on the nearest keyframe; the expression text is in the caption.",
+  "license_price": "",
+  "category": "motion-graphics-animation",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "motiongraphics.agency"
+  ],
+  "source_reels": [
+   "Cl3Zg8cNJ4c"
+  ],
+  "facts": [
+   "Caption carries the expression."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "d12cde36-6111-4f41-b81f-c3b8e705263b",
+  "kind": "guide",
+  "name": "Kafka speed: sequential writes and the OS page cache",
+  "urls": [],
+  "summary": "Kafka appends sequentially and relies on the OS page cache rather than a JVM heap cache.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DfEqfWBCCMp"
+  ],
+  "facts": [
+   "Matches a pinned commenter's summary; Hindi transcript was garbled, caption and comments used."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "cfd81313-e0fd-4856-ad43-ec44e8a934c8",
+  "kind": "guide",
+  "name": "Kafka speed: batching and compression per request",
+  "urls": [],
+  "summary": "Producers batch messages and compress them per request to cut overhead.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DfEqfWBCCMp"
+  ],
+  "facts": [
+   "From caption and comments."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "68cb91cd-6262-451c-b263-7fc5c15097a5",
+  "kind": "guide",
+  "name": "Kafka speed: zero-copy sendfile",
+  "urls": [],
+  "summary": "Data goes from the page cache to the network with sendfile, avoiding copies through user space.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DfEqfWBCCMp"
+  ],
+  "facts": [
+   "From caption and comments."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "a4321d14-81d4-4f08-8c5e-a68f79157731",
+  "kind": "guide",
+  "name": "Kafka speed: segment-based retention",
+  "urls": [],
+  "summary": "Logs are split into segments and retention deletes whole segments.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DfEqfWBCCMp"
+  ],
+  "facts": [
+   "From caption and comments."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "4dac9abe-1d23-43c2-9f62-5777b5d86290",
+  "kind": "guide",
+  "name": "Serve hot data from Redis as pre-serialised bytes",
+  "urls": [],
+  "summary": "Zerodha Kite handles 1M+ concurrent users at market open by keeping ready-to-send bytes in Redis so the database and JSON encoding stay off the busy path.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DgPDFd1SHIK"
+  ],
+  "facts": [
+   "Figures are the creator citing zerodha.tech (2020-2021); not independently checked."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "3bd05399-de5b-45f2-959e-c6ee2f8ea82f",
+  "kind": "guide",
+  "name": "ETag and 304 Not Modified to save bandwidth",
+  "urls": [],
+  "summary": "Return 304 with an empty body when data is unchanged, using ETags.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DgPDFd1SHIK"
+  ],
+  "facts": [
+   "From the Zerodha Kite explainer; creator's claim."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "b5197999-4ae8-4beb-85e5-1369e50cd65e",
+  "kind": "guide",
+  "name": "Push live prices over WebSockets instead of polling",
+  "urls": [],
+  "summary": "A small Go \"ticker\" service pushes price updates over WebSockets; a commenter notes monitoring updater lag to avoid stale data.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DgPDFd1SHIK"
+  ],
+  "facts": [
+   "From the Zerodha Kite explainer; creator's claim."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "9da1699b-c29a-47b7-a222-88e6f2fc1ca3",
+  "kind": "guide",
+  "name": "Fix the query and scale up before adding databases",
+  "urls": [],
+  "summary": "Fix queries and indexes and scale the machine up before sharding; the reel cites Postgres with 4 shards and about 20 TB.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DgPDFd1SHIK"
+  ],
+  "facts": [
+   "Figures are the creator's; not independently checked."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "ffda7972-4987-4be3-beb7-9631157fd419",
+  "kind": "guide",
+  "name": "PostgreSQL write skew under Repeatable Read; fix with Serializable",
+  "urls": [],
+  "summary": "Repeatable Read still allows write skew (two transactions both insert and oversell seats, 101 of 100). Serializable, implemented as serializable snapshot isolation, prevents it.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "Df9u0iGiEw5"
+  ],
+  "facts": [
+   "Matches standard PostgreSQL isolation behaviour; not re-verified against docs."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "f5430b41-4d7d-45df-92a1-ffeb699b78a9",
+  "kind": "guide",
+  "name": "How UPI routes payments: NPCI switch, VPA and net settlement",
+  "urls": [],
+  "summary": "System-design explainer: NPCI acts as a central switch between banks, payers use VPAs (name@upi), banks debit and credit their own books and money settles later in net batches. Creator's claim, not verified, not advice.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": true,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DfZy-yOiNII"
+  ],
+  "facts": [
+   "Not checked against NPCI documentation."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "2e379259-8aa6-4738-ae21-1eb2eced9f11",
+  "kind": "guide",
+  "name": "Zanzibar: relationship-based access control and zookies",
+  "urls": [
+   "https://research.google/pubs/zanzibar-googles-consistent-global-authorization-system/",
+   "https://www.usenix.org/conference/atc19/presentation/pang"
+  ],
+  "summary": "Google Zanzibar stores relationships (user to team to document, nested groups) instead of plain roles; zookies are consistency tokens so permission checks use a snapshot no older than the last change.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DfrP-nAiNu8"
+  ],
+  "facts": [
+   "USENIX ATC 2019 paper (Pang et al.): trillions of ACLs, millions of checks per second, p95 under 10 ms, over 99.999% availability."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "f4dcb609-497d-4442-8ae8-f6dc2e158505",
+  "kind": "guide",
+  "name": "HTTP/1.1 vs HTTP/2 vs HTTP/3",
+  "urls": [],
+  "summary": "HTTP/1.1 sends one request at a time per connection; HTTP/2 multiplexes streams but TCP loss stalls all; HTTP/3 uses QUIC over UDP with independent streams, a combined handshake and connection IDs that survive network switches.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "Df7S8tiCVp1"
+  ],
+  "facts": [
+   "Matches RFC 9113, 9114 and 9000; Hindi transcript partly garbled."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "8aa0a165-863f-494a-8350-abb4cea7c1d5",
+  "kind": "guide",
+  "name": "Kafka as an append-only log with offsets, partitions and consumer groups",
+  "urls": [],
+  "summary": "Kafka is a distributed commit log: consumers read at their own pace and can rewind, topics split into partitions, and a consumer group has one consumer per partition.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DfEUkZDio-c"
+  ],
+  "facts": [
+   "Transcript truncated at 75 s; the sequential-IO part was not captured."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "a7e0543e-7e02-4835-bfa6-97a145f4b45c",
+  "kind": "guide",
+  "name": "Scalability vs availability vs reliability",
+  "urls": [],
+  "summary": "Three different problems: scalability (performance under load), availability (uptime, e.g. 99.9% is about 9 h/yr down) and reliability (correct results, no double charge on retry). More servers only fix scalability.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DfXQAwCCcGa"
+  ],
+  "facts": [
+   "Uptime figures are standard (99.9% ~8.8 h/yr, 99.99% ~52.6 min)."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "f662632f-83fe-4d2b-94e4-a0baeffb82a6",
+  "kind": "guide",
+  "name": "Objects and associations model over MySQL (Facebook TAO)",
+  "urls": [],
+  "summary": "Facebook serves its social graph with MySQL plus Memcache, modelled as objects and typed associations.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "Df3nkLUCzz0"
+  ],
+  "facts": [
+   "The \"1 quadrillion queries per day\" figure is the creator's claim.",
+   "Hindi transcript garbled."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "1cf61590-2a36-4b95-893a-bc59f3b70673",
+  "kind": "guide",
+  "name": "Thundering herd on cache expiry",
+  "urls": [],
+  "summary": "When a hot cache entry expires, many requests hit the database at once; Facebook's TAO service uses leader and follower caches in front of MySQL to absorb it.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "Df3nkLUCzz0"
+  ],
+  "facts": [
+   "Creator's explanation; not re-fetched from the TAO paper."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "b64a090d-294e-431c-be02-45b702ecfb5e",
+  "kind": "guide",
+  "name": "Monolith vs microservices trade-off",
+  "urls": [],
+  "summary": "Amazon Prime Video moved a monitoring tool from microservices back to a monolith, cutting infra cost about 90%; Segment merged 140+ services into one. Split services only when teams block each other or loads differ sharply.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DfbcT3-CfCl"
+  ],
+  "facts": [
+   "The 90% figure is the creator's claim."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "c2436b41-cc5e-445d-9b41-43e86e6630e7",
+  "kind": "guide",
+  "name": "Cross-service network and storage transfer can dominate cost",
+  "urls": [],
+  "summary": "In microservices, data moving between services can become the main cost.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "backendlore"
+  ],
+  "source_reels": [
+   "DfbcT3-CfCl"
+  ],
+  "facts": [
+   "From the same monolith vs microservices reel; creator's claim."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "f741c692-2ad5-47a6-b32b-4e6a318e0b89",
+  "kind": "guide",
+  "name": "Five-step path into product management",
+  "urls": [],
+  "summary": "Creator's five steps: prepare for the role, learn technical concepts (APIs, metrics), do mock interviews with real PMs, cold-message for referrals, apply widely across industries.",
+  "license_price": "",
+  "category": "learning-careers-languages",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "aishwaryainproduct"
+  ],
+  "source_reels": [
+   "DeNe4dvKqNr"
+  ],
+  "facts": [
+   "Creator's claim of being a Google PM is not verified; career advice only."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "fc4a422e-d4e9-4887-b0c4-9eeaa3c52149",
+  "kind": "guide",
+  "name": "PM technical literacy: APIs, build effort, data, system basics",
+  "urls": [],
+  "summary": "PMs need not code but should know APIs, how products are built (quick vs hard changes), data and metrics, and system basics. The full list is gated behind a comment.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "aishwaryainproduct"
+  ],
+  "source_reels": [
+   "DermtyRyZHH"
+  ],
+  "facts": [
+   "Creator advice."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "33ce3766-b663-4894-97f1-61ce214e36e0",
+  "kind": "guide",
+  "name": "PM interview failure: skill gap, practise aloud, apply before ready",
+  "urls": [],
+  "summary": "Treat a failed interview as a fixable skill gap, practise product decisions out loud, and keep applying before you feel ready.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "aishwaryainproduct"
+  ],
+  "source_reels": [
+   "DgP6VkEI6T_"
+  ],
+  "facts": [
+   "Personal-story advice."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "7e80268a-c66f-4351-b40f-eb9c2920c428",
+  "kind": "guide",
+  "name": "Dropdown menu: nested hover radius (outer minus gap)",
+  "urls": [],
+  "summary": "For menu hover states, set the inner radius to the outer radius minus the gap.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "getstir.dev"
+  ],
+  "source_reels": [
+   "DgsmhCYBAwZ"
+  ],
+  "facts": [
+   "Vendor reel (getstir.dev) also promotes its Stir skill; that claim is unverified."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "2e6826ba-4137-4b19-8e24-c586c463dc30",
+  "kind": "guide",
+  "name": "Dropdown menu: safe-triangle hover for submenus",
+  "urls": [],
+  "summary": "Use a safe-triangle area so a submenu does not snap shut when the pointer moves diagonally toward it.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "getstir.dev"
+  ],
+  "source_reels": [
+   "DgsmhCYBAwZ"
+  ],
+  "facts": [
+   "Standard UI practice."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "26184b5c-3e65-4b02-8ba2-c0e453be395c",
+  "kind": "guide",
+  "name": "Five fixes for premium-feeling dropdown menus",
+  "urls": [],
+  "summary": "Uniform tall rows; one icon family with quieter right-aligned shortcuts and delete separated at the bottom; matched hover radius; animation that grows from the trigger button; safe-triangle submenu hover.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "getstir.dev"
+  ],
+  "source_reels": [
+   "DgsmhCYBAwZ"
+  ],
+  "facts": [
+   "Standard UI practice per the reel."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "bfda5bfe-f6de-467f-a398-f7bbd5eea8a1",
+  "kind": "guide",
+  "name": "Three-layer tinted box-shadow",
+  "urls": [],
+  "summary": "A single grey blur shadow looks dirty. Stack a 1px ring, a tight contact shadow and a soft ambient shadow with negative spread, tint them with a deep shade of the background and grow all three on hover.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "getstir.dev"
+  ],
+  "source_reels": [
+   "Dg25zbEB6pn"
+  ],
+  "facts": [
+   "Creator's design advice; consistent with common layered-shadow practice."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "b38c65ab-e7df-458e-a1d7-6fc960f326c4",
+  "kind": "guide",
+  "name": "CSS text-wrap: balance for short headings",
+  "urls": [
+   "https://developer.mozilla.org/en-US/docs/Web/CSS/text-wrap"
+  ],
+  "summary": "Avoid a lone word on a headline's last line: text-wrap: balance equalises lines for short slogans but squeezes real sentences, so fix the wording first.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "getstir.dev"
+  ],
+  "source_reels": [
+   "Dg7nvfjwA97"
+  ],
+  "facts": [
+   "MDN: balance suits short text (limit ~6 lines in Chromium, 10 in Firefox); text-wrap is Baseline widely available since March 2024."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "a2087b40-a66d-4544-a7ca-9fe071193cc6",
+  "kind": "guide",
+  "name": "CSS text-wrap: pretty for body text",
+  "urls": [
+   "https://developer.mozilla.org/en-US/docs/Web/CSS/text-wrap"
+  ],
+  "summary": "text-wrap: pretty favours fewer orphans for body copy and long headings, at some speed cost. The reel says only \"Text Wrap\", so this is inferred.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "getstir.dev"
+  ],
+  "source_reels": [
+   "Dg7nvfjwA97"
+  ],
+  "facts": [
+   "MDN confirms the behaviour; the reel's exact property is inferred."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "b840558c-5526-478a-b8f8-af911cfa44e6",
+  "kind": "guide",
+  "name": "Context-isolated adversarial verification",
+  "urls": [],
+  "summary": "Have a verifier see only the clean result, with the solver's reasoning stripped, and attack it independently; used by Anthropic's math-olympiad plugin.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "skillcrate.ai"
+  ],
+  "source_reels": [
+   "DfALR_YEjGw"
+  ],
+  "facts": [
+   "Described in the plugin README; the validation figures are Anthropic's own claim."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "df7d568b-c832-42ff-b7ca-768874e0bf78",
+  "kind": "guide",
+  "name": "Use AI for speed, not dependency",
+  "urls": [],
+  "summary": "Use AI to speed up work you could do yourself, checking and editing the output. Test: could you do the work without AI? If not, rebuild the skill first.",
+  "license_price": "",
+  "category": "mindset-philosophy",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "growthaddicted.india"
+  ],
+  "source_reels": [
+   "DdGfGCrqZKN"
+  ],
+  "facts": [
+   "Opinion; Hindi transcript partly garbled."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "03155070-8c24-4f8a-8c9d-c4e95bb61956",
+  "kind": "guide",
+  "name": "Never paste five kinds of sensitive data into ChatGPT",
+  "urls": [],
+  "summary": "Avoid pasting client names and addresses, passwords and login codes, contracts and real-price quotes, bank details and revenue, or employee health information. Creator's claim, not verified, not security advice.",
+  "license_price": "",
+  "category": "security-privacy",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "jesse_ai_"
+  ],
+  "source_reels": [
+   "DfpcCrcAeHw"
+  ],
+  "facts": [
+   "Creator's checklist."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "9e37526f-a897-4296-9c16-d615c5249be7",
+  "kind": "guide",
+  "name": "Turn off \"Improve the model for everyone\" in ChatGPT",
+  "urls": [],
+  "summary": "If you still use ChatGPT, switch off \"Improve the model for everyone\" under Settings > Data controls so new chats are not used for training. Creator's claim, not verified, not security advice.",
+  "license_price": "",
+  "category": "security-privacy",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "jesse_ai_"
+  ],
+  "source_reels": [
+   "DfpcCrcAeHw"
+  ],
+  "facts": [
+   "The setting path was not re-checked in OpenAI docs."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "00a802ef-ad41-4561-9111-924c8d963427",
+  "kind": "guide",
+  "name": "Automated cold-outreach pipeline and how to opt out",
+  "urls": [],
+  "summary": "Explains the four-step automated cold-email pipeline (LinkedIn scraper, email-guessing database, verifier, AI first lines, 3-email sequence) and says three settings remove you. The settings are not specified in the reel.",
+  "license_price": "",
+  "category": "security-privacy",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "chloe.onloop"
+  ],
+  "source_reels": [
+   "DggSx-lMHDm"
+  ],
+  "facts": [
+   "No tools named; links offered by comment."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "073fb146-390c-4e2d-9138-68a7e00adef8",
+  "kind": "guide",
+  "name": "Start freelancing with the resources you have",
+  "urls": [],
+  "summary": "You need skills, a portfolio, a profile and communication, not a degree or expensive laptop; a phone suffices for Canva design, social media or content writing, a laptop is needed for pro video editing.",
+  "license_price": "",
+  "category": "freelancing-remote-work",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "growthaddicted.india"
+  ],
+  "source_reels": [
+   "DgzbT19h-JE"
+  ],
+  "facts": [
+   "Creator opinion; Hindi."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "a2e641fc-19a1-44e6-91ba-a1a0a1835b25",
+  "kind": "guide",
+  "name": "Python: download a YouTube playlist with yt-dlp",
+  "urls": [],
+  "summary": "Script: import yt_dlp, set the playlist URL, pass an options dict (best format, mp4 merge, output template with a folder per playlist), then call download.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "pycode.dev"
+  ],
+  "source_reels": [
+   "DWneZjasQlH"
+  ],
+  "facts": [
+   "Downloading content you lack rights to may breach terms."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "3cbc9e38-3371-49fe-a45c-d1eecf086800",
+  "kind": "guide",
+  "name": "Python recursion with a base case",
+  "urls": [],
+  "summary": "A function calls itself with times - 1 until the base case times == 0; shown printing a message 10 times.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "pycode.dev"
+  ],
+  "source_reels": [
+   "DZq7-tYxDIJ"
+  ],
+  "facts": [
+   "Beginner tutorial."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "4944d0d3-6719-4f27-9e8e-8b4af2d9448d",
+  "kind": "guide",
+  "name": "Python loop exercise: right-angled star triangle",
+  "urls": [],
+  "summary": "for i in range(1,6): print(\"* \"*i) prints a right-angled triangle of stars.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "pycode.dev"
+  ],
+  "source_reels": [
+   "DYXXNKNNBQP"
+  ],
+  "facts": [
+   "Beginner exercise."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "35d38290-f47d-40dc-a226-8950b97bab45",
+  "kind": "guide",
+  "name": "Python nested-loop hollow star pattern",
+  "urls": [],
+  "summary": "Print a hollow pyramid-style star pattern using nested loops, leading spaces and an if/else on edge positions.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "pycode.dev"
+  ],
+  "source_reels": [
+   "DWv7DT4jbB2"
+  ],
+  "facts": [
+   "Beginner exercise."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "6c00d2e5-0140-4b37-8dc9-6b12dc2c3661",
+  "kind": "guide",
+  "name": "Solve problems customers do not yet know to ask about",
+  "urls": [],
+  "summary": "Product thinking: solve the problems users do not yet know to ask about, not only the ones they request.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "productised"
+  ],
+  "source_reels": [
+   "C8TwDa3oLrJ"
+  ],
+  "facts": [
+   "Quote clip; opinion."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "a2513873-0e04-41bc-afae-29a5beaca30c",
+  "kind": "guide",
+  "name": "Personalisation as a feature: themes, backgrounds and app icons (Revolut)",
+  "urls": [],
+  "summary": "Product inspiration: Revolut lets users set themes per bank account, upload backgrounds and pick app icons. Banking claims are the creator's, not verified, not advice.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "productised"
+  ],
+  "source_reels": [
+   "C74b6gdNJS-"
+  ],
+  "facts": [
+   "Feature description is the creator's; not independently checked."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "48655df3-e44f-443b-939b-72bddd7e5c9f",
+  "kind": "guide",
+  "name": "App UX teardown: loading screen, round cards, light background, hidden game",
+  "urls": [],
+  "summary": "Teardown of a coffee chain's app: eye-catching loading screen, clean UI, round-edged cards for a premium feel, light background so drinks stand out, and a hidden Snake game to build habit.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "productised"
+  ],
+  "source_reels": [
+   "C7yvtCjtzfV"
+  ],
+  "facts": [
+   "Design observations only; brand per caption, not otherwise verified."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "a320e0fd-798c-42a3-add9-d913e4457a06",
+  "kind": "guide",
+  "name": "Grayscale-screenshot check for AI-generated pages",
+  "urls": [],
+  "summary": "AI defaults to the average look (purple gradient, gradient headline, neon glow, glass cards). Screenshot the page in grayscale: if hierarchy survives, colour was not faking it. Pick one deliberate accent colour.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "aitipsbyai"
+  ],
+  "source_reels": [
+   "DgnNHcIuT52"
+  ],
+  "facts": [
+   "Skit format; the pasted prompt was not shown."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "efb25347-dfc0-4b34-86c8-92c83f6a38a9",
+  "kind": "guide",
+  "name": "Grant paid access only from the signed Stripe webhook",
+  "urls": [
+   "https://docs.stripe.com/checkout/fulfillment",
+   "https://docs.stripe.com/webhooks/signatures"
+  ],
+  "summary": "A /success page does not prove payment. Test by opening /success and /success?session_id=anything as a free user, and grant Pro only in the signature-verified webhook (checkout.session.completed or invoice.paid).",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "aitipsbyai"
+  ],
+  "source_reels": [
+   "DgP6SpHOLjK"
+  ],
+  "facts": [
+   "Matches Stripe docs on fulfilment and signature verification."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "67a2e721-03cf-43ae-9f84-f765d87b3b1e",
+  "kind": "guide",
+  "name": "Secure team invites: single-email, single-use, 48 h expiry, lowest role",
+  "urls": [],
+  "summary": "A never-expiring, email-unbound invite link lets anyone become admin. Bind invites to one email, make them single-use, expire in 48 hours and start at the lowest role; test with an old invite from a different account.",
+  "license_price": "",
+  "category": "security-privacy",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "aitipsbyai"
+  ],
+  "source_reels": [
+   "DgqoyYgvuOe"
+  ],
+  "facts": [
+   "Skit; matches standard invite-token practice, not independently verified."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "ddf36378-4622-4b5a-8e4c-e3c783bc2d41",
+  "kind": "guide",
+  "name": "Claude Code Stop and Notification hooks with a push notification",
+  "urls": [
+   "https://code.claude.com/docs/en/hooks"
+  ],
+  "summary": "A Stop hook fires when Claude finishes a turn and a Notification hook when it needs you; point both at a push notification so you stop watching the terminal.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "source_creators": [
+   "aitipsbyai"
+  ],
+  "source_reels": [
+   "DgpjhUuBYzT"
+  ],
+  "facts": [
+   "Verified on code.claude.com hooks docs 2026-12-15: Notification fires on permission/idle prompts and cannot block."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "2be8d26d-62f9-4332-bef4-e08eb884e79a",
+  "kind": "guide",
+  "name": "Check robots.txt for Disallow: / and add the site to Search Console",
+  "urls": [],
+  "summary": "A site had 0 Google visitors for 6 weeks because robots.txt said Disallow: / (a build environment variable was missing). Fix the file, then add the site to Google Search Console.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "aitipsbyai"
+  ],
+  "source_reels": [
+   "Dgrt_7ktko9"
+  ],
+  "facts": [
+   "Skit; fictional scenario."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "f298c2bc-ba44-460f-86a6-f3379c2c6028",
+  "kind": "guide",
+  "name": "Prompt-injection defence for chatbots",
+  "urls": [],
+  "summary": "A bot cannot tell your rules from a customer's text. Delimit user text as untrusted, limit what the bot can do, enforce limits (e.g. refunds) with a server-side check, and red-team your own bot.",
+  "license_price": "",
+  "category": "security-privacy",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "aitipsbyai"
+  ],
+  "source_reels": [
+   "DgoStDbMNnv"
+  ],
+  "facts": [
+   "Skit; fictional."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "89f84312-7cce-4e8a-90be-bfd33ccae197",
+  "kind": "guide",
+  "name": "Save feedback as persistent rules in CLAUDE.md",
+  "urls": [],
+  "summary": "Say what worked (\"short answers, code first, ask before deleting\") and save it as a rule in CLAUDE.md or project instructions so every new chat starts with it.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "aitipsbyai"
+  ],
+  "source_reels": [
+   "DgSFPtzKacM"
+  ],
+  "facts": [
+   "Standard Claude Code usage."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "9160cfbe-4f9f-4f41-8b76-9db86b2b4f65",
+  "kind": "guide",
+  "name": "Prevent account enumeration: identical responses on signup, login and reset",
+  "urls": [],
+  "summary": "\"User already registered\" on signup leaks whether an email uses your app. Return the same message and status code or redirect for signup, login and forgot-password.",
+  "license_price": "",
+  "category": "security-privacy",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "aitipsbyai"
+  ],
+  "source_reels": [
+   "DgUcJLjhJ8t"
+  ],
+  "facts": [
+   "Standard OWASP-style practice; not re-verified."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "61463d2f-79c8-454e-8f46-5d39aff4260d",
+  "kind": "guide",
+  "name": "Verify schema changes in the table editor before deploying",
+  "urls": [],
+  "summary": "A migration an AI wrote but never ran left 214 paying users on the free plan for four days. Run the SQL, check the column exists in the database table editor, then deploy.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "source_creators": [
+   "aitipsbyai"
+  ],
+  "source_reels": [
+   "DgOdmBQuZ4Q"
+  ],
+  "facts": [
+   "Skit; fictional."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "a74adc45-2ba1-40f4-81fa-abc7a659dd1a",
+  "kind": "guide",
+  "name": "Prioritise a funnel: cheapest to fix, fastest to test, highest leverage",
+  "urls": [],
+  "summary": "When every stage loses 50%, do not chase the biggest bar; fix the stage that is cheapest to fix, fastest to test and highest leverage (the creator's answer: payment completion).",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "productmanagement__"
+  ],
+  "source_reels": [
+   "DbVqhghom0I"
+  ],
+  "facts": [
+   "PM interview framing; opinion."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "6bd57698-c428-49df-9027-4f4668e42451",
+  "kind": "guide",
+  "name": "New PM first 90 days: listen first, ask the problem, partner with engineers",
+  "urls": [],
+  "summary": "Avoid shipping in week one (listen for a month to users, devs, sales, support), saying yes to everyone (ask what problem is being solved) and treating engineers as a delivery team.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "productmanagement__"
+  ],
+  "source_reels": [
+   "DgxkzSeIP7i"
+  ],
+  "facts": [
+   "Career advice; checklist gated behind a comment."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "98e4c38e-31ae-40e1-9082-718a233b3803",
+  "kind": "guide",
+  "name": "Generative AI vs agentic AI",
+  "urls": [],
+  "summary": "Generative AI answers one prompt; agentic AI plans and completes multi-step tasks, shown as a flight-booking flow of intent, search, compare, decision, authentication and booking agents.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "productmanagement__"
+  ],
+  "source_reels": [
+   "DRNz1R1jPdS"
+  ],
+  "facts": [
+   "Concept explainer."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "d106b739-93ad-4284-988d-11dc11e084b3",
+  "kind": "guide",
+  "name": "Borrow a trending character to stop the scroll in product ads",
+  "urls": [],
+  "summary": "Collab idea: combine a product photo with a trending character (a GTA 6 character here) to stop the scroll. Effectiveness is the creator's claim; using third-party characters may raise IP issues.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "jenniusmarketing"
+  ],
+  "source_reels": [
+   "DgoSemLyK9y"
+  ],
+  "facts": [
+   "Not verified."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "b0099282-e2e7-4cab-96f1-093993ff0840",
+  "kind": "guide",
+  "name": "CapCut cartoon-face effect",
+  "urls": [],
+  "summary": "Day 3 of a Telugu CapCut series: add a cartoon face effect. The steps could not be recovered; the caption gives only the topic.",
+  "license_price": "",
+  "category": "video-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "creator_lucky1"
+  ],
+  "source_reels": [
+   "DfcTWZEzKex"
+  ],
+  "facts": [
+   "Transcript garbled."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "93611b5b-f26c-4514-b1ac-37df8c615da0",
+  "kind": "unidentified",
+  "name": "Slynyrd Pixelblog (slynyrd.com/blog) pixel-art tutorials",
+  "urls": [
+   "https://slynyrd.com/blog"
+  ],
+  "summary": "Pixel-art tutorial blog named in a 2018 Godot repost for a sword attack animation. The site was not opened, so details are unconfirmed.",
+  "license_price": "",
+  "category": "art-drawing",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "godot_engine"
+  ],
+  "source_reels": [
+   "Bn6WNsDFs8O"
+  ],
+  "facts": [
+   "Only the caption and blog URL were available."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "e9130582-0c01-4ad2-93ee-bfdba491e1ef",
+  "kind": "unidentified",
+  "name": "Retarget Baker (AssetBench, name unconfirmed)",
+  "urls": [
+   "https://assetbench.co.uk"
+  ],
+  "summary": "Promo for a browser tool that bakes Mixamo/BVH/FBX/VRMA animations onto a rigged GLB/FBX/VRM/Collada character. The vendor site does not list this name; probably the FBX Retarget Animation tool (inference).",
+  "license_price": "",
+  "category": "game-dev",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "1349assetbench"
+  ],
+  "source_reels": [
+   "Dgbco-xTZbc"
+  ],
+  "facts": [
+   "AssetBench pricing (vendor page 2026-12-15): Basic free with 3 downloads per tool; GBP 4.99 one tool; GBP 7.99/month; GBP 39.99 lifetime."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "978aa487-2e62-40e5-9c48-baea9d379beb",
+  "kind": "unidentified",
+  "name": "Variant Forge (AssetBench, not found on vendor site)",
+  "urls": [
+   "https://assetbench.co.uk"
+  ],
+  "summary": "Ad for a browser tool that generates up to 50 colour/texture variations of a 3D model, locks materials and batch-exports GLB/glTF/OBJ+MTL and PNG in one ZIP. It was not on the fetched vendor page, so vendor claims only.",
+  "license_price": "",
+  "category": "3d-modelling",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "1349assetbench"
+  ],
+  "source_reels": [
+   "DgjSHeKPgVu"
+  ],
+  "facts": [
+   "assetbench.co.uk describes 38 browser tools; Variant Forge was not among those fetched."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "1f4638c3-d504-4855-ac2e-3ae7200c31a5",
+  "kind": "unidentified",
+  "name": "Unnamed interactive chemistry website",
+  "urls": [],
+  "summary": "Promo for an unnamed website with an interactive periodic table with 3D models, element comparison, a virtual lab and a custom chemistry worksheet generator with answer keys. Site not named; feature list is the creator's.",
+  "license_price": "",
+  "category": "science-maths-explainers",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "hidden.tools.ai"
+  ],
+  "source_reels": [
+   "DbkUfj3Nu4w"
+  ],
+  "facts": [
+   "Needs the link or handle, which was not captured."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "d8a5d5cb-8fb2-43fe-a9e3-8c8f7a6fa0ca",
+  "kind": "unidentified",
+  "name": "\"Dual OTP\" scheme for senior citizens (which bank is unstated)",
+  "urls": [],
+  "summary": "Reel claims a \"Dual OTP\" safeguard for senior citizens against fraud; no bank, product or scheme is named. Creator's claim, not verified, not advice.",
+  "license_price": "",
+  "category": "security-privacy",
+  "verification": "unverified",
+  "claims_only": true,
+  "source_creators": [
+   "cybersecuritytips"
+  ],
+  "source_reels": [
+   "DcH8RuHiPVv"
+  ],
+  "facts": [
+   "Transcript garbled (Hindi/Bengali mix)."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "66f6d63f-1d3c-428b-9758-2d538713a08b",
+  "kind": "unidentified",
+  "name": "Google free AI courses with certification (course unspecified)",
+  "urls": [
+   "https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-generative-ai-skill-badge",
+   "https://blog.google/outreach-initiatives/education/google-skills/"
+  ],
+  "summary": "2023 post about free Google AI courses with certification, naming no course. A probable match is Google's 2023 free generative AI courses that earn a skill badge, not a certificate; unconfirmed.",
+  "license_price": "",
+  "category": "learning-careers-languages",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "aitoolsforbusiness"
+  ],
+  "source_reels": [
+   "CwndwZRPG1F"
+  ],
+  "facts": [
+   "Cloud Skills Boost has since been rebranded Google Skills."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "e4e97a1e-7d0d-4088-b15e-433854c356b2",
+  "kind": "unidentified",
+  "name": "Anthropic \"Forward Deployed Engineer\" 11-course path (as claimed)",
+  "urls": [
+   "https://anthropic-partners.skilljar.com/page/learning-paths"
+  ],
+  "summary": "Creator claims Anthropic has an 11-course, ~9.5 hour Forward Deployed Engineer path, 8 courses free and 3 for Claude Partner Network companies. No source confirmed the path, course count or free/partner split.",
+  "license_price": "",
+  "category": "learning-careers-languages",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "pankajjyadavvv_"
+  ],
+  "source_reels": [
+   "Dg2LI9fzuUv"
+  ],
+  "facts": [
+   "Anthropic Academy itself exists (see tool entry); links in the reel were behind a comment gate."
+  ],
+  "date": "2026-12-15"
+ },
+ {
+  "doc_id": "b87e6850-12db-4d1f-a57d-ff9c41a2ee81",
+  "kind": "unidentified",
+  "name": "Ricks Clips-style stickman animation Claude skill (by caesarscales)",
+  "urls": [
+   "https://youmind.com/landing/x-viral-articles/viral-25d-stickman-claude-kit"
+  ],
+  "summary": "Claimed free open-source Claude skill that makes stickman shorts from one prompt (story, voice, 3D animation, captions). No repo found; only a third-party page describing a Claude Code and Blender stickman pipeline.",
+  "license_price": "",
+  "category": "motion-graphics-animation",
+  "verification": "unverified",
+  "claims_only": false,
+  "source_creators": [
+   "pankajjyadavvv_"
+  ],
+  "source_reels": [
+   "Dg4tsQVzxLg"
+  ],
+  "facts": [
+   "View counts and \"free/open source\" are the creator's claims, not verified.",
+   "Download is gated behind a comment and DM."
+  ],
+  "date": "2026-12-15"
  }
 ]

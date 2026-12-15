@@ -17,6 +17,7 @@
 - **The problem of evil**: Philosophy lesson: if God is all-powerful, all-knowing and all-good, why does innocent suffering exist? The atheist trilemma says God cannot stop it, does not know, or allows it. Theist replies include free will and soul-making theodicies. ([reel](https://www.instagram.com/reel/DdCDgM0Sasq/))
 - **Thinking, Fast and Slow (book by Daniel Kahneman)**: 2011 book on System 1 (fast, intuitive) versus System 2 (slow, deliberate) thinking, cognitive biases, heuristics and prospect theory. Useful for product, sales and marketing decisions, user and buyer bias, and pricing and anchoring. ([reel](https://www.instagram.com/reel/CHao7cpgl5Q/))
 - **UG Krishnamurti on gurus and enlightenment**: Creator's summary of UG Krishnamurti: most gurus are frauds who preach one thing and do another, what they teach can be understood without a guru, and enlightenment is not a goal. ([reel](https://www.instagram.com/reel/Ddyzb06B6eC/))
+- **Use AI for speed, not dependency**: Use AI to speed up work you could do yourself, checking and editing the output. Test: could you do the work without AI? If not, rebuild the skill first.
 - **Žižek on cultural capitalism**: Products bundle an ideology: a coffee purchase that gives a small share to charity cancels the buyer's guilt, so you buy the product and the redemption together. Useful for understanding cause-marketing positioning. ([reel](https://www.instagram.com/reel/DZotc9dM_ei/))
 
 ## Spirituality & Indian knowledge

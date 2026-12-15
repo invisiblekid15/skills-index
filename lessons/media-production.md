@@ -11,8 +11,10 @@
 - **AI video character consistency with a character sheet**: Technique: have ChatGPT build a character sheet from a photo, then in Google Flow upload the source scene video plus the sheet and ask it to replace the character. ([link](https://labs.google/flow))
 - **CapCut Beginner to Pro series (creator_lucky1)**: Telugu CapCut editing series with episodes on a text reveal effect and an easy underwater effect. Only episode titles were captured, not the steps.
 - **CapCut camera tracking to attach text to an object**: CapCut camera tracking can make text appear attached to an object in a video. Part 6 of 10 of a Telugu CapCut editing tutorial series; only the caption was available, so the steps were not captured.
+- **CapCut cartoon-face effect**: Day 3 of a Telugu CapCut series: add a cartoon face effect. The steps could not be recovered; the caption gives only the topic.
 - **CapCut trending template trick**: Make trending photo videos in CapCut: open Templates, scroll to the trending template, tap Use Template, add photos and export. Untested creator workflow.
 - **Change AI video backgrounds in CapCut Web instead of regenerating**: Instead of regenerating a Seedance AI video when a client wants a new environment, import the footage into CapCut Web, use AI Edit with a prompt to replace the background while keeping the product and camera movement, then export. Saves generation credits.
+- **Cinematic look in CapCut with Warm Film filter and colour grading**: Add the Warm Film filter then adjust colour grading in CapCut for a cinematic look, shown with before and after. Exact slider values were not captured.
 - **Dreamina Marketing Studio ad-recreation workflow**: Claimed workflow: in Dreamina Marketing Studio pick a trending ad template from the Inspiration Library, upload your product and generate a version copying style, shots and pacing. Sponsored.
 - **Dreamina Seedance 2.0: storyboard to cinematic sequence**: Two techniques: use Omni Reference mode with an uploaded storyboard image and a prompt asking for a cinematic sequence with dynamic movement; or use first-and-last-frame mode with a comic panel as the start and a hero frame as the end. Works in a mobile browser.
 - **Epidemic Sound and Flaticon for editors**: Reel recommends Epidemic Sound as a site that auto sound-designs an uploaded video and Flaticon for free PNG icons, with tips for Premiere Pro, After Effects and CapCut editors. ([link](https://epidemicsound.com) [link2](https://flaticon.com))
@@ -31,7 +33,10 @@
 ## Motion graphics & animation
 
 - **5-step AI motion reel workflow with Claude Code**: Workflow for professional AI-generated motion reels: CLAUDE.md with brand colours and style; a per-reel folder structure; ElevenLabs voice with exact per-word timestamps; AI-generated scene code synced to those timestamps; then self-review of every scene and export.
+- **After Effects bounce (overshoot) expression**: Bounce expression using amp, freq and decay with velocityAtTime on the nearest keyframe; the expression text is in the caption.
 - **After Effects stroke-dash tunnel effect**: After Effects tutorial for a space-tunnel effect: Full HD comp, an ellipse with no fill and a 20px stroke, add Dashes to the stroke, round line cap, dash 0. The transcript stops partway through the steps.
+- **After Effects: day-to-night from layered Illustrator art**: Take a free vector with day and night versions, split it into layers in Illustrator, save as .ai, import into After Effects as a composition, then colour-grade the layers. The grading steps were not captured.
+- **After Effects: shape-layer morph animation (table to closet)**: Morph one object into another by redrawing the photo with shape layers (rectangle tool, eyedropper fill, no stroke), animating parts and finishing with a bounce.
 - **Animate Instagram Stories in After Effects (teaser)**: Teaser for a YouTube tutorial on animating Instagram Stories in After Effects. The reel shows only the result; the steps are in the linked video, which was not watched. ([link](https://www.youtube.com/watch?v=3hyGseWmJms))
 - **Free 6-step motion-graphics video workflow**: Six-step workflow for making motion-graphics videos free: tight AI script (~30s), free AI voiceover (ElevenLabs, Hindi), fixed design, animation (blink, bob, lip sync), light sound, Full HD render. Full guide is gated behind commenting "MOTION". ([reel](https://www.instagram.com/reel/DfPvH2JDl78/))
 - **Kinetic typography with Claude (free 3-step method)**: Claimed free method for motion-graphics videos: ask Claude for the style, paste a reference video or frame, then generate and fix in the browser as code. Google Antigravity can do the same.
@@ -44,7 +49,14 @@
 
 ## Music production
 
+- **A subtle arp layer adds movement**: A quiet, slightly wobbly arpeggio layer adds movement to a sound.
+- **Counter melody for instant mood**: Add a counter melody that complements the main melody to give a simple idea mood; the demo uses melody, counter melody and bass line.
+- **Layer different MIDI parts instead of doubling**: When layering sounds, have each layer play different MIDI rather than the same part, for richer textures.
 - **Music production tips (SolState)**: Tips credited to SolState: use plugins in unintended ways and resample, sing your melodies, build bass lines around root-octave 1-5-8, and use reverb then cut it off abruptly.
+
+## Sound engineering & design
+
+- **Add a layer underneath for a fuller sound**: Adding a layer underneath the main sound makes it smoother and fuller.
 
 ## Photography & image editing
 
