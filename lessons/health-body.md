@@ -6,3 +6,7 @@
 ## Health & medical
 
 - **Copper T (copper IUD) explainer**: Explainer of the Copper T: a non-hormonal contraceptive placed in the uterus by a doctor, whose copper ions are said to change the uterine environment and immobilise sperm so they cannot reach the egg, preventing fertilisation for years. Unverified creator content, not medical advice.
+
+## Mental health & habits
+
+- **How to say no to lending money**: Decline loan requests with scripted phrases, and make a rule not to take loans in your name for others.

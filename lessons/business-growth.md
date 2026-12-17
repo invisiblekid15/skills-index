@@ -10,6 +10,7 @@
 - **B2A (business-to-agent) website checklist**: Four-step checklist to make a website usable by AI shopping agents: test an agent buying from your site, do not block agents, show prices and stock in plain text with guest checkout, claim your business in ChatGPT.
 - **Borrow a trending character to stop the scroll in product ads**: Collab idea: combine a product photo with a trending character (a GTA 6 character here) to stop the scroll. Effectiveness is the creator's claim; using third-party characters may raise IP issues.
 - **Check robots.txt for Disallow: / and add the site to Search Console**: A site had 0 Google visitors for 6 weeks because robots.txt said Disallow: / (a build environment variable was missing). Fix the file, then add the site to Google Search Console.
+- **Conversion post framework: SELL (Story, Example, Lesson, Link)**: LinkedIn conversion-post framework SELL: Story, Example, Lesson, Link.
 - **Entertain and connect on social media, not just show the product**: Marketing opinion: people go to social media to be entertained, so make content that grabs attention and builds a connection instead of only showing what you sell.
 - **Google Ads Editor 2.14 new-campaign defaults**: Reported change: Google Ads Editor 2.14 turns on AI Max for Search, text automation and Final URL expansion by default in new Search campaigns. Advice: check and turn them off.
 - **Google Ads negative keywords**: Stop junk clicks in Google Ads: check the Search terms report for real queries, then add irrelevant terms (job, vacancy, free, song, DIY) as negative keywords. Add singular and plural forms separately. Use Ads Preview, not self-clicks.
@@ -44,7 +45,9 @@
 
 - **B2B sales: the sale is won before the final conversation**: The sale is won across all earlier conversations (emails, follow-ups, questions, solving problems), so by the closing call the prospect already knows you, your value and why to trust you; the close confirms a decision already in motion.
 - **Cold calls: use a good-friend tone**: On cold calls use a warm good-friend tone instead of a stiff scripted one: greet like calling a close friend, then state the purpose in the same intonation.
+- **Cold email benchmark: 1 lead per 500 contacts**: Diagnose a failing campaign by volume: about one lead per 500 contacts (one per 1000 emails for a two-step sequence) is a green light to scale; none after 2-3k emails means find the problem before sending more.
 - **Cold email deliverability setup (Zartarian)**: Simple setup: buy .com domains, get inboxes through Scaled Mail, upload to SmartLead, warm up 14 days, then ramp to about 12 emails per day per inbox.
+- **Cold email deliverability waves and warning signs**: Deliverability crashes come in yearly waves across providers (Zoho, Gmail, Outlook, now Azure) and the holiday season adds competition. Zero replies and no out-of-office responses is the warning sign.
 - **Cold email from a separate domain; build a pipeline before ads**: Creator advice: never cold-email from your main domain, and build a client pipeline with free tools before paying for ads. Cold email needs local-law compliance; not legal advice.
 - **Cold email segmentation and personalisation**: Alex Zartarian lessons: split an audience into about 10 narrow pockets with distinct angles, personalise only for relevance, and note a top campaign used no personalisation.
 - **Cold email: diagnose by domain and by metric**: Alex Zartarian tips: track reply rate per sending domain to burn dead domains, and treat a low positive reply rate as an offer or credibility problem, not deliverability.
@@ -54,6 +57,7 @@
 - **Cold-email list quality and targeting (Alex Zartarian)**: Advice: never fully trust lead databases (Prospeo, Apollo, AIR, ListKit); spot-clean lists. AI-enriched sub-category data costs about $0.0015 per record and enables specific personalisation. Wrong targeting filters cause spam reports and hurt deliverability.
 - **Five cold-email styles framework**: Cold-email framework of five styles to vary the angle without new content: Problem, Proof (client case), Philosophy (challenge a belief), Plan (simple framework) and Direct ask.
 - **Handling 'I'll contact you later'**: Technique: when a prospect says they will call back, ask what would have to happen for the deal to make sense now, to surface the real objection; if they say nothing, stop pushing.
+- **Handling the "product is expensive" objection**: When a customer says the product is expensive, acknowledge it, explain the reason (quality, who makes it) and reframe the value.
 - **Never badmouth competitors to a prospect**: Sales guideline: criticising a prospect's previous or other choice implies they chose wrongly, creating ill feeling and doubt about you too, so they hesitate; focus on your own value instead.
 - **Overcoming fear of rejection in cold calling**: Tip: before each prospecting call say 'it's okay, I'm still learning' to yourself, which lowers pressure and boosts courage.
 - **Retail sales "180 degree technique"**: For retail customers who say "just looking": greet and introduce yourself by name, walk past them 3-4 steps rather than beside them, then turn back and say you are right there if they need anything. Aims to avoid making the customer feel pressured.
@@ -67,12 +71,14 @@
 - **Sales: set a confident frame before a meeting**: Sales habit: before a customer meeting or call, repeat an affirmation such as "I am a super salesman; of 10 customers who come to me, 9 close" 3-5 times to change mindset, gesture and tone. Treat it as confidence rehearsal, not proven technique.
 - **Sales: speed to lead**: Respond to inbound prospect calls and chats fast, ideally within 5 minutes. The Creator claims closing odds rise sharply with fast response and waiting 30+ minutes loses buyers to competitors.
 - **Speed to lead after a cold-email reply**: When an interested lead replies, respond immediately: if you have a number, call 2-3 times within 48 hours plus text and voicemail, then email. After 72 hours response rates drop, so move the lead to nurture in the CRM and recontact quarterly. Reply agents are fine if you cannot call.
+- **Test your lead list by asking an AI to guess your offer**: Give an AI a sample of your leads and ask what you sell. If it cannot infer the offer, your list and your offer are disconnected.
 - **Video outreach to stand out (sales tip)**: Sales tip: use short videos to grab a prospect's attention and stand out from the crowd. Creator's advice, not backed by data.
 
 ## Product & startups
 
 - **Airbnb 11-star experience framework**: Product-design thought exercise attributed to Brian Chesky: imagine ever-higher star ratings for a check-in experience (5 = nothing bad happened; 7 = limo pickup; 9+ = absurd extremes), then dial back to something feasible to find the real opportunity for each user.
 - **Building 0-to-1 anomaly detection products: rewards and challenges**: Product-management talk on anomaly detection products (fraud, supply chain, delivery times): rewards are solving real problems, business value and a strong team; challenges are technical first.
+- **Claude for Startups program**: Anthropic's startup programme (a programme, not software). Approved startups get Claude API credits and a year of Claude Team seats. The official page says the current cohort is full and applications are paused; promoted '$1,000,000 credits' / '5 free Max' claims do not match the official figures. ([link](https://claude.com/programs/startups))
 - **Creative Confidence (book by Tom Kelley and David Kelley)**: 2013 book from IDEO and Stanford d.school teaching that creativity is learnable and how to build creative confidence through design thinking. For product and design teams and building creative habits.
 - **Empty states: educate and delight (Slack sad-emoji example)**: 2017 product tip: use your own product to educate users. Example is Slack showing a sad emoji when emoji search finds nothing (empty-state microcopy).
 - **Leading without authority as a product manager**: Technique for product managers with no direct reports: state the goal, ask the expert (engineer, designer) for their opinion, and involve people in building the solution.
@@ -99,12 +105,14 @@
 
 - **10 uncomfortable truths for new freelance copywriters**: Advice for new copywriters: study copy by handwriting sales letters, write daily, never work free without a testimonial or referral, show results in a portfolio and treat AI as a sidekick.
 - **doc-coauthoring: test a document with a cold reader**: Technique: have an AI asker write 5-10 questions a real reader would ask, give each to a fresh chat holding only the document, and fix wherever it answers wrongly. Last stage of Anthropic doc-coauthoring skill.
+- **Hook "duh test"**: After writing a hook, apply the duh test: if viewers would say "duh" to it, rewrite it.
 
 ## Freelancing & remote work
 
 - **Beating imposter syndrome as a freelance copywriter**: Creator's advice for freelance copywriters: build confidence by practising selling and convincing people, starting with strangers in your own locality before chasing foreign clients. Sell something with your skill first so calls with prospects feel real. Opinion, untested.
 - **Cold-email drop servicing for freelancers**: Freelance lesson: instead of relying on gig-to-gig luck, use cold email to find clients for a skilled person (for example a video editor) and act as the middleman ('drop servicing'), keeping the margin. Creator's advice, untested.
 - **Copywriter plan B during a no-client famine**: Advice for freelance copywriters with no clients: apply sales skill elsewhere by drop-servicing a friends digital skill as a paid middleman, or temporarily selling a profitable product.
+- **First remote job tips**: Tips for a first remote job: search roles in your own country, read location restrictions carefully, and list remote-style experience on your resume.
 - **Freelance video editors: escape the race to the bottom**: Creator claim that per-video pricing is a race to the bottom; the fix is to pick a niche, sell results by understanding the clients goal, and sell the transformation to win retainers.
 - **Freelance/Upwork roadmap**: Three-step roadmap for landing first freelance work: build a profile from 5 niche job posts, write proposals that name the client and product with samples and an open question, then land a first testimonial.
 - **Job-search diagnostic: five places the process breaks**: Framework: hiring can break at Targeting (jobs fit your skills), Positioning (quick to see why you fit), Proof (outcomes, not responsibilities), Timing (early into the applicant pool) and Visibility (LinkedIn matches the resume). Self-test: what would a recruiter think you are good at in 10 seconds?
@@ -120,6 +128,7 @@
 
 ## Productivity & utilities
 
+- **12-week planning instead of 12-month plans**: Procrastinators may do better with 12-week quarterly planning than 12-month plans.
 - **9 GitHub repos replacing paid software**: List of open-source alternatives to paid tools: OpenHiggsField, VoiceStudio, OpenSEO, AppFlowy, OpenWhispr, OpenProject, Cal.com, Chatwoot and Cap. The $3,570/year saving is a creator claim. ([link](https://github.com/AppFlowy-IO/AppFlowy) [link2](https://github.com/OpenWhispr/openwhispr) [link3](https://github.com/calcom/cal.diy))
 - **Self-hosted alternatives to paid apps (jesse_ai_ list)**: Creator listing free self-hosted replacements: Zapier to n8n, Notion to AppFlowy, Adobe Acrobat to Stirling-PDF, ElevenLabs to Voicebox. Most need a small server and some are free for personal use only. Five more alternatives were DM-only and unidentified. ([link](https://github.com/AppFlowy-IO/AppFlowy) [link2](https://github.com/jamiepine/voicebox))
 - **Time audit (Alex Hormozi)**: Most people do not waste time on purpose, they just do not track it. Break the day into 15-minute blocks and write down exactly what you did in each block to see where the time goes.
