@@ -16169,5 +16169,654 @@
   "claims_only": false,
   "facts": [],
   "date": "2026-12-17"
+ },
+ {
+  "doc_id": "7b403636-9011-47bf-acc7-64d2f31d740c",
+  "kind": "guide",
+  "name": "EXIST-Gründungsstipendium",
+  "urls": [
+   "https://exist.de/en/programm/gruendungsstipendium/faq/"
+  ],
+  "summary": "German federal programme paying founders a monthly stipend (EUR 1,000-3,000 by qualification) for about 12 months, plus material and coaching budgets. Aimed at students, graduates and researchers with innovative ideas.",
+  "license_price": "Non-repayable grant",
+  "category": "product-startups",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Official FAQ confirms the monthly stipend tiers of EUR 1,000-3,000.",
+   "Up to EUR 35,000 for equipment and coaching is a claim not checked on the official page.",
+   "Stipend tax treatment comes from a third party, unverified."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "4df05e2b-2829-4f3a-be2f-ffb7a6e728d8",
+  "kind": "guide",
+  "name": "Gründungsbonus Plus (Berlin)",
+  "urls": [],
+  "summary": "Berlin start-up grant said to cover up to 50% of eligible costs, up to EUR 50,000. Not checked against an official source.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "Claimed: up to 50% of eligible costs.",
+   "Claimed: up to EUR 50,000.",
+   "Not checked against an official source."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "0feb0429-51b8-48fd-bcff-16183c96cabe",
+  "kind": "guide",
+  "name": "EIC Accelerator",
+  "urls": [],
+  "summary": "EU Innovation Council funding for scaling innovative startups, claimed at up to EUR 2.5M grant without giving up equity. An equity component may exist; not checked.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "Claimed: up to EUR 2.5M grant.",
+   "Equity component not checked."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "325e11a6-35a1-45c9-aa8c-16309ff5834d",
+  "kind": "guide",
+  "name": "Gemini 4 Sprints: Idea Sprints, Road to MVP",
+  "urls": [
+   "https://gdg.community.dev/events/details/google-gdg-cloud-new-delhi-presents-gemini-4-sprint-idea-sprints-road-to-mvp/"
+  ],
+  "summary": "Free full-day in-person/hybrid build sprint run by Google developer communities in India. Submissions use the Gemini API and Cloud Run.",
+  "license_price": "Free registration",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Dates listed: Gurugram 18 Dec, Pune 19 Dec, Hyderabad 27 Dec 2026.",
+   "Submissions use Gemini API and Cloud Run."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "9f0401c7-b6cd-4962-bde8-26ecd14e88c6",
+  "kind": "guide",
+  "name": "Claude Code AI video editor workflow",
+  "urls": [],
+  "summary": "Set up a Claude Code folder with FFmpeg, Parakeet speech-to-text, a music library and a HeyGen connector, seed it with example videos, let Claude interview you on your style, then feed it raw clips.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Tools named: FFmpeg, NVIDIA Parakeet, Epidemic Sound, HeyGen connector.",
+   "Claude interviews you on style before editing.",
+   "The prompt itself is not public."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "b05746bd-333f-4bc7-869b-69e6616cb350",
+  "kind": "tool",
+  "name": "Tally connector for Claude (Tally MCP server)",
+  "urls": [
+   "https://tally.so/help/claude-connector"
+  ],
+  "summary": "Official Tally MCP server that lets Claude create and edit forms and read submissions in natural language. Beta; cannot delete forms or submissions.",
+  "license_price": "Free on all Tally plans (per Tally)",
+  "category": "product-startups",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Endpoint api.tally.so/mcp per Tally help page.",
+   "Tally says it is in Claude's connector directory; one third party disputes this."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "1511ea75-7621-4bde-8393-bd85234ecfa7",
+  "kind": "tool",
+  "name": "Studley AI",
+  "urls": [
+   "https://studley.ai"
+  ],
+  "summary": "AI study tool that turns uploaded notes, PDFs and videos into flashcards, quizzes, summaries and podcasts, with a tutor.",
+  "license_price": "Freemium; paid about USD 13-15/mo (third-party reviews, conflicting)",
+  "category": "exams-study",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Limited free tier.",
+   "No public pricing page found; price from third-party reviews."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "f9aa568a-f0aa-4d50-ba60-3b7d08432ff0",
+  "kind": "unidentified",
+  "name": "Local Jarvis voice assistant repo (candidate Ascendlabs-webs/jarvis)",
+  "urls": [
+   "https://github.com/Ascendlabs-webs/jarvis"
+  ],
+  "summary": "Candidate only: Mac/Windows voice assistant triggered by 'Hey Jev', using Fish Audio voice and OpenRouter keys. Repo not confirmed as the one shown.",
+  "license_price": "Licence not stated",
+  "category": "ai-agents-automation",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "Repo had 0 stars and 6 commits on 2026-12-18.",
+   "No licence stated.",
+   "Match to the described tool is inferred."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "9f535c8b-f5a6-47dd-bbc8-b756362fc209",
+  "kind": "tool",
+  "name": "Scholarly (swipe and apply app)",
+  "urls": [
+   "https://www.tryscholarly.app/"
+  ],
+  "summary": "US iOS app that matches students to scholarships. Swiping right queues an application that the app fills in and submits after user approval.",
+  "license_price": "Free setup; subscription needed to swipe and auto-apply (per vendor site)",
+  "category": "learning-careers-languages",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Details from the vendor site.",
+   "Applications are submitted after user approval."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "0d14f020-50fa-4b94-85be-fdc5904798b5",
+  "kind": "tool",
+  "name": "Circuit Notebook",
+  "urls": [
+   "https://circuitnotebook.com/"
+  ],
+  "summary": "Online circuit diagram and schematic editor with LaTeX/CircuiTikZ export.",
+  "license_price": "",
+  "category": "hardware-electronics",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Site says the simulator was not yet released and was due at 1.0 on 1 December (year not stated)."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "ebc2d43b-cf77-4491-b718-8a9d0987ab75",
+  "kind": "tool",
+  "name": "Orbita trading journal",
+  "urls": [
+   "https://orbitajournal.com/"
+  ],
+  "summary": "Trading journal for forex/CFD traders. An Orbita Expert Advisor forwards each closed MT5 position so trades need not be logged by hand.",
+  "license_price": "Free tier with unlimited trades and MT5 sync (per vendor site)",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "MT5 sync via Expert Advisor per vendor site."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "7d2f311b-d2c4-4019-b31d-91bc4f048ecf",
+  "kind": "unidentified",
+  "name": "'AI apply' job auto-apply tool",
+  "urls": [],
+  "summary": "Unspecified job auto-apply product; several products share the name, so it cannot be identified.",
+  "license_price": "",
+  "category": "learning-careers-languages",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "Several products use this name."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "fe62dfe1-55cf-441b-8a1f-b2f27dc7e330",
+  "kind": "unidentified",
+  "name": "Application essay-checking tool (unnamed)",
+  "urls": [],
+  "summary": "Claimed free tool for checking application essays; its name was not captured.",
+  "license_price": "Claimed free",
+  "category": "learning-careers-languages",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "Name not captured."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "ddb7394e-1b46-44ac-a385-b077c8cc934d",
+  "kind": "unidentified",
+  "name": "Prime Terminal",
+  "urls": [],
+  "summary": "Claimed free Bloomberg-terminal alternative with 111 tools (news, market depth, tanker tracking, bank research). Vendor claim only; no official page found.",
+  "license_price": "Claimed free",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Claims 111 tools.",
+   "Compared against Bloomberg quoted at 32,000 a year; unverified."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "35db1016-1112-4db2-b8ed-2c5bb0a55ebc",
+  "kind": "tool",
+  "name": "Voltage Learning",
+  "urls": [],
+  "summary": "Interview-prep platform for electrical, hardware and ASIC engineers covering RTL, digital design and computer architecture questions.",
+  "license_price": "",
+  "category": "hardware-electronics",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "Description comes from promotional text; no official page checked."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "5e02cb1b-4df5-4944-a1ec-c0bd1b980abe",
+  "kind": "tool",
+  "name": "Studypool",
+  "urls": [
+   "https://www.studypool.com"
+  ],
+  "summary": "Online marketplace where tutors bid on and answer student questions. Tutors need college enrolment or a degree; the platform takes a commission.",
+  "license_price": "Per-question bids (blogs report about $3-$40+); commission varies",
+  "category": "freelancing-remote-work",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Commission reported at 15-30% by third-party blogs.",
+   "Not verified on the official site."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "f6e4c77a-709e-4177-8ba0-4d0031886e83",
+  "kind": "tool",
+  "name": "OpenAlgo",
+  "urls": [
+   "https://github.com/marketcalls/openalgo"
+  ],
+  "summary": "Open-source algo-trading platform for Indian brokers such as Zerodha, Angel and Upstox.",
+  "license_price": "AGPL-3.0, free",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Repository page checked on 2026-12-18.",
+   "About 3.2k stars on 2026-12-18."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "f02cf7cd-603b-4069-81ea-a466417c7d80",
+  "kind": "tool",
+  "name": "Lumibot",
+  "urls": [
+   "https://github.com/Lumiwealth/lumibot"
+  ],
+  "summary": "Python trading framework for backtesting, paper and live trading across brokers.",
+  "license_price": "GPL-3.0, free",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Repository page checked on 2026-12-18."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "57f44247-552f-4eae-ae09-3fc98ff06eeb",
+  "kind": "tool",
+  "name": "NautilusTrader",
+  "urls": [
+   "https://github.com/nautechsystems/nautilus_trader"
+  ],
+  "summary": "Rust-native, production-grade trading engine with a Python API.",
+  "license_price": "LGPL-3.0, free",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Repository page checked on 2026-12-18."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "2d1e1377-8946-47fb-a052-8bf09d7ee846",
+  "kind": "tool",
+  "name": "FinRL",
+  "urls": [
+   "https://github.com/AI4Finance-Foundation/FinRL"
+  ],
+  "summary": "Financial reinforcement-learning library for training trading agents.",
+  "license_price": "MIT, free",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Repository page checked on 2026-12-18."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "f5fe6cb0-1501-4fd9-b41f-d0732f6037ed",
+  "kind": "tool",
+  "name": "CCXT",
+  "urls": [
+   "https://github.com/ccxt/ccxt"
+  ],
+  "summary": "Unified API to 100+ crypto exchanges for JavaScript/TypeScript, Python, C# and PHP.",
+  "license_price": "MIT, free",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Repository page checked on 2026-12-18."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "4f631977-552e-4b99-866d-7f86544da44e",
+  "kind": "tool",
+  "name": "Hummingbot",
+  "urls": [
+   "https://github.com/hummingbot/hummingbot"
+  ],
+  "summary": "Open-source framework for market-making and high-frequency crypto trading bots.",
+  "license_price": "Apache-2.0, free",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Repository page checked on 2026-12-18."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "198ffe97-fa95-4295-8825-520e4a4ee517",
+  "kind": "tool",
+  "name": "Backtrader",
+  "urls": [
+   "https://github.com/mementum/backtrader"
+  ],
+  "summary": "Python backtesting library for trading strategies.",
+  "license_price": "GPL-3.0, free",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Repository page checked on 2026-12-18."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "f8b6bf14-8664-4f32-95b0-046b29edf74e",
+  "kind": "tool",
+  "name": "VectorBT",
+  "urls": [
+   "https://github.com/polakowo/vectorbt"
+  ],
+  "summary": "Vectorised Python backtesting and research engine for testing many strategy ideas fast.",
+  "license_price": "Free core; a PRO tier exists (unverified)",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Repository page checked on 2026-12-18."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "3f20a838-6f9e-42e3-ab02-a64bde6105cd",
+  "kind": "tool",
+  "name": "Freqtrade",
+  "urls": [
+   "https://github.com/freqtrade/freqtrade"
+  ],
+  "summary": "Free open-source crypto trading bot with dry-run (paper) mode and backtesting.",
+  "license_price": "GPL-3.0, free",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Repository page checked on 2026-12-18."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "b4677c0d-1394-4fcb-ba17-41e17352b389",
+  "kind": "tool",
+  "name": "TradingAgents",
+  "urls": [
+   "https://github.com/TauricResearch/TradingAgents"
+  ],
+  "summary": "Multi-agent LLM framework simulating a trading firm of AI analysts.",
+  "license_price": "Apache-2.0, free",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Repository page checked on 2026-12-18.",
+   "About 126k stars on 2026-12-18."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "11bf294a-0550-49ff-ac1b-b24f718b9bd1",
+  "kind": "tool",
+  "name": "OpenUltron",
+  "urls": [
+   "https://github.com/codeWithNitish01/OpenUltron"
+  ],
+  "summary": "Voice AI assistant for the PC with wake word 'Ultron', voice ID, Gmail/Calendar/weather, local screen vision and a Pilot mode that clicks and types in Windows apps, asking confirmation for risky actions. Built on Stanford OpenJarvis.",
+  "license_price": "Apache-2.0; free (uses free-tier APIs or local models)",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Desktop orb and Pilot need Windows 10/11.",
+   "Needs Python 3.11-3.13, uv, Node 22+ and a microphone.",
+   "Works with free NVIDIA/OpenRouter tiers or local Ollama."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "2a182d1c-22ef-4062-901b-f66e28e5b0cf",
+  "kind": "tool",
+  "name": "anthropics/financial-services",
+  "urls": [
+   "https://github.com/anthropics/financial-services"
+  ],
+  "summary": "Official Anthropic reference agents, skills and connectors for investment banking, equity research, private equity and wealth management. Core financial-analysis plugin builds comps, DCF, LBO and 3-statement models in Excel.",
+  "license_price": "Open source on GitHub (licence not checked); plugins need a paid Claude plan",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Includes an add-on investment-banking plugin.",
+   "Plan requirement per Claude support page."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "4d4a1272-431b-468e-a01e-effa97de2ff1",
+  "kind": "tool",
+  "name": "himself65/finance-skills",
+  "urls": [
+   "https://github.com/himself65/finance-skills"
+  ],
+  "summary": "Collection of Claude skills for financial analysis using Yahoo Finance data: company valuation (DCF, comps, WACC), earnings preview and recap, estimate analysis.",
+  "license_price": "Open source; licence not verified",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Skills named: company-valuation, earnings-preview/recap, estimate-analysis, yfinance-data."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "c51b5f34-09b2-42f5-8ca8-0f3114b0cf8a",
+  "kind": "tool",
+  "name": "joellewis/finance_skills",
+  "urls": [
+   "https://github.com/joellewis/finance_skills"
+  ],
+  "summary": "Finance skill collection including forward-risk (VaR, Expected Shortfall, Monte Carlo, stress testing); Python does the maths.",
+  "license_price": "MIT per directory listing",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Claimed 80+ skills including portfolio optimisation and SEC/FINRA compliance (not verified)."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "5ad3aaa1-7ca9-4f86-8016-95f126e59e89",
+  "kind": "tool",
+  "name": "Himalayas",
+  "urls": [
+   "https://himalayas.app"
+  ],
+  "summary": "Remote-jobs board with country and time-zone filters.",
+  "license_price": "",
+  "category": "freelancing-remote-work",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Description is a recommendation claim; pricing not checked."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "33095168-c1a6-451a-b2ed-a6d19175a981",
+  "kind": "tool",
+  "name": "Remote.co",
+  "urls": [
+   "https://remote.co"
+  ],
+  "summary": "Remote job board where each listing is said to be human-reviewed before going live.",
+  "license_price": "",
+  "category": "freelancing-remote-work",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Human review is a claim, not verified."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "ed8496b7-3ec6-436a-af2e-95b78a0c42c8",
+  "kind": "tool",
+  "name": "Wondering.ai",
+  "urls": [],
+  "summary": "Claimed job search that pulls listings from company career pages, with remote, worldwide and last-24-hours filters.",
+  "license_price": "",
+  "category": "freelancing-remote-work",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "No official page checked."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "a75edc38-292d-4c8a-96a7-9fa68a9a56ca",
+  "kind": "tool",
+  "name": "DeepSeek Harness (dsh)",
+  "urls": [
+   "https://github.com/deepseek-ai/deepseek-harness"
+  ],
+  "summary": "Open-source TypeScript agent runtime built on the Cordis plugin system, where models, tools, sessions, sandbox and UI are all plugins. Developer preview v0.1.",
+  "license_price": "MIT; model API usage still paid",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Install via npx @deepseek-ai/dsh web.",
+   "Developer preview v0.1 (Aug 2026)."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "5fc59c18-934d-4ba3-a1a7-edabb82cf295",
+  "kind": "unidentified",
+  "name": "Dejargon",
+  "urls": [],
+  "summary": "Claimed routing, permissions and job-log layer that sits above AI agents; promotional only, nothing independent found.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "No official page found."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "5906cef3-a347-40e2-9f67-20fb11b651a8",
+  "kind": "tool",
+  "name": "Substack",
+  "urls": [
+   "https://substack.com"
+  ],
+  "summary": "Newsletter and writing publishing platform where writers publish essays and can charge subscriptions.",
+  "license_price": "Free to read; writers can charge subscriptions (not checked)",
+  "category": "writing-copywriting",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Recommended for reading; pricing details not checked."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "08899a82-b1b0-4af6-bbeb-a962428dea96",
+  "kind": "tool",
+  "name": "Altium Designer",
+  "urls": [
+   "https://www.altium.com"
+  ],
+  "summary": "Commercial PCB and schematic design software.",
+  "license_price": "Commercial subscription (current price not checked)",
+  "category": "hardware-electronics",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Shown capturing a 555 timer LED blinker schematic."
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "doc_id": "e0624fe9-4190-4bb6-94f0-61f9a9afd3c8",
+  "kind": "tool",
+  "name": "NVIDIA Parakeet (parakeet-tdt ASR models)",
+  "urls": [
+   "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+  ],
+  "summary": "NVIDIA NeMo open speech-recognition model family, for example parakeet-tdt-0.6b-v2, used for speech-to-text.",
+  "license_price": "Free, open weights; CC-BY-4.0 on the Hugging Face card",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Licence on the v2 model card is CC-BY-4.0; some NVIDIA pages cite other open-model licences."
+  ],
+  "date": "2026-12-18"
  }
 ]
