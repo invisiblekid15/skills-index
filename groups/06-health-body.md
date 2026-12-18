@@ -9,4 +9,4 @@
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **GymMane (InlitX/GymMane)** | 2,559 | Free, offline, open-source Android gym log: muscle body-map session builder, rest timer, personal records, strength curves with estimated 1RM, 500+ exercises, and import from Hevy, Strong, JEFIT and FitNotes. No account, ads or internet permission (per the repo). | GPL-3.0; 2,522 stars (2026-12-14) | verified | [link](https://github.com/InlitX/GymMane) |
+| **GymMane (InlitX/GymMane)** | 2,579 | Free, offline, open-source Android gym log: muscle body-map session builder, rest timer, personal records, strength curves with estimated 1RM, 500+ exercises, and import from Hevy, Strong, JEFIT and FitNotes. No account, ads or internet permission (per the repo). | GPL-3.0; 2,522 stars (2026-12-14) | verified | [link](https://github.com/InlitX/GymMane) |
