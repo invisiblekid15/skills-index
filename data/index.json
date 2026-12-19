@@ -16818,5 +16818,573 @@
    "Licence on the v2 model card is CC-BY-4.0; some NVIDIA pages cite other open-model licences."
   ],
   "date": "2026-12-18"
+ },
+ {
+  "doc_id": "8ab357aa-5e40-4b67-83ae-1e8bac622890",
+  "kind": "tool",
+  "name": "ReUI",
+  "urls": [
+   "https://reui.io"
+  ],
+  "summary": "Free shadcn-compatible registry of open-source UI components and blocks (Radix/Base UI, Tailwind) with a free hosted MCP server so coding agents can use real component APIs.",
+  "license_price": "Components free and open source (MIT per README listing); blocks, icons and templates paid; MCP free with sign-in",
+  "category": "web-app-design",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Hosted MCP server at mcp.reui.io."
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "96c74a33-9872-4762-8334-5b03e38c1c71",
+  "kind": "guide",
+  "name": "Icon-only row actions with overflow menu and tooltips (Claude Code prompt technique)",
+  "urls": [],
+  "summary": "Tell Claude Code to replace labelled buttons with familiar icons, keep three primary actions visible, move the rest into a three-dot menu, add tooltips, then verify by hovering each icon.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "f7d632f6-50d7-4c32-9127-5bc944079f08",
+  "kind": "tool",
+  "name": "Gemini 4 Helium",
+  "urls": [],
+  "summary": "Google model reportedly in the Gemini 4 family (secondary sources call it a Flash Lite tier); the price and benchmark claims are unconfirmed.",
+  "license_price": "Unverified; claimed $1.50 in / $7 out per 1M tokens",
+  "category": "ai-models-llm-tools",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "The quoted $1.50 input price matches Gemini 4 Hydrogen in secondary coverage; no official Helium pricing page found."
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "d203ff90-cf0e-4ca6-ac23-2d3e6bf67e2c",
+  "kind": "tool",
+  "name": "Vaultcore engineering study notes",
+  "urls": [],
+  "summary": "Paid engineering course notes with equation sheets, practice problems and worked answers per major; one free calculus course.",
+  "license_price": "$14.99 one time (seller's claim)",
+  "category": "exams-study",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "Not independently verified."
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "151ff0ba-9b19-4734-bd5d-5c148c5d69c1",
+  "kind": "unidentified",
+  "name": "ESP32 Flipper Zero-style handheld (unnamed)",
+  "urls": [],
+  "summary": "Unnamed DIY ESP32 handheld with a 3D-printed case, pitched as a cheaper Flipper Zero alternative (wifi deauth, bluetooth spam, rubber-ducky). Project name and repo unknown.",
+  "license_price": "",
+  "category": "hardware-electronics",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "Offensive-security style features; treat with care."
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "d41eff40-3d4f-40c0-881b-972f2ab574a0",
+  "kind": "unidentified",
+  "name": "Quant platform for building option-pricing models (unnamed)",
+  "urls": [],
+  "summary": "Unnamed quant platform with paper search, an options-model builder, validation and live-trade steps; identity unconfirmed.",
+  "license_price": "",
+  "category": "finance-investing",
+  "verification": "unverified",
+  "claims_only": true,
+  "facts": [
+   "Finance content: claim only, not advice."
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "450b483d-6e98-4e7c-a62b-fa1387544290",
+  "kind": "tool",
+  "name": "Neutral",
+  "urls": [],
+  "summary": "Claimed open-source shared room where multiple coding agents and teammates work together, with approval of agent changes; no official page or repo found.",
+  "license_price": "Claimed open source; unverified",
+  "category": "ai-agents-automation",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "b672e64c-19ed-43cb-86ef-d8dd47cdbe12",
+  "kind": "tool",
+  "name": "Zoff (Zof)",
+  "urls": [
+   "https://zof.ai"
+  ],
+  "summary": "Independent verification layer that tests AI coding agents' changes before they ship, sitting between agents and production.",
+  "license_price": "Unknown",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "4bdbfd11-fd5f-432e-bbcd-0d55c711d5cf",
+  "kind": "guide",
+  "name": "Cross-discipline resume projects (system-level thinking)",
+  "urls": [],
+  "summary": "Pick projects that combine hardware and software or technical and non-technical work, for example a computer-vision gesture that switches LEDs, to show you can collaborate across fields.",
+  "license_price": "",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "a19f08c4-fb11-4c91-a735-265b1386d3fe",
+  "kind": "unidentified",
+  "name": "AI website builder with 3D mode (unnamed)",
+  "urls": [],
+  "summary": "A website builder said to have a 3D mode that generates an interactive animated 3D site from one prompt; name not given.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "08d3e3c2-f0ba-4e59-b3cb-4b2c9851cecb",
+  "kind": "guide",
+  "name": "Follow-up note with a relevant article (give-first networking)",
+  "urls": [],
+  "summary": "Remember a topic someone mentioned, then send them a relevant article or book a few days later with a brief note, to stay in touch without asking for anything.",
+  "license_price": "",
+  "category": "public-speaking-communication",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "ec5de608-86f2-4dbf-a8f7-bd9586e21b11",
+  "kind": "guide",
+  "name": "Beta hedging",
+  "urls": [],
+  "summary": "Remove market risk from a portfolio by sizing short positions so the weighted betas add up to zero, isolating returns unrelated to the market.",
+  "license_price": "",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Example: a $1M fund with beta 0.5 is hedged by shorting $500k of a beta-1 fund.",
+   "Finance concept: claim only, not advice."
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "8d46092b-a515-45a9-aa25-da7908c74791",
+  "kind": "tool",
+  "name": "FinViz",
+  "urls": [
+   "https://finviz.com/"
+  ],
+  "summary": "Stock screener, market heat maps, charts and news website.",
+  "license_price": "Free tier with delayed quotes and ads; Elite from about $24.96/month (official page)",
+  "category": "finance-investing",
+  "verification": "verified",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "8a9fb709-6166-4791-b099-c5422acf2833",
+  "kind": "tool",
+  "name": "StockAnalysis.com",
+  "urls": [
+   "https://stockanalysis.com/"
+  ],
+  "summary": "Investing site with stock financials, ratios and screeners.",
+  "license_price": "Free tier; Pro $79/year or $9.99/month (official page)",
+  "category": "finance-investing",
+  "verification": "verified",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "e96b1f48-2e67-4aac-a2e6-1cdd6fb3438a",
+  "kind": "tool",
+  "name": "Macrotrends",
+  "urls": [
+   "https://www.macrotrends.net/"
+  ],
+  "summary": "Long-term charts for stocks, indexes and macro data, plus a Premium fundamentals toolkit with up to 40 years of financials.",
+  "license_price": "Some charts free; Premium has a 7-day trial, price not shown on page",
+  "category": "finance-investing",
+  "verification": "verified",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "a28432f0-c575-4913-8549-62cad2e1524b",
+  "kind": "tool",
+  "name": "TradingView",
+  "urls": [
+   "https://www.tradingview.com/"
+  ],
+  "summary": "Charting platform and screener with Pine Script and paper trading.",
+  "license_price": "Free Basic plan (1 chart per tab, 2 indicators, 3 alerts); paid tiers from INR 645/month billed annually (India pricing page)",
+  "category": "finance-investing",
+  "verification": "verified",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "747aea66-4989-4b20-aa43-18150147c816",
+  "kind": "unidentified",
+  "name": "Quaithin (unclear name)",
+  "urls": [],
+  "summary": "Charts and dashboards site with a free plan named in a list of stock-research sites; the spelling is probably a speech-to-text error and no matching product was found.",
+  "license_price": "",
+  "category": "finance-investing",
+  "verification": "unverified",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "e6eab9b5-7cfd-4488-9e24-2d5350e13185",
+  "kind": "unidentified",
+  "name": "Fractional-time Black-Scholes option-pricing code (unnamed)",
+  "urls": [],
+  "summary": "Code for a fractional-time Black-Scholes option model with parameters for fractional order and American put; library name not given.",
+  "license_price": "",
+  "category": "finance-investing",
+  "verification": "unverified",
+  "claims_only": true,
+  "facts": [
+   "Finance content: claim only, not advice."
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "9d811136-361c-4a01-8479-adacf9d6cc38",
+  "kind": "guide",
+  "name": "Feature-unlock referral loop for apps",
+  "urls": [],
+  "summary": "Limit a valuable feature (for example 5 free routines), offer extra access for inviting a friend, supply a pre-written share message, track referrals via links, deep links or codes, and reward both users.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "353e6882-f63c-426b-ab66-670120e5f3ca",
+  "kind": "tool",
+  "name": "INA3221",
+  "urls": [
+   "https://www.ti.com/product/INA3221"
+  ],
+  "summary": "Texas Instruments 26V, 3-channel, 13-bit I2C current and bus-voltage monitor with warning and critical alerts; one chip can watch battery, board and solar rails.",
+  "license_price": "Commercial IC; price not checked",
+  "category": "hardware-electronics",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "e2c39220-fa5a-43ae-be39-32118e21de4d",
+  "kind": "tool",
+  "name": "QuantConnect MCP Server",
+  "urls": [
+   "https://github.com/QuantConnect/mcp-server"
+  ],
+  "summary": "Official MCP server that lets an AI assistant write algorithmic trading code, run backtests on QuantConnect and read the results.",
+  "license_price": "Apache-2.0 (code); QuantConnect platform has free and paid tiers",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": true,
+  "facts": [
+   "Trading outcomes not assessed; claim only, not advice."
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "ab7968ea-23d4-4686-aacc-cb8472f91667",
+  "kind": "tool",
+  "name": "Elegoo Super Starter Kit",
+  "urls": [
+   "https://www.elegoo.com"
+  ],
+  "summary": "Beginner Arduino-style electronics starter kit said to cost about $35 and cover many projects.",
+  "license_price": "About $35 (unverified)",
+  "category": "hardware-electronics",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "f6efd712-6652-4790-8988-757b28ae5204",
+  "kind": "tool",
+  "name": "Haven (prayer and devotional app)",
+  "urls": [],
+  "summary": "Faith app that gives a personalised morning devotional and is said to block social apps until you pray. Several similarly named apps exist; the exact product is unconfirmed.",
+  "license_price": "Two-week free trial claimed; pricing unverified",
+  "category": "mental-health-habits",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "205949fd-669b-4df9-86e2-b05885c29ea2",
+  "kind": "guide",
+  "name": "Claude Code artifacts (publish session output as a live page)",
+  "urls": [
+   "https://code.claude.com/docs/en/artifacts"
+  ],
+  "summary": "Ask Claude Code to publish a private live page on claude.ai (for example an annotated PR diff), update it in place, list with /artifacts and share with a team or via link. Needs a paid plan signed in with /login.",
+  "license_price": "Included with paid Claude plans (Pro, Max, Team, Enterprise)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "One static page, no back end; not available with API-key or Bedrock sign-in."
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "f91cb147-bfb0-4d02-aa61-a2538e2f6055",
+  "kind": "guide",
+  "name": "Reading PLC Instruction List (IL) and Siemens STL",
+  "urls": [],
+  "summary": "How to read the accumulator-based IL language used by legacy PLCs: load, logic ops, store, timers, jumps, and how Siemens STL differs.",
+  "license_price": "",
+  "category": "hardware-electronics",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "IL was deprecated in the 2013 edition of IEC 61131-3 (per the narration)."
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "56afadcf-fdeb-47ef-b722-881521271d9e",
+  "kind": "guide",
+  "name": "90-day DSA study roadmap (6 steps)",
+  "urls": [],
+  "summary": "Pick one language, learn basics and 30 easy problems, study data structures in a fixed order, finish one problem sheet, learn pattern-to-algorithm mapping, then add system design and projects.",
+  "license_price": "",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Suggested sheets: Striver A-Z or NeetCode 150 (not researched)."
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "b9559f5b-80f3-42f7-8462-7c537a354dad",
+  "kind": "tool",
+  "name": "Superpowers",
+  "urls": [
+   "https://github.com/obra/superpowers"
+  ],
+  "summary": "Skills-based development methodology for coding agents: brainstorm/spec, plan, subagent-driven implementation, TDD, git worktrees and code review.",
+  "license_price": "MIT",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "db13ce41-bd48-476b-a090-64823d0092e6",
+  "kind": "tool",
+  "name": "MarkItDown",
+  "urls": [
+   "https://github.com/microsoft/markitdown"
+  ],
+  "summary": "Microsoft Python tool that converts PDF, Word, Excel, PowerPoint, HTML, images, audio and YouTube URLs to Markdown for LLM pipelines; CLI and Python API.",
+  "license_price": "MIT",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "2d01d482-d8a3-40c3-9133-f51509d35ff8",
+  "kind": "guide",
+  "name": "Trig identity hexagon",
+  "urls": [],
+  "summary": "Draw a hexagon with 1 in the middle and trig functions at the corners; opposite corners multiply to 1, neighbours give quotients and products, and shaded triangles give the three Pythagorean identities.",
+  "license_price": "",
+  "category": "science-maths-explainers",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "7433916b-cfc5-4a76-9d3f-a269a592bb20",
+  "kind": "guide",
+  "name": "LLM serving scale-up playbook (8 GPUs, 70B model, 1M users)",
+  "urls": [],
+  "summary": "Interview-style walk-through: estimate load, then add continuous batching, 8-bit weights, paged KV cache, prefix caching, and route most traffic to a small model.",
+  "license_price": "",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Numbers are the speaker's claims."
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "c7a466c7-baeb-4205-8821-af955f14cfa4",
+  "kind": "guide",
+  "name": "Homogeneous function test (replace x,y by lambda x, lambda y)",
+  "urls": [],
+  "summary": "Substitute x with λx and y with λy; if the result equals λ^n f(x,y) the function is homogeneous of degree n, otherwise it is not.",
+  "license_price": "",
+  "category": "exams-study",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "a27aa5ca-5638-47e9-b6d3-03bd9d2c0875",
+  "kind": "guide",
+  "name": "25 backend concepts checklist",
+  "urls": [],
+  "summary": "Rundown of backend basics: client-server, REST, GraphQL, gRPC, status codes, idempotency, authN vs authZ, JWT, sessions, then scaling and reliability topics.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Only roughly the first 10 concepts were confirmed."
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "c178227f-1cae-47ba-b726-f1d335f66242",
+  "kind": "unidentified",
+  "name": "Strum (guitar learning app)",
+  "urls": [],
+  "summary": "App called Strum said to link Spotify and turn favourite songs into a set list to learn on guitar. Several unrelated apps share the name, so the product is unconfirmed.",
+  "license_price": "",
+  "category": "instruments-singing",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "b7f25765-4873-4205-892b-57a13cf851e3",
+  "kind": "tool",
+  "name": "Microsoft Entra Conditional Access (with Continuous Access Evaluation)",
+  "urls": [
+   "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview"
+  ],
+  "summary": "Microsoft Entra ID policy engine that uses signals (user, location, device, app, risk) to block access or require MFA or a compliant device; continuous access evaluation revokes tokens in near real time.",
+  "license_price": "Requires Microsoft Entra ID P1 (risk-based policies need P2)",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "4d7d98fd-5420-4cfe-b0e4-83e3c6abcdd1",
+  "kind": "guide",
+  "name": "Filler-word audit of your own recorded clip",
+  "urls": [],
+  "summary": "Record a talk or interview, count verbal tics such as \"you know\", then work on the ones you acknowledge.",
+  "license_price": "",
+  "category": "public-speaking-communication",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Anecdote: a coach counted 111 \"you know\" in 4.5 minutes (unverified)."
+  ],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "ec44775c-0c31-4c29-95b0-edf307cff633",
+  "kind": "tool",
+  "name": "Elgato Stream Deck",
+  "urls": [
+   "https://www.elgato.com/us/en/s/explore-stream-deck"
+  ],
+  "summary": "Customisable control pad and software that launches apps, shortcuts, audio controls and workflows with one button press; available as desk devices, mobile and on-screen versions.",
+  "license_price": "Hardware (price not stated on page)",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "bc213c5f-01d2-4075-8cd6-c20a136371f5",
+  "kind": "guide",
+  "name": "Daily outreach funnel math (volume to replies to calls to closes)",
+  "urls": [],
+  "summary": "Estimate clients from message volume and conversion rates, for example 40-60 personalised messages a day leading to roughly one client every 1-2 weeks.",
+  "license_price": "",
+  "category": "sales-outreach",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "b581b15c-2279-4b95-b218-b78c79a24a5c",
+  "kind": "tool",
+  "name": "SecLists",
+  "urls": [
+   "https://github.com/danielmiessler/SecLists"
+  ],
+  "summary": "Collection of wordlists used in security testing: usernames, passwords, URLs, fuzzing payloads and more. For authorised testing only.",
+  "license_price": "MIT, free",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
+ },
+ {
+  "doc_id": "db918ba5-db46-4c68-9559-0acbf64c2daa",
+  "kind": "tool",
+  "name": "PayloadsAllTheThings",
+  "urls": [
+   "https://github.com/swisskyrepo/PayloadsAllTheThings"
+  ],
+  "summary": "Reference repository of payloads and bypass techniques for web application security testing, organised by vulnerability type. For authorised testing only.",
+  "license_price": "MIT, free",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-19"
  }
 ]
