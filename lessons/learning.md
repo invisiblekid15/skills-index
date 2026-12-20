@@ -13,6 +13,7 @@
 - **Five-step path into product management**: Creator's five steps: prepare for the role, learn technical concepts (APIs, metrics), do mock interviews with real PMs, cold-message for referrals, apply widely across industries.
 - **Internship search: Google and LinkedIn time filters**: Find fresh internships by searching company hiring pages on Google with the 24-hour time filter and by using the LinkedIn time-filter URL tweak.
 - **Three AI learning YouTubers: Nate Herk, Sirio Berati, Jeff Su**: Creator recommends three AI learning creators: Nate Herk (AI agents and n8n workflow automation), Sirio Berati (AI for ads, video, avatars) and Jeff Su (advanced prompting and AI productivity).
+- **Three free AI courses for a CV: OpenAI Academy, Microsoft Foundry lab, Anthropic MCP intro**: Beginner AI course on LLM basics and prompting; a hands-on lab on deploying a model and building an agent (some exercises need an Azure subscription); and an Anthropic course on MCP tools, resources and prompts. ([link](https://openai.com/academy/) [link2](https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-developing-agents-in-microsoft-foundry/) [link3](https://anthropic.skilljar.com/introduction-to-model-context-protocol))
 
 ## Exams & study
 

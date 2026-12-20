@@ -17386,5 +17386,190 @@
   "claims_only": false,
   "facts": [],
   "date": "2026-12-19"
+ },
+ {
+  "doc_id": "c9b27645-31ee-495d-9a46-39ae6fa059a5",
+  "kind": "tool",
+  "name": "mirroir-mcp",
+  "urls": [
+   "https://github.com/jfarcand/mirroir-mcp"
+  ],
+  "summary": "MCP server that lets an AI client screenshot, tap, swipe and type on a real iPhone through macOS iPhone Mirroring. Nothing is installed on the phone.",
+  "license_price": "Apache-2.0, free",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-20"
+ },
+ {
+  "doc_id": "1d543f39-5ccd-42f6-a25f-374e4f65e7ca",
+  "kind": "tool",
+  "name": "Rattle",
+  "urls": [
+   "https://github.com/anthropics/rattle"
+  ],
+  "summary": "Rust-like, dependently typed language from Anthropic where programs carry machine-checked proofs of correctness, aiming at verification down to the executable's bytes. Research preview, not maintained, not security audited.",
+  "license_price": "Apache-2.0, free",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-20"
+ },
+ {
+  "doc_id": "d05d262c-ce34-4465-a5f4-ef23ac532a9e",
+  "kind": "tool",
+  "name": "Envoy proxy",
+  "urls": [
+   "https://github.com/envoyproxy/envoy"
+  ],
+  "summary": "Open-source edge and service proxy. Its external authorization filter hands allow/deny decisions to a separate auth service, for example one that checks a signed JWT and its scopes.",
+  "license_price": "Apache-2.0, free",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-20"
+ },
+ {
+  "doc_id": "7fff44f9-fd82-49fd-9e64-61084b08f2b7",
+  "kind": "tool",
+  "name": "Ray-Ban Meta glasses",
+  "urls": [
+   "https://www.meta.com/in/ai-glasses/ray-ban-meta/"
+  ],
+  "summary": "Camera smart glasses from Meta and Ray-Ban with a built-in AI assistant and hands-free video capture, used to film short clips quickly.",
+  "license_price": "Paid hardware; regional prices differ, not verified",
+  "category": "hardware-electronics",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-20"
+ },
+ {
+  "doc_id": "a35061a2-04c5-42ad-b37d-51a7286b53ba",
+  "kind": "tool",
+  "name": "DaVinci AI",
+  "urls": [
+   "https://davinci.ai/"
+  ],
+  "summary": "Web platform said to put several AI video models (Veo, Kling, Seedance and others) in one workspace for generating video from scene-by-scene prompts.",
+  "license_price": "Paid plans; pricing not verified",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-20"
+ },
+ {
+  "doc_id": "0337a865-2a82-4674-b2b3-fb5cd280cd26",
+  "kind": "guide",
+  "name": "VS Code keyboard shortcuts: ten everyday tricks",
+  "urls": [
+   "https://code.visualstudio.com/docs/configure/keybindings"
+  ],
+  "summary": "Ten default shortcuts for faster editing: command palette, quick open, terminal toggle, sidebar toggle, multi-cursor select, move line, split editor, go to definition, rename symbol, format document.",
+  "license_price": "VS Code is free",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-20"
+ },
+ {
+  "doc_id": "5e15eee5-c547-4da8-bb11-6f328c9c31f9",
+  "kind": "guide",
+  "name": "Three free AI courses for a CV: OpenAI Academy, Microsoft Foundry lab, Anthropic MCP intro",
+  "urls": [
+   "https://openai.com/academy/",
+   "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-developing-agents-in-microsoft-foundry/",
+   "https://anthropic.skilljar.com/introduction-to-model-context-protocol"
+  ],
+  "summary": "Beginner AI course on LLM basics and prompting; a hands-on lab on deploying a model and building an agent (some exercises need an Azure subscription); and an Anthropic course on MCP tools, resources and prompts.",
+  "license_price": "Free per vendor pages; not all pages checked",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-20"
+ },
+ {
+  "doc_id": "e593f8e3-ada4-43be-98d8-eb0cc03531d0",
+  "kind": "unidentified",
+  "name": "Scribbly (handwritten answer marking app)",
+  "urls": [],
+  "summary": "App said to read handwritten work and mark it on the page, with follow-up questions. No matching official listing found.",
+  "license_price": "",
+  "category": "exams-study",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-20"
+ },
+ {
+  "doc_id": "177adc7c-aa79-467a-abc1-590e2833f742",
+  "kind": "unidentified",
+  "name": "Grace (scripture chat app)",
+  "urls": [],
+  "summary": "Bible chat app named in a faith message. Several similar 'Grace' apps exist, so the exact one is unconfirmed.",
+  "license_price": "",
+  "category": "mental-health-habits",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-20"
+ },
+ {
+  "doc_id": "d2e1d72b-b688-487b-a463-d46ef04ce24c",
+  "kind": "unidentified",
+  "name": "Exam-prep planner site (name not given)",
+  "urls": [],
+  "summary": "Website tool said to build a timed study plan from uploaded slides, an exam date and a target grade. Site name not stated.",
+  "license_price": "",
+  "category": "exams-study",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-20"
+ },
+ {
+  "doc_id": "81da9517-7fd3-4b9a-a063-1d05bae3e83f",
+  "kind": "unidentified",
+  "name": "Prayer Lock (app that blocks social apps until scripture time)",
+  "urls": [],
+  "summary": "App said to block social media until time is spent in scripture. Several apps share the name, so the product is unconfirmed.",
+  "license_price": "",
+  "category": "mindset-philosophy",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-20"
+ },
+ {
+  "doc_id": "f9f49280-c4b8-4164-9711-6d76bf86eaee",
+  "kind": "unidentified",
+  "name": "Scholar2B / ScholarToBe (scholarship listing platform)",
+  "urls": [],
+  "summary": "Platform said to list scholarships with amounts and deadlines. Name given inconsistently and no match found.",
+  "license_price": "",
+  "category": "exams-study",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-20"
+ },
+ {
+  "doc_id": "ea32e920-0a3d-4492-86de-57dad486d50b",
+  "kind": "unidentified",
+  "name": "Unnamed website builder with a 3D mode",
+  "urls": [],
+  "summary": "Website builder said to have added a mode that makes an interactive 3D site from one prompt. Product name not given.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-20"
  }
 ]

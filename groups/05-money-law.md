@@ -11,16 +11,16 @@ _Claims only: summaries are the creators' claims, not advice._
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **TradingAgents** | 126,737 | Multi-agent LLM framework simulating a trading firm of AI analysts. | Apache-2.0, free | creator's claim | [link](https://github.com/TauricResearch/TradingAgents) |
-| **Freqtrade** | 58,091 | Free open-source crypto trading bot with dry-run (paper) mode and backtesting. | GPL-3.0, free | creator's claim | [link](https://github.com/freqtrade/freqtrade) |
-| **CCXT** | 45,264 | Unified API to 100+ crypto exchanges for JavaScript/TypeScript, Python, C# and PHP. | MIT, free | creator's claim | [link](https://github.com/ccxt/ccxt) |
-| **NautilusTrader** | 32,447 | Rust-native, production-grade trading engine with a Python API. | LGPL-3.0, free | creator's claim | [link](https://github.com/nautechsystems/nautilus_trader) |
-| **Backtrader** | 23,945 | Python backtesting library for trading strategies. | GPL-3.0, free | creator's claim | [link](https://github.com/mementum/backtrader) |
-| **Hummingbot** | 21,788 | Open-source framework for market-making and high-frequency crypto trading bots. | Apache-2.0, free | creator's claim | [link](https://github.com/hummingbot/hummingbot) |
-| **FinRL** | 17,345 | Financial reinforcement-learning library for training trading agents. | MIT, free | creator's claim | [link](https://github.com/AI4Finance-Foundation/FinRL) |
-| **VectorBT** | 10,220 | Vectorised Python backtesting and research engine for testing many strategy ideas fast. | Free core; a PRO tier exists (unverified) | creator's claim | [link](https://github.com/polakowo/vectorbt) |
-| **OpenAlgo** | 3,175 | Open-source algo-trading platform for Indian brokers such as Zerodha, Angel and Upstox. | AGPL-3.0, free | creator's claim | [link](https://github.com/marketcalls/openalgo) |
-| **Lumibot** | 2,319 | Python trading framework for backtesting, paper and live trading across brokers. | GPL-3.0, free | creator's claim | [link](https://github.com/Lumiwealth/lumibot) |
+| **TradingAgents** | 126,842 | Multi-agent LLM framework simulating a trading firm of AI analysts. | Apache-2.0, free | creator's claim | [link](https://github.com/TauricResearch/TradingAgents) |
+| **Freqtrade** | 58,130 | Free open-source crypto trading bot with dry-run (paper) mode and backtesting. | GPL-3.0, free | creator's claim | [link](https://github.com/freqtrade/freqtrade) |
+| **CCXT** | 45,286 | Unified API to 100+ crypto exchanges for JavaScript/TypeScript, Python, C# and PHP. | MIT, free | creator's claim | [link](https://github.com/ccxt/ccxt) |
+| **NautilusTrader** | 32,479 | Rust-native, production-grade trading engine with a Python API. | LGPL-3.0, free | creator's claim | [link](https://github.com/nautechsystems/nautilus_trader) |
+| **Backtrader** | 23,953 | Python backtesting library for trading strategies. | GPL-3.0, free | creator's claim | [link](https://github.com/mementum/backtrader) |
+| **Hummingbot** | 21,802 | Open-source framework for market-making and high-frequency crypto trading bots. | Apache-2.0, free | creator's claim | [link](https://github.com/hummingbot/hummingbot) |
+| **FinRL** | 17,359 | Financial reinforcement-learning library for training trading agents. | MIT, free | creator's claim | [link](https://github.com/AI4Finance-Foundation/FinRL) |
+| **VectorBT** | 10,244 | Vectorised Python backtesting and research engine for testing many strategy ideas fast. | Free core; a PRO tier exists (unverified) | creator's claim | [link](https://github.com/polakowo/vectorbt) |
+| **OpenAlgo** | 3,183 | Open-source algo-trading platform for Indian brokers such as Zerodha, Angel and Upstox. | AGPL-3.0, free | creator's claim | [link](https://github.com/marketcalls/openalgo) |
+| **Lumibot** | 2,323 | Python trading framework for backtesting, paper and live trading across brokers. | GPL-3.0, free | creator's claim | [link](https://github.com/Lumiwealth/lumibot) |
 | **ChatGPT Finances** | — | Feature inside ChatGPT that links bank, card and brokerage accounts through Plaid (12,000+ institutions) and optionally Experian credit info, then shows spending, subscriptions, upcoming payments and portfolio and answers questions about them. Read-only: it cannot move money, pay bills or trade. | US Pro users first (May 2026), rolling out to more US plans | creator's claim | [link](https://chatgpt.com) |
 | **Clear Street connector for Claude (MCP)** | — | Clear Street's official MCP connector listed in the Claude connector marketplace (endpoint api.clearstreet.com/v1/mcp; read-only and trading modes per docs). Lets Claude read account balances, positions, orders, portfolio history, market data, news and instrument fundamentals. Not financial advice. | Free with a Clear Street account per vendor blog (vendor claim); requires a Clear Street account | creator's claim | [link](https://claude.com/marketplace/connectors/clearstreet) [link2](https://docs.clearstreet.com/guides/mcp/) |
 | **FinViz** | — | Stock screener, market heat maps, charts and news website. | Free tier with delayed quotes and ads; Elite from about $24.96/month (official page) | verified | [link](https://finviz.com/) |

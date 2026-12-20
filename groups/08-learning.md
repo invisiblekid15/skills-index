@@ -2,14 +2,14 @@
 
 > Entries come from the public web and creator content. **verified** = checked against the project's own page or repo; **creator's claim** = repeated from the creator or vendor, not checked; finance, law, tax, crypto and health items are claims only and not advice. Not affiliated with any listed project.
 
-9 tools and skills · 10 lessons ([lessons](../lessons/learning.md))
+9 tools and skills · 11 lessons ([lessons](../lessons/learning.md))
 
 
 ## Learning, careers & languages
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **Zapply Internships-2027** | 5,347 | GitHub list of 2027 tech and software-engineering internships for students (US focus), auto-refreshed, with tables per category showing company, role, location, posted date and visa-sponsor tag. | — | verified | [link](https://github.com/zapplyjobs/Internships-2027) |
+| **Zapply Internships-2027** | 5,349 | GitHub list of 2027 tech and software-engineering internships for students (US focus), auto-refreshed, with tables per category showing company, role, location, posted date and visa-sponsor tag. | — | verified | [link](https://github.com/zapplyjobs/Internships-2027) |
 | **Anthropic Academy (free Claude courses)** | — | Anthropic's free course catalogue for Claude, hosted on Skilljar; the creator says it covers Claude Code, MCP and Agent Skills. | Free courses (per the creator and site; not fully verified) | verified | [link](https://www.anthropic.com/learn) [link2](https://anthropic.skilljar.com/) |
 | **Danish Exams (danish-exams.bhanuchaddha.com)** | — | Free personal web app for practising the Danish citizenship and permanent-residence exams: AI Q&A, spaced repetition, past papers and daily news; installable on a phone. | Free per the creator | unverified | [link](https://danish-exams.bhanuchaddha.com/) |
 | **Lenny's Newsletter and Podcast** | — | Product and growth newsletter and podcast by Lenny Rachitsky, a former Airbnb product lead, named as a free source for becoming a PM. | Free and paid tiers (details not verified) | creator's claim | [link](https://www.lennysnewsletter.com) |
