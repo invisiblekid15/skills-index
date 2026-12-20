@@ -2,7 +2,7 @@
 
 > Entries come from the public web and creator content. **verified** = checked against the project's own page or repo; **creator's claim** = repeated from the creator or vendor, not checked; finance, law, tax, crypto and health items are claims only and not advice. Not affiliated with any listed project.
 
-8 tools and skills · 6 lessons ([lessons](../lessons/learning.md))
+9 tools and skills · 10 lessons ([lessons](../lessons/learning.md))
 
 
 ## Learning, careers & languages
@@ -22,3 +22,4 @@
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
 | **Studley AI** | — | AI study tool that turns uploaded notes, PDFs and videos into flashcards, quizzes, summaries and podcasts, with a tutor. | Freemium; paid about USD 13-15/mo (third-party reviews, conflicting) | creator's claim | [link](https://studley.ai) |
+| **Vaultcore engineering study notes** | — | Paid engineering course notes with equation sheets, practice problems and worked answers per major; one free calculus course. | $14.99 one time (seller's claim) | unverified | — |

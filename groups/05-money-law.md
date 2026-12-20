@@ -2,7 +2,7 @@
 
 > Entries come from the public web and creator content. **verified** = checked against the project's own page or repo; **creator's claim** = repeated from the creator or vendor, not checked; finance, law, tax, crypto and health items are claims only and not advice. Not affiliated with any listed project.
 
-15 tools and skills · 13 lessons ([lessons](../lessons/money-law.md))
+19 tools and skills · 14 lessons ([lessons](../lessons/money-law.md))
 
 
 ## Finance & investing
@@ -11,20 +11,24 @@ _Claims only: summaries are the creators' claims, not advice._
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **TradingAgents** | 126,664 | Multi-agent LLM framework simulating a trading firm of AI analysts. | Apache-2.0, free | creator's claim | [link](https://github.com/TauricResearch/TradingAgents) |
-| **Freqtrade** | 58,066 | Free open-source crypto trading bot with dry-run (paper) mode and backtesting. | GPL-3.0, free | creator's claim | [link](https://github.com/freqtrade/freqtrade) |
-| **CCXT** | 45,260 | Unified API to 100+ crypto exchanges for JavaScript/TypeScript, Python, C# and PHP. | MIT, free | creator's claim | [link](https://github.com/ccxt/ccxt) |
-| **NautilusTrader** | 32,419 | Rust-native, production-grade trading engine with a Python API. | LGPL-3.0, free | creator's claim | [link](https://github.com/nautechsystems/nautilus_trader) |
-| **Backtrader** | 23,938 | Python backtesting library for trading strategies. | GPL-3.0, free | creator's claim | [link](https://github.com/mementum/backtrader) |
-| **Hummingbot** | 21,782 | Open-source framework for market-making and high-frequency crypto trading bots. | Apache-2.0, free | creator's claim | [link](https://github.com/hummingbot/hummingbot) |
-| **FinRL** | 17,339 | Financial reinforcement-learning library for training trading agents. | MIT, free | creator's claim | [link](https://github.com/AI4Finance-Foundation/FinRL) |
-| **VectorBT** | 10,207 | Vectorised Python backtesting and research engine for testing many strategy ideas fast. | Free core; a PRO tier exists (unverified) | creator's claim | [link](https://github.com/polakowo/vectorbt) |
-| **OpenAlgo** | 3,169 | Open-source algo-trading platform for Indian brokers such as Zerodha, Angel and Upstox. | AGPL-3.0, free | creator's claim | [link](https://github.com/marketcalls/openalgo) |
-| **Lumibot** | 2,318 | Python trading framework for backtesting, paper and live trading across brokers. | GPL-3.0, free | creator's claim | [link](https://github.com/Lumiwealth/lumibot) |
+| **TradingAgents** | 126,737 | Multi-agent LLM framework simulating a trading firm of AI analysts. | Apache-2.0, free | creator's claim | [link](https://github.com/TauricResearch/TradingAgents) |
+| **Freqtrade** | 58,091 | Free open-source crypto trading bot with dry-run (paper) mode and backtesting. | GPL-3.0, free | creator's claim | [link](https://github.com/freqtrade/freqtrade) |
+| **CCXT** | 45,264 | Unified API to 100+ crypto exchanges for JavaScript/TypeScript, Python, C# and PHP. | MIT, free | creator's claim | [link](https://github.com/ccxt/ccxt) |
+| **NautilusTrader** | 32,447 | Rust-native, production-grade trading engine with a Python API. | LGPL-3.0, free | creator's claim | [link](https://github.com/nautechsystems/nautilus_trader) |
+| **Backtrader** | 23,945 | Python backtesting library for trading strategies. | GPL-3.0, free | creator's claim | [link](https://github.com/mementum/backtrader) |
+| **Hummingbot** | 21,788 | Open-source framework for market-making and high-frequency crypto trading bots. | Apache-2.0, free | creator's claim | [link](https://github.com/hummingbot/hummingbot) |
+| **FinRL** | 17,345 | Financial reinforcement-learning library for training trading agents. | MIT, free | creator's claim | [link](https://github.com/AI4Finance-Foundation/FinRL) |
+| **VectorBT** | 10,220 | Vectorised Python backtesting and research engine for testing many strategy ideas fast. | Free core; a PRO tier exists (unverified) | creator's claim | [link](https://github.com/polakowo/vectorbt) |
+| **OpenAlgo** | 3,175 | Open-source algo-trading platform for Indian brokers such as Zerodha, Angel and Upstox. | AGPL-3.0, free | creator's claim | [link](https://github.com/marketcalls/openalgo) |
+| **Lumibot** | 2,319 | Python trading framework for backtesting, paper and live trading across brokers. | GPL-3.0, free | creator's claim | [link](https://github.com/Lumiwealth/lumibot) |
 | **ChatGPT Finances** | — | Feature inside ChatGPT that links bank, card and brokerage accounts through Plaid (12,000+ institutions) and optionally Experian credit info, then shows spending, subscriptions, upcoming payments and portfolio and answers questions about them. Read-only: it cannot move money, pay bills or trade. | US Pro users first (May 2026), rolling out to more US plans | creator's claim | [link](https://chatgpt.com) |
 | **Clear Street connector for Claude (MCP)** | — | Clear Street's official MCP connector listed in the Claude connector marketplace (endpoint api.clearstreet.com/v1/mcp; read-only and trading modes per docs). Lets Claude read account balances, positions, orders, portfolio history, market data, news and instrument fundamentals. Not financial advice. | Free with a Clear Street account per vendor blog (vendor claim); requires a Clear Street account | creator's claim | [link](https://claude.com/marketplace/connectors/clearstreet) [link2](https://docs.clearstreet.com/guides/mcp/) |
+| **FinViz** | — | Stock screener, market heat maps, charts and news website. | Free tier with delayed quotes and ads; Elite from about $24.96/month (official page) | verified | [link](https://finviz.com/) |
 | **GainzAlgo V2 Alpha** | — | Commercial trading signal indicator by GainzAlgo giving buy/sell signals on charts. Official site says it now runs on GainzAlgo Charts; third-party sellers still list it for TradingView. Not financial advice. | Official site lists one-time $299.95; third-party listings differ and are unverified | creator's claim | [link](https://gainzalgo.com/products/gainzalgo-v2) |
+| **Macrotrends** | — | Long-term charts for stocks, indexes and macro data, plus a Premium fundamentals toolkit with up to 40 years of financials. | Some charts free; Premium has a 7-day trial, price not shown on page | verified | [link](https://www.macrotrends.net/) |
 | **Orbita trading journal** | — | Trading journal for forex/CFD traders. An Orbita Expert Advisor forwards each closed MT5 position so trades need not be logged by hand. | Free tier with unlimited trades and MT5 sync (per vendor site) | creator's claim | [link](https://orbitajournal.com/) |
+| **StockAnalysis.com** | — | Investing site with stock financials, ratios and screeners. | Free tier; Pro $79/year or $9.99/month (official page) | verified | [link](https://stockanalysis.com/) |
+| **TradingView** | — | Charting platform and screener with Pine Script and paper trading. | Free Basic plan (1 chart per tab, 2 indicators, 3 alerts); paid tiers from INR 645/month billed annually (India pricing… | verified | [link](https://www.tradingview.com/) |
 
 ## Crypto & web3
 

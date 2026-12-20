@@ -12,6 +12,7 @@
 - **Check robots.txt for Disallow: / and add the site to Search Console**: A site had 0 Google visitors for 6 weeks because robots.txt said Disallow: / (a build environment variable was missing). Fix the file, then add the site to Google Search Console.
 - **Conversion post framework: SELL (Story, Example, Lesson, Link)**: LinkedIn conversion-post framework SELL: Story, Example, Lesson, Link.
 - **Entertain and connect on social media, not just show the product**: Marketing opinion: people go to social media to be entertained, so make content that grabs attention and builds a connection instead of only showing what you sell.
+- **Feature-unlock referral loop for apps**: Limit a valuable feature (for example 5 free routines), offer extra access for inviting a friend, supply a pre-written share message, track referrals via links, deep links or codes, and reward both users.
 - **Google Ads Editor 2.14 new-campaign defaults**: Reported change: Google Ads Editor 2.14 turns on AI Max for Search, text automation and Final URL expansion by default in new Search campaigns. Advice: check and turn them off.
 - **Google Ads negative keywords**: Stop junk clicks in Google Ads: check the Search terms report for real queries, then add irrelevant terms (job, vacancy, free, song, DIY) as negative keywords. Add singular and plural forms separately. Use Ads Preview, not self-clicks.
 - **List your business consistently in 5 source groups so AI assistants recommend it**: Local AI-visibility tip: assistants answer from sources they trust, so list your business in map listings, review sites, industry directories, Q&A sites and business databases with the same name, address and description everywhere. Full 30-site list is behind a comment gate.
@@ -55,6 +56,7 @@
 - **Cold outreach: be specific about who you serve**: Alex Zartarian lesson: name exactly who you serve and their situation instead of a generic pitch, and aim a unique offer at a niche segment nobody else emails.
 - **Cold-email infrastructure: buy 130% of what you need**: Practitioner rule: buy about 130% of needed sending infrastructure (100% for delivery plus 30% reserve). Every 1-2 weeks cut the bottom 10% of performers and replace them from the reserve. Review infrastructure after 45-60 days; keep anything above about 1.75% (metric undefined).
 - **Cold-email list quality and targeting (Alex Zartarian)**: Advice: never fully trust lead databases (Prospeo, Apollo, AIR, ListKit); spot-clean lists. AI-enriched sub-category data costs about $0.0015 per record and enables specific personalisation. Wrong targeting filters cause spam reports and hurt deliverability.
+- **Daily outreach funnel math (volume to replies to calls to closes)**: Estimate clients from message volume and conversion rates, for example 40-60 personalised messages a day leading to roughly one client every 1-2 weeks.
 - **Five cold-email styles framework**: Cold-email framework of five styles to vary the angle without new content: Problem, Proof (client case), Philosophy (challenge a belief), Plan (simple framework) and Direct ask.
 - **Handling 'I'll contact you later'**: Technique: when a prospect says they will call back, ask what would have to happen for the deal to make sense now, to surface the real objection; if they say nothing, stop pushing.
 - **Handling the "product is expensive" objection**: When a customer says the product is expensive, acknowledge it, explain the reason (quality, who makes it) and reframe the value.
@@ -122,6 +124,11 @@
 - **LinkedIn tips for AI-era job seekers**: Add AI projects to the new Projects section; check Analytics to see which searches you appear under and fix keywords; add many relevant skills and keywords across work experience since recruiters search by them; use Connected apps to show AI tools; fill in Recommendations, which hiring managers check.
 - **Start freelancing with the resources you have**: You need skills, a portfolio, a profile and communication, not a degree or expensive laptop; a phone suffices for Canva design, social media or content writing, a laptop is needed for pro video editing.
 - **Story Bank for PM interviews with ChatGPT**: Instead of rehearsing answers, build a Story Bank: brain-dump every project, launch, failure and conflict into ChatGPT; bucket stories by competency; per story capture Situation, Problem, Actions, Decisions, Metrics, Lessons; then ask the bank for the strongest examples for any question.
+
+## Public speaking & communication
+
+- **Filler-word audit of your own recorded clip**: Record a talk or interview, count verbal tics such as "you know", then work on the ones you acknowledge.
+- **Follow-up note with a relevant article (give-first networking)**: Remember a topic someone mentioned, then send them a relevant article or book a few days later with a brief note, to stay in touch without asking for anything.
 
 ## Small business operations
 
