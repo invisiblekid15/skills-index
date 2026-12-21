@@ -17571,5 +17571,379 @@
   "claims_only": false,
   "facts": [],
   "date": "2026-12-20"
+ },
+ {
+  "doc_id": "fa2a7e77-e180-4ab7-9456-3e5bc80be62c",
+  "kind": "tool",
+  "name": "AxoByte Live Anatomy",
+  "urls": [],
+  "summary": "Interactive 3D anatomy viewer reconstructed from CT scans (claim, not checked).",
+  "license_price": "",
+  "category": "science-maths-explainers",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "d31a9626-152e-43e3-a9bf-5259afd869b3",
+  "kind": "guide",
+  "name": "SoFi high-yield savings",
+  "urls": [],
+  "summary": "High-yield savings account; the earnings figures are an unverified claim, not advice.",
+  "license_price": "",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "0d6e1aad-13d5-4408-af0d-d996f776c59e",
+  "kind": "guide",
+  "name": "Capital One high-yield savings",
+  "urls": [],
+  "summary": "High-yield savings account; the earnings figures are an unverified claim, not advice.",
+  "license_price": "",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "98f574f2-f8b6-49ac-9d16-ba3e8722249e",
+  "kind": "guide",
+  "name": "Marcus by Goldman Sachs savings",
+  "urls": [],
+  "summary": "High-yield savings account; the earnings figures are an unverified claim, not advice.",
+  "license_price": "",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "bf070f66-01e7-4192-9062-afbb885e78e8",
+  "kind": "tool",
+  "name": "Codedex",
+  "urls": [
+   "https://www.codedex.io",
+   "https://github.com/codedex-io/projects"
+  ],
+  "summary": "Gamified browser-based learning platform for beginners (Python, HTML/CSS, JS, SQL, Git, etc.) with hands-on projects; open-source project catalog on GitHub.",
+  "license_price": "Free tier limited; full library via paid Club subscription (about $10-19/month per third-party sources, unverified)",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "ff825633-6045-40c8-a5cb-fc85fef2a3e1",
+  "kind": "tool",
+  "name": "careerhome.io",
+  "urls": [],
+  "summary": "Remote-job search site said to filter remote roles (claim, not checked).",
+  "license_price": "",
+  "category": "freelancing-remote-work",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "cfb7e87e-d1bd-4080-be73-622e2bca3909",
+  "kind": "guide",
+  "name": "Designing Data-Intensive Applications",
+  "urls": [
+   "https://dataintensive.net/"
+  ],
+  "summary": "Martin Kleppmann's O'Reilly book on trade-offs in scalable, reliable, maintainable data systems.",
+  "license_price": "Paid book (O'Reilly); not stated free",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "7b8b9feb-65d8-4890-b4d9-3b1b4f77ca5c",
+  "kind": "guide",
+  "name": "Software Engineering at Google",
+  "urls": [
+   "https://abseil.io/resources/swe-book"
+  ],
+  "summary": "Google's book on making code maintainable over long lifetimes; free HTML edition from Abseil.",
+  "license_price": "Free online, CC BY-NC-ND 4.0; print sold by O'Reilly",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "1398d3cb-c13f-4f05-a47a-32bb264bbce4",
+  "kind": "guide",
+  "name": "Site Reliability Engineering (Google SRE book)",
+  "urls": [
+   "https://sre.google/books/"
+  ],
+  "summary": "Google's book on running reliable services, error budgets, uptime targets.",
+  "license_price": "Original edition free to read online; license not stated on page",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "f3573071-60db-47a7-a74d-ad996373a92a",
+  "kind": "guide",
+  "name": "Micron (MU) stock tip",
+  "urls": [],
+  "summary": "A stock pick; unverified financial claim, not advice.",
+  "license_price": "",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "e7b8c6c6-5b58-40fd-b8cd-17481937c324",
+  "kind": "tool",
+  "name": "Collect Settlement Finder app",
+  "urls": [],
+  "summary": "App said to help file class action settlement claims (claim, not checked).",
+  "license_price": "",
+  "category": "law",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "f7c159b5-557a-4ae3-a010-7b2d41bf2bf5",
+  "kind": "guide",
+  "name": "QQQM / VOO / IVV / SPY / VTI ETF ranking",
+  "urls": [],
+  "summary": "An opinion ranking index ETFs by fees; unverified financial claim, not advice.",
+  "license_price": "",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "1dc84418-90fa-468a-b64b-b565273cf855",
+  "kind": "tool",
+  "name": "CODESYS (Development System with soft PLC)",
+  "urls": [
+   "https://www.codesys.com/",
+   "https://en.wikipedia.org/wiki/CODESYS",
+   "https://plcprogramming.io/software/codesys"
+  ],
+  "summary": "IEC 61131-3 PLC programming IDE (ladder, structured text, function block) with a bundled soft PLC to run and debug programs on a PC without hardware.",
+  "license_price": "Development System free per CODESYS Store listing per secondary sources; soft PLC runtime is a time-limited demo; production runtimes need licences",
+  "category": "hardware-electronics",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "aaa3bcef-6a97-4595-b313-431fc7a6164c",
+  "kind": "tool",
+  "name": "CircuitJS (Falstad circuit simulator)",
+  "urls": [
+   "https://www.falstad.com/circuit/",
+   "https://github.com/sharpie7/circuitjs1",
+   "https://www.falstad.com/circuit/doc/js-interface.html"
+  ],
+  "summary": "Free open-source electronic circuit simulator that runs in the browser and animates current flow as you change component values.",
+  "license_price": "Free, open source (GPLv2 per repo)",
+  "category": "hardware-electronics",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "3b8ac19a-aa7e-4ac0-95f8-e073c59456fd",
+  "kind": "tool",
+  "name": "Readever",
+  "urls": [
+   "https://apps.apple.com/vc/app/readever-read-books-with-ai/id6749134917",
+   "https://www.producthunt.com/posts/readever-2"
+  ],
+  "summary": "AI reading app: upload EPUBs, get AI highlights and insight cards, ask questions, chat with AI reading mentors/characters.",
+  "license_price": "Free with in-app purchases; Pro USD 14.99/month (App Store listing)",
+  "category": "mental-health-habits",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "92be5419-5d89-4aea-9b25-377a17fae418",
+  "kind": "tool",
+  "name": "huashu-art-motion",
+  "urls": [
+   "https://github.com/alchaincyf/huashu-art-motion"
+  ],
+  "summary": "Claude Code/agent skill that turns art styles into code-drawn animations and explainer clips exported as MP4 (35 art styles, 9 explainer grammars).",
+  "license_price": "MIT (some assets excluded)",
+  "category": "video-production",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "e8adbea3-b086-48b9-84e7-b660b9a7161a",
+  "kind": "guide",
+  "name": "How to Win Friends and Influence People",
+  "urls": [],
+  "summary": "Dale Carnegie's 1936 self-help book on communication and influencing people.",
+  "license_price": "paid book",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "33bd3e9d-ab84-4153-93d8-7adc8f84bfd0",
+  "kind": "guide",
+  "name": "Your Next 5 Moves",
+  "urls": [],
+  "summary": "Patrick Bet-David's 2020 book on strategic, chess-like life and business planning.",
+  "license_price": "paid book",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "c150d75f-2848-4a6e-a4f4-e8b60a3f3aad",
+  "kind": "guide",
+  "name": "Greenlights",
+  "urls": [],
+  "summary": "Matthew McConaughey's 2020 memoir/self-help book.",
+  "license_price": "paid book",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "61e1109f-98f4-41e5-b974-44089d904c40",
+  "kind": "tool",
+  "name": "Strix",
+  "urls": [
+   "https://github.com/usestrix/strix"
+  ],
+  "summary": "Open-source AI pentest agent that autonomously scans apps for vulnerabilities and validates them with proof-of-concept exploits.",
+  "license_price": "Apache-2.0",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "60bc5bca-24a7-4208-b0a4-396c6d7b0430",
+  "kind": "tool",
+  "name": "RevenueCat",
+  "urls": [
+   "https://www.revenuecat.com/"
+  ],
+  "summary": "Platform for in-app purchases and subscription management across iOS, Android and web.",
+  "license_price": "Free until $2,500 monthly tracked revenue, then paid",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "665bb18a-e92d-427d-9af3-8bff2fc9d0fd",
+  "kind": "tool",
+  "name": "PostHog",
+  "urls": [
+   "https://github.com/PostHog/posthog"
+  ],
+  "summary": "Product analytics platform with session replay, feature flags, experiments, error tracking; cloud or self-hosted.",
+  "license_price": "MIT (ee dir separate license); cloud free tier 1M events/month",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "26fab6bf-762a-40fc-bc58-35f6d31f8100",
+  "kind": "tool",
+  "name": "ElevenAgents Architect",
+  "urls": [
+   "https://elevenlabs.io/blog/elevenagents-architect",
+   "https://elevenlabs.io/docs/eleven-agents/operate/architect/llms.txt"
+  ],
+  "summary": "AI assistant in ElevenLabs (alpha) that reviews live voice agents, finds root causes, proposes fixes and tests them in simulations with human approval.",
+  "license_price": "Billed on usage",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "bb77899e-77a8-4f60-949f-6cbca1fdb768",
+  "kind": "tool",
+  "name": "Jump Desktop",
+  "urls": [
+   "https://jumpdesktop.com"
+  ],
+  "summary": "Remote desktop platform; one-time-purchase iPhone/iPad app connects to computers running Jump Desktop Connect (host software).",
+  "license_price": "Paid; iPad app listed at $14.99 (price not confirmed on the site)",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "071ed243-c864-422b-a957-3622ed1e9f29",
+  "kind": "tool",
+  "name": "Tailscale",
+  "urls": [
+   "https://tailscale.com",
+   "https://tailscale.com/kb/1151/what-is-tailscale"
+  ],
+  "summary": "Identity-based WireGuard mesh VPN (tailnet) connecting devices directly and securely.",
+  "license_price": "not stated on page fetched; check pricing page",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
+ },
+ {
+  "doc_id": "c06e66d9-4de7-4cec-8158-473d0ab52a3a",
+  "kind": "guide",
+  "name": "AI Video Bootcamp",
+  "urls": [],
+  "summary": "Paid course on directing AI-generated UGC/product videos for brand clients; ad claims $0 ad spend landed 7 clients.",
+  "license_price": "$55 for full year (ad claim)",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-21"
  }
 ]

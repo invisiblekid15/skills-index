@@ -2,20 +2,20 @@
 
 > Entries come from the public web and creator content. **verified** = checked against the project's own page or repo; **creator's claim** = repeated from the creator or vendor, not checked; finance, law, tax, crypto and health items are claims only and not advice. Not affiliated with any listed project.
 
-14 tools and skills · 3 lessons ([lessons](../lessons/home-life.md))
+16 tools and skills · 3 lessons ([lessons](../lessons/home-life.md))
 
 
 ## Travel
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **Offline Translator** | 1,464 | Android on-device translation app with live camera translation overlay, translating text from other apps and PDF/ODT files, on-device OCR and language detection. Language packs download once and then work with no internet. | GPL-3.0; free | verified | [link](https://github.com/DavidVentura/offline-translator) |
+| **Offline Translator** | 1,467 | Android on-device translation app with live camera translation overlay, translating text from other apps and PDF/ODT files, on-device OCR and language detection. Language packs download once and then work with no internet. | GPL-3.0; free | verified | [link](https://github.com/DavidVentura/offline-translator) |
 
 ## Home automation & smart home
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **Project N.O.M.A.D.** | 45,802 | Offline-first server (Node for Offline Media, Archives, and Data) bundling Ollama + Qdrant AI chat, Kiwix Wikipedia, Kolibri courses, offline maps and CyberChef; Docker-based installer for Debian/Ubuntu with a web UI. | Apache-2.0, free | verified | [link](https://github.com/Crosstalk-Solutions/project-nomad) |
+| **Project N.O.M.A.D.** | 45,873 | Offline-first server (Node for Offline Media, Archives, and Data) bundling Ollama + Qdrant AI chat, Kiwix Wikipedia, Kolibri courses, offline maps and CyberChef; Docker-based installer for Debian/Ubuntu with a web UI. | Apache-2.0, free | verified | [link](https://github.com/Crosstalk-Solutions/project-nomad) |
 | **Viseron (roflcoopter/viseron)** | 3,762 | Self-hosted, local-only network video recorder with AI object detection, face recognition and licence-plate recognition for RTSP cameras. Installed via Docker. | MIT; 3,753 stars (2026-12-14) | verified | [link](https://github.com/roflcoopter/viseron) |
 | **Clean Your TV** | — | Android app that debloats Android TV / Google TV over Wi-Fi via ADB without root and installs an Apple TV-style lightweight home screen. Disables apps with pm disable-user rather than uninstalling, so they can be restored. | GitHub lists licence as 'Other' (Creator claims MIT); check before reuse | verified | — |
 
@@ -23,9 +23,11 @@
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
+| **CircuitJS (Falstad circuit simulator)** | 3,023 | Free open-source electronic circuit simulator that runs in the browser and animates current flow as you change component values. | Free, open source (GPLv2 per repo) | verified | [link](https://www.falstad.com/circuit/) [link2](https://github.com/sharpie7/circuitjs1) [link3](https://www.falstad.com/circuit/doc/js-interface.html) |
 | **Altium Designer** | — | Commercial PCB and schematic design software. | Commercial subscription (current price not checked) | creator's claim | [link](https://www.altium.com) |
 | **Circuit Notebook** | — | Online circuit diagram and schematic editor with LaTeX/CircuiTikZ export. | — | creator's claim | [link](https://circuitnotebook.com/) |
 | **cocotb** | — | Python-based open-source verification framework: write RTL testbenches in Python and run them on simulators such as Icarus Verilog. | BSD-3-Clause (per Wikipedia EDA list) | verified | [link](https://docs.cocotb.org/en/v1.9.2/simulator_support.html) |
+| **CODESYS (Development System with soft PLC)** | — | IEC 61131-3 PLC programming IDE (ladder, structured text, function block) with a bundled soft PLC to run and debug programs on a PC without hardware. | Development System free per CODESYS Store listing per secondary sources; soft PLC runtime is a time-limited demo; produ… | creator's claim | [link](https://www.codesys.com/) [link2](https://en.wikipedia.org/wiki/CODESYS) [link3](https://plcprogramming.io/software/codesys) |
 | **Elegoo Super Starter Kit** | — | Beginner Arduino-style electronics starter kit said to cost about $35 and cover many projects. | About $35 (unverified) | creator's claim | [link](https://www.elegoo.com) |
 | **GTKWave** | — | Open-source waveform viewer: opens VCD/FST traces from Icarus or Verilator to inspect signals. | GPL-2.0-or-later (per Wikipedia list) | verified | [link](https://en.wikipedia.org/wiki/List_of_free_and_open-source_EDA_software) |
 | **Icarus Verilog** | — | Open-source Verilog simulator (iverilog): compiles and simulates Verilog RTL designs and can write waveform traces. | GPL-2.0-or-later (per Wikipedia) | verified | [link](https://en.wikipedia.org/wiki/Icarus_Verilog) |

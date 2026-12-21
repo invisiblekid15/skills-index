@@ -2,7 +2,7 @@
 
 > Entries come from the public web and creator content. **verified** = checked against the project's own page or repo; **creator's claim** = repeated from the creator or vendor, not checked; finance, law, tax, crypto and health items are claims only and not advice. Not affiliated with any listed project.
 
-9 tools and skills · 11 lessons ([lessons](../lessons/learning.md))
+11 tools and skills · 14 lessons ([lessons](../lessons/learning.md))
 
 
 ## Learning, careers & languages
@@ -10,6 +10,7 @@
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
 | **Zapply Internships-2027** | 5,349 | GitHub list of 2027 tech and software-engineering internships for students (US focus), auto-refreshed, with tables per category showing company, role, location, posted date and visa-sponsor tag. | — | verified | [link](https://github.com/zapplyjobs/Internships-2027) |
+| **Codedex** | 197 | Gamified browser-based learning platform for beginners (Python, HTML/CSS, JS, SQL, Git, etc.) with hands-on projects; open-source project catalog on GitHub. | Free tier limited; full library via paid Club subscription (about $10-19/month per third-party sources, unverified) | creator's claim | [link](https://www.codedex.io) [link2](https://github.com/codedex-io/projects) |
 | **Anthropic Academy (free Claude courses)** | — | Anthropic's free course catalogue for Claude, hosted on Skilljar; the creator says it covers Claude Code, MCP and Agent Skills. | Free courses (per the creator and site; not fully verified) | verified | [link](https://www.anthropic.com/learn) [link2](https://anthropic.skilljar.com/) |
 | **Danish Exams (danish-exams.bhanuchaddha.com)** | — | Free personal web app for practising the Danish citizenship and permanent-residence exams: AI Q&A, spaced repetition, past papers and daily news; installable on a phone. | Free per the creator | unverified | [link](https://danish-exams.bhanuchaddha.com/) |
 | **Lenny's Newsletter and Podcast** | — | Product and growth newsletter and podcast by Lenny Rachitsky, a former Airbnb product lead, named as a free source for becoming a PM. | Free and paid tiers (details not verified) | creator's claim | [link](https://www.lennysnewsletter.com) |
@@ -23,3 +24,9 @@
 |---|---|---|---|---|---|
 | **Studley AI** | — | AI study tool that turns uploaded notes, PDFs and videos into flashcards, quizzes, summaries and podcasts, with a tutor. | Freemium; paid about USD 13-15/mo (third-party reviews, conflicting) | creator's claim | [link](https://studley.ai) |
 | **Vaultcore engineering study notes** | — | Paid engineering course notes with equation sheets, practice problems and worked answers per major; one free calculus course. | $14.99 one time (seller's claim) | unverified | — |
+
+## Science, maths & tech explainers
+
+| Name | Stars | What it does | Licence / price | Status | Links |
+|---|---|---|---|---|---|
+| **AxoByte Live Anatomy** | — | Interactive 3D anatomy viewer reconstructed from CT scans (claim, not checked). | — | creator's claim | — |

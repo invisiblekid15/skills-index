@@ -8,9 +8,14 @@
 - **Beta hedging**: Remove market risk from a portfolio by sizing short positions so the weighted betas add up to zero, isolating returns unrelated to the market.
 - **Can AI pick stocks? NBER study of AI portfolios**: NBER working paper w35153 had ChatGPT, Claude, Gemini and Grok build stock portfolios daily from August 2025 to April 2026. Raw returns beat the S&P 500, but after adjusting for size, value/growth and momentum, excess returns were mostly not significant. Takeaway: use AI to summarise filings, check numbers yourself, don't let it pick stocks.
 - **Canada personal-finance investing tips**: Creator claims, not advice: a $0-start plan with a TFSA index fund, REIT yield maths, and monthly amounts needed to reach $1M by 65 at an assumed 7% return.
+- **Capital One high-yield savings**: High-yield savings account; the earnings figures are an unverified claim, not advice.
 - **Congress-trade ETFs NANC and GOP**: Creator claim, not advice: Subversive Capital ETFs NANC and GOP track disclosed stock trades of Democratic and Republican members of Congress. The promotion is a paid partnership.
 - **Credit-building steps for 18-year-olds**: Creator claim (not advice): get a student or secured card, put one small recurring bill on it, pay in full on autopay, keep balance under 30% of the limit and never close the first card.
+- **Marcus by Goldman Sachs savings**: High-yield savings account; the earnings figures are an unverified claim, not advice.
+- **Micron (MU) stock tip**: A stock pick; unverified financial claim, not advice.
 - **Personal-finance rules of thumb (take-home income)**: Claimed rules against monthly take-home income I: invest target 300xI (4% rule), living 0.5I, fun 0.05I, rent max 0.35I, investing 0.2I, emergency fund 3x monthly expenses. Promotes a paid eBook.
+- **QQQM / VOO / IVV / SPY / VTI ETF ranking**: An opinion ranking index ETFs by fees; unverified financial claim, not advice.
+- **SoFi high-yield savings**: High-yield savings account; the earnings figures are an unverified claim, not advice.
 - **Spot subscriptions by pasting a bank statement into AI**: Tip: paste a bank or card statement into an AI chat to find recurring subscriptions and total their yearly cost, such as duplicate cloud-storage plans. Delete account and card numbers first; the AI cannot cancel anything for you.
 
 ## Law
