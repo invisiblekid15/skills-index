@@ -5,6 +5,7 @@
 
 ## Finance & investing
 
+- **Beta hedging**: Remove market risk from a portfolio by sizing short positions so the weighted betas add up to zero, isolating returns unrelated to the market.
 - **Can AI pick stocks? NBER study of AI portfolios**: NBER working paper w35153 had ChatGPT, Claude, Gemini and Grok build stock portfolios daily from August 2025 to April 2026. Raw returns beat the S&P 500, but after adjusting for size, value/growth and momentum, excess returns were mostly not significant. Takeaway: use AI to summarise filings, check numbers yourself, don't let it pick stocks.
 - **Canada personal-finance investing tips**: Creator claims, not advice: a $0-start plan with a TFSA index fund, REIT yield maths, and monthly amounts needed to reach $1M by 65 at an assumed 7% return.
 - **Congress-trade ETFs NANC and GOP**: Creator claim, not advice: Subversive Capital ETFs NANC and GOP track disclosed stock trades of Democratic and Republican members of Congress. The promotion is a paid partnership.
