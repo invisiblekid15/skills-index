@@ -18153,5 +18153,257 @@
   "claims_only": true,
   "facts": [],
   "date": "2026-12-22"
+ },
+ {
+  "doc_id": "7e91ab42-f892-4ff5-82c0-640cf2bb4343",
+  "kind": "tool",
+  "name": "BioEmu",
+  "urls": [
+   "https://www.science.org/doi/10.1126/science.adv9817",
+   "https://github.com/microsoft/bioemu2"
+  ],
+  "summary": "Generative deep-learning model that samples multiple protein conformations (equilibrium ensembles) in minutes; repo archived Oct 2026, successor BioEmu2.",
+  "license_price": "MIT (code); research-use model card",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "546de96a-875c-4921-927f-c2b31deede02",
+  "kind": "guide",
+  "name": "Data Analyst Insider",
+  "urls": [
+   "https://dataanalyst.com/newsletter"
+  ],
+  "summary": "Free weekly newsletter for data analysts: featured jobs, discounts, advice, news summary and free resources.",
+  "license_price": "free (publisher claim)",
+  "category": "data-analytics",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "474988e5-3c9f-401b-ab4b-cdd702d1cb91",
+  "kind": "tool",
+  "name": "Divisimate",
+  "urls": [
+   "https://www.nextmidi.com/",
+   "https://rekkerd.org/nextmidi-updates-divisimate-to-v2-1-adding-key-split-usb-support-for-divisicontrol-and-more/",
+   "https://www.soundonsound.com/reviews/nextmidi-divisimate-2?amp"
+  ],
+  "summary": "Nextmidi software that splits chords played on one keyboard into separate voices/MIDI streams for realtime orchestration in a DAW.",
+  "license_price": "commercial (paid)",
+  "category": "music-production",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "ef008c30-d614-4271-918d-d4f413097b34",
+  "kind": "tool",
+  "name": "VWinds (Acousticsamples)",
+  "urls": [
+   "https://www.bestservice.com/acousticsamples.html",
+   "https://www.kvraudio.com/news/acousticsamples-releases-the-vwinds-double-reeds-57914"
+  ],
+  "summary": "Sample-plus-modelling orchestral woodwind libraries (double reeds, clarinets, flutes) for UVI Workstation; the brass line is sold as VHorns.",
+  "license_price": "commercial; Double Reeds intro 149 EUR (2023)",
+  "category": "music-production",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "7a430253-f5c5-4d1b-ba57-7b68e4f480ae",
+  "kind": "tool",
+  "name": "Spitfire Chamber Strings",
+  "urls": [
+   "https://spitfireaudio.com/spitfire-chamber-strings",
+   "https://www.soundonsound.com/news/chamber-strings-essentials-spitfire-audio"
+  ],
+  "summary": "Spitfire Audio sample library of 16 string players recorded at AIR Studios Hall; Essentials, standard and Professional editions.",
+  "license_price": "commercial; Essentials ~$249, Professional ~GBP 949",
+  "category": "music-production",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "a54ebf17-fd7b-468f-ba10-92a0fac88d85",
+  "kind": "tool",
+  "name": "GoHighLevel",
+  "urls": [
+   "https://www.gohighlevel.com/",
+   "https://www.gohighlevel.com/how-much-is-go-high-level",
+   "https://capsulecrm.com/blog/HighLevel-CRM-pricing/"
+  ],
+  "summary": "All-in-one CRM, marketing automation and agency white-label platform; no free plan, SMS/phone billed by usage.",
+  "license_price": "Paid: Starter $97/mo, Unlimited $297/mo (per official page and third-party sources; verify current)",
+  "category": "sales-outreach",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "1c573934-516f-4273-a491-924f94bdba68",
+  "kind": "guide",
+  "name": "CompTIA Security+ certification exam",
+  "urls": [
+   "https://www.comptia.org/certifications/security"
+  ],
+  "summary": "Entry-level vendor-neutral cybersecurity certification exam from CompTIA.",
+  "license_price": "Exam voucher about $439 (unverified claim)",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "e48255b3-6c71-4315-80e3-c91518469ace",
+  "kind": "tool",
+  "name": "Skylit",
+  "urls": [
+   "https://www.skylit.ai",
+   "https://www.skylit.ai/modules/atlas",
+   "https://www.skylit.ai/modules/heatseeker"
+  ],
+  "summary": "Options-dealer positioning platform (Heatseeker GEX/VEX heatmap, Atlas charting incl. futures levels) with API and MCP.",
+  "license_price": "Paid tiers (Initiate, Pro); pricing not verified",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "345fe6d7-6d3a-4d21-ab2d-2f397188c4b9",
+  "kind": "tool",
+  "name": "Neovim",
+  "urls": [
+   "https://github.com/neovim/neovim"
+  ],
+  "summary": "Vim fork focused on extensibility and usability; includes the :norm command for running normal-mode keys on every selected line.",
+  "license_price": "Apache 2.0 (Vim-derived code under Vim license)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "8df2f206-f00b-476e-96e6-8f55187693cd",
+  "kind": "unidentified",
+  "name": "Bible Pal",
+  "urls": [],
+  "summary": "App said to hold you accountable to reading one Bible verse a day; not identifiable via web search.",
+  "license_price": "unknown",
+  "category": "mindset-philosophy",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "af6b0afe-eabd-4fb6-a53f-018378940172",
+  "kind": "tool",
+  "name": "Site Clone",
+  "urls": [
+   "https://github.com/cth9191/site-clone",
+   "https://chaseai.io/blog/claude-code-design-github-repos"
+  ],
+  "summary": "Claude Code skill: point it at a URL to get a teardown document and a verified near pixel-identical rebuild (runtime probes, Playwright pixel-diff QA). Built by Chase AI (chaseai.io).",
+  "license_price": "not verified",
+  "category": "web-app-design",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "708856c6-b435-4018-91ce-d39fdc889d4c",
+  "kind": "tool",
+  "name": "Pixelcut",
+  "urls": [
+   "https://www.pixelcut.ai",
+   "https://www.pixelcut.ai/pricing"
+  ],
+  "summary": "AI photo/video app: generates product-photo backgrounds and animates images into video; credit-based AI video.",
+  "license_price": "Free plan; Pro $10/mo, Business $30/mo (per third-party 2026 summaries)",
+  "category": "photography-image-editing",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "0b7bca28-1118-416f-b8d1-f292d2a14ca0",
+  "kind": "tool",
+  "name": "Desmos Graphing Calculator",
+  "urls": [
+   "https://www.desmos.com/calculator",
+   "https://play.google.com/store/apps/details?id=com.desmos.calculator"
+  ],
+  "summary": "Free online graphing calculator; the same Desmos calculator is built into the digital SAT (Bluebook) math section.",
+  "license_price": "Free (desmos.com)",
+  "category": "exams-study",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "b68266b2-48a1-4e62-b1ee-d81965bca110",
+  "kind": "tool",
+  "name": "Visual 6502",
+  "urls": [
+   "http://visual6502.org/",
+   "https://github.com/trebonian/visual6502",
+   "http://visual6502.org/expert/JSSim/index.html"
+  ],
+  "summary": "Browser-based transistor-level JavaScript simulation of the 6502 CPU built from the photographed die; open-source.",
+  "license_price": "Free, open source (GitHub trebonian/visual6502)",
+  "category": "hardware-electronics",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "d7924814-764b-48a9-91a0-1d0114848e15",
+  "kind": "tool",
+  "name": "Wonderin",
+  "urls": [
+   "https://wonderin.ai/",
+   "https://www.producthunt.com/products/wonderin-resume-ai",
+   "https://theresanaiforthat.com/ai/wonderin-ai/"
+  ],
+  "summary": "AI resume and cover-letter builder that tailors documents to a job description; the auto-apply feature is unconfirmed.",
+  "license_price": "Freemium; one directory lists about $9.99/month (unconfirmed)",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
+ },
+ {
+  "doc_id": "50f161f6-eb49-409b-8743-6c8c4416b448",
+  "kind": "unidentified",
+  "name": "Unnamed tool that emails startup founders directly",
+  "urls": [],
+  "summary": "Tool described as emailing startup founders directly instead of applying through job boards. Product name not given.",
+  "license_price": "",
+  "category": "learning-careers-languages",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-23"
  }
 ]

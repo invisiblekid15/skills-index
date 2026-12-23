@@ -156,6 +156,10 @@
 - **Where vibe coding is and isn't safe**: Rule of thumb: fine to vibe-code personal or business sites, task apps, MVPs and small-business systems, but do not hand safety- or money-critical systems (banking, hospital) to AI without expert review, testing and a security audit.
 - **Zanzibar: relationship-based access control and zookies**: Google Zanzibar stores relationships (user to team to document, nested groups) instead of plain roles; zookies are consistency tokens so permission checks use a snapshot no older than the last change. ([link](https://research.google/pubs/zanzibar-googles-consistent-global-authorization-system/) [link2](https://www.usenix.org/conference/atc19/presentation/pang))
 
+## Data & analytics
+
+- **Data Analyst Insider**: Free weekly newsletter for data analysts: featured jobs, discounts, advice, news summary and free resources. ([link](https://dataanalyst.com/newsletter))
+
 ## Security & privacy
 
 - **Automated cold-outreach pipeline and how to opt out**: Explains the four-step automated cold-email pipeline (LinkedIn scraper, email-guessing database, verifier, AI first lines, 3-email sequence) and says three settings remove you. The settings are not specified by the creator.
