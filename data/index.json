@@ -17945,5 +17945,213 @@
   "claims_only": false,
   "facts": [],
   "date": "2026-12-21"
+ },
+ {
+  "doc_id": "cd9682a4-7aa8-4456-a4b7-50dc34a0cfdb",
+  "kind": "tool",
+  "name": "Webild",
+  "urls": [
+   "https://www.webild.io/"
+  ],
+  "summary": "AI website builder that generates full sites from one prompt; Pro plan includes a 3D Mode for scroll-driven 3D sites.",
+  "license_price": "Paid plans; Starter ~$24.99/mo, 3D Mode on Pro (third-party pages differ)",
+  "category": "web-app-design",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-22"
+ },
+ {
+  "doc_id": "b9a108f1-7efa-4935-b251-7a9386ff3a92",
+  "kind": "tool",
+  "name": "Creed: Bible Chat & Companion",
+  "urls": [
+   "https://apps.apple.com/us/app/creed-bible-chat-companion/id6747326744"
+  ],
+  "summary": "Mobile Bible chat companion app with personalized prayers and daily devotionals (daily-call feature claimed, not confirmed).",
+  "license_price": "not verified",
+  "category": "spirituality-indian-knowledge",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-22"
+ },
+ {
+  "doc_id": "80fd17a0-34ca-4eaf-92fd-a9d177fcc1bd",
+  "kind": "tool",
+  "name": "Pitch Replay",
+  "urls": [],
+  "summary": "Open-source football tactical replay tool, as described by its author: detects players and ball, tracks them, maps to a 2D pitch, with heatmaps and stats in a Pygame viewer. Repo not found online.",
+  "license_price": "open source (author's claim)",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-22"
+ },
+ {
+  "doc_id": "ba60b221-820d-4340-a7ce-9f5764f81a4f",
+  "kind": "tool",
+  "name": "RF-DETR",
+  "urls": [
+   "https://github.com/roboflow/rf-detr"
+  ],
+  "summary": "Roboflow's real-time transformer for object detection, segmentation and keypoints.",
+  "license_price": "Apache 2.0 for most models; some sizes under Roboflow PML 1.0",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-22"
+ },
+ {
+  "doc_id": "f0d8061c-fc80-4569-92bf-088720e15e24",
+  "kind": "tool",
+  "name": "ByteTrack",
+  "urls": [
+   "https://github.com/FoundationVision/ByteTrack"
+  ],
+  "summary": "Simple, fast multi-object tracker that also associates low-score detections.",
+  "license_price": "MIT",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-22"
+ },
+ {
+  "doc_id": "43f836e5-77db-4781-89d6-0cb358c848e4",
+  "kind": "tool",
+  "name": "Wazuh",
+  "urls": [
+   "https://wazuh.com/"
+  ],
+  "summary": "Free open-source XDR and SIEM platform for endpoint and cloud threat detection, log collection and incident response.",
+  "license_price": "Free open source; paid cloud/support optional",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-22"
+ },
+ {
+  "doc_id": "4e3bd20a-ebd1-47dd-8c51-ba433a0a04da",
+  "kind": "guide",
+  "name": "Professor Messer CompTIA Security+ SY0-701 course",
+  "urls": [
+   "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/sy0-701-comptia-security-plus-course/"
+  ],
+  "summary": "Free 121-video (about 15 h) video course for the Security+ SY0-701 exam; course notes sold separately.",
+  "license_price": "Free videos; paid notes",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-22"
+ },
+ {
+  "doc_id": "250ec93f-392c-47d8-af63-301342810c47",
+  "kind": "guide",
+  "name": "Hack The Box Academy",
+  "urls": [
+   "https://academy.hackthebox.com/"
+  ],
+  "summary": "Hack The Box's cybersecurity learning platform with modular courses (Linux Fundamentals, Intro to Networking, Web Requests, Windows Fundamentals free; paid tiers for pen-tester paths).",
+  "license_price": "Free tier (50+ modules, e.g. Linux Fundamentals); paid tiers about $10-125/mo (third-party sources, prices changed Oct 2026)",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-22"
+ },
+ {
+  "doc_id": "10fcd94b-abfd-406f-b5fc-d4651c91a677",
+  "kind": "tool",
+  "name": "Bible ASMR",
+  "urls": [
+   "https://apps.apple.com/us/app/bible-asmr-vent-confess/id6752981322"
+  ],
+  "summary": "iOS app with ASMR Bible readings plus anonymous 'Vent & Confess' prayer community letters and community chat.",
+  "license_price": "Free download; subscription for guided activities (App Store listing)",
+  "category": "spirituality-indian-knowledge",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-22"
+ },
+ {
+  "doc_id": "ee5f8877-04bd-444b-9ce7-38a837729d70",
+  "kind": "tool",
+  "name": "BioEmu (Microsoft)",
+  "urls": [
+   "https://github.com/microsoft/bioemu"
+  ],
+  "summary": "Generative deep-learning model that samples multiple protein conformations (equilibrium ensembles) in minutes; repo archived Oct 2026, successor BioEmu2.",
+  "license_price": "MIT (code); research-use model card",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-22"
+ },
+ {
+  "doc_id": "9729f634-630f-4abe-85c9-00d6205af1e7",
+  "kind": "tool",
+  "name": "MediaPipe Face Landmarker",
+  "urls": [
+   "https://github.com/google-ai-edge/mediapipe"
+  ],
+  "summary": "Google's on-device face landmark model (478 points incl. iris) used for webcam face/iris tracking.",
+  "license_price": "Apache 2.0",
+  "category": "hardware-electronics",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-22"
+ },
+ {
+  "doc_id": "1ad31ffc-5093-4be8-888a-34c975b5d80b",
+  "kind": "tool",
+  "name": "fastlane",
+  "urls": [
+   "https://fastlane.tools/"
+  ],
+  "summary": "Open-source tool that automates building, signing and releasing iOS and Android apps (App Store Connect, Google Play upload).",
+  "license_price": "MIT, free",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-22"
+ },
+ {
+  "doc_id": "2069a360-797d-4660-8960-d0d0cec48b13",
+  "kind": "tool",
+  "name": "SenseCAP MeshTracker X1",
+  "urls": [
+   "https://wiki.seeedstudio.com/meshtracker_x1_intro/"
+  ],
+  "summary": "Seeed Studio card-sized Meshtastic LoRa GPS tracker (dual-band L1+L5, nRF52840, IP66) for off-grid messaging and location sharing.",
+  "license_price": "about US$49.90 list (launch $42.90); hardware, vendor figures",
+  "category": "hardware-electronics",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-22"
+ },
+ {
+  "doc_id": "1c6881c2-622b-41a4-b8c5-c0856d59116a",
+  "kind": "tool",
+  "name": "Gullivr.AI",
+  "urls": [
+   "https://gullivr-ai-website.pages.dev/"
+  ],
+  "summary": "B2B travel AI agent/marketplace for agents and DMCs: supplier search, deals marketplace, extracts fields from PDFs/images/voice notes.",
+  "license_price": "unknown",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-22"
  }
 ]
