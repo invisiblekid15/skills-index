@@ -18405,5 +18405,322 @@
   "claims_only": false,
   "facts": [],
   "date": "2026-12-23"
+ },
+ {
+  "doc_id": "acfb81c5-a129-42a1-86cd-1fffcf703e2b",
+  "kind": "unidentified",
+  "name": "Vekera",
+  "urls": [],
+  "summary": "Tool shown displaying molecular structures side by side and computing molecular properties; could not be identified online.",
+  "license_price": "unknown",
+  "category": "science-maths-explainers",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "4167bfb1-dfe5-49d5-9e1a-b441b9b2f5a5",
+  "kind": "tool",
+  "name": "Hyperbolic",
+  "urls": [
+   "https://hyperbolic.xyz/",
+   "https://hyperbolic.xyz/blog/hyperbolic-gpu-marketplace-moves-from-alpha-to-beta",
+   "https://www.cnbc.com/2026/10/26/gpu-futures-ai-hedge-hyperbolic.html"
+  ],
+  "summary": "AI cloud and GPU marketplace (San Francisco) led by CEO Jasper Zhang, renting GPU capacity short-term; $80M run-rate is a company claim reported by press.",
+  "license_price": "unknown (pay-per-use GPU rental)",
+  "category": "product-startups",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "d0a69e08-4369-4e08-a6d5-4fde91491b51",
+  "kind": "guide",
+  "name": "Filmastery True Storytelling Method",
+  "urls": [
+   "https://www.filmastery.com/",
+   "https://www.filmastery.com/"
+  ],
+  "summary": "Paid course teaching a framework for finding and building true stories for 2-5 minute short-form online video.",
+  "license_price": "Paid (price not verified)",
+  "category": "film-making-storytelling",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "1982d97b-5a7f-469b-aa87-e3f95b11f980",
+  "kind": "tool",
+  "name": "Docker",
+  "urls": [
+   "https://docs.docker.com/get-started/docker-overview/",
+   "https://docs.docker.com/get-started/docker-overview/"
+  ],
+  "summary": "Container tooling: a Dockerfile is built into an image, which runs as an isolated container.",
+  "license_price": "unknown (docs page does not state it)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "bc3ca8d0-ef63-4619-87fd-f440814996cd",
+  "kind": "guide",
+  "name": "The Engineering ToolBox",
+  "urls": [
+   "https://www.engineeringtoolbox.com/",
+   "https://www.engineeringtoolbox.com/"
+  ],
+  "summary": "Free website of engineering calculators, unit converters and reference data (fluid mechanics, HVAC, materials, electrical).",
+  "license_price": "free",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "5b60573f-c4fd-4f9e-97f0-e003b5fb8874",
+  "kind": "tool",
+  "name": "ProjectX Infinity",
+  "urls": [
+   "https://projectx.cloud/how-it-works",
+   "https://projectx.cloud/how-it-works",
+   "https://www.ycombinator.com/launches/QXY-infinity-a-new-computation-layer"
+  ],
+  "summary": "Browser-based cloud OS running engineering/creative apps (Blender, Fusion 360, FreeCAD, Isaac Sim, JupyterLab etc.) with per-app CPU/GPU resources; early access.",
+  "license_price": "unknown (pricing not shown; early access)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "57386249-c64a-4968-bc63-832f62d93ccf",
+  "kind": "unidentified",
+  "name": "AI Agent Playbook",
+  "urls": [],
+  "summary": "Paid playbook for running paid-media campaigns with an AI agent; the promoter claims large cost reductions, unverified. Product name not confirmed.",
+  "license_price": "unknown",
+  "category": "marketing-growth",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "fe347b77-dbdd-4f4d-834f-475c4f716277",
+  "kind": "tool",
+  "name": "Quizlet",
+  "urls": [
+   "https://quizlet.com",
+   "https://help.quizlet.com/hc/en-us/articles/360041181691"
+  ],
+  "summary": "Flashcard study platform with a free tier and paid Plus plans.",
+  "license_price": "Free tier; Plus about $7.99/month or $35.99/year per third-party sources",
+  "category": "exams-study",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "a80794e5-5c55-47d0-9971-dc6097268794",
+  "kind": "unidentified",
+  "name": "W1Privé app",
+  "urls": [],
+  "summary": "App with a referral code; purpose not identified.",
+  "license_price": "unknown",
+  "category": "marketing-growth",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "83cd5c16-447b-46af-ac10-b6e5c9d1d215",
+  "kind": "tool",
+  "name": "PerpsElite funded accounts",
+  "urls": [
+   "https://perpselite.com/",
+   "https://perpselite.com/"
+  ],
+  "summary": "Prop-firm style funded accounts for crypto perpetual futures trading; the promoter claims free $2.5K account giveaways (unverified).",
+  "license_price": "Site lists evaluation/instant accounts $500-$50K (vendor claim)",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "d47a670d-8b8d-448c-94ea-c770735db10f",
+  "kind": "guide",
+  "name": "Professor Leonard",
+  "urls": [
+   "https://www.youtube.com/@ProfessorLeonard",
+   "https://www.classcentral.com/course/youtube-calculus-1-playlist-1-90720",
+   "https://notes.billmill.org/math/videos/Professor_Leonard.html"
+  ],
+  "summary": "YouTube channel with long-form math lecture courses (channel claim).",
+  "license_price": "Free",
+  "category": "exams-study",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "b6f5bc54-7164-4f25-8b7e-2fec5b19d2db",
+  "kind": "tool",
+  "name": "Obsidian",
+  "urls": [
+   "https://obsidian.md",
+   "https://obsidian.md"
+  ],
+  "summary": "Local-first Markdown note-taking app used here as the second-brain vault.",
+  "license_price": "Free for personal use (per vendor); paid commercial/sync add-ons, not fully verified",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "4b836ba2-4a28-441d-8fe3-e880a6bcc339",
+  "kind": "tool",
+  "name": "Kokoro",
+  "urls": [
+   "https://github.com/hexgrad/kokoro",
+   "https://github.com/hexgrad/kokoro",
+   "https://hf.co/hexgrad/Kokoro-82M"
+  ],
+  "summary": "Open-weight 82M-parameter text-to-speech model usable locally for an assistant voice.",
+  "license_price": "Apache-2.0",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "cbad1054-1f50-41ee-8abe-d6abb8ffe79f",
+  "kind": "tool",
+  "name": "vLLM",
+  "urls": [
+   "https://github.com/vllm-project/vllm",
+   "https://github.com/vllm-project/vllm"
+  ],
+  "summary": "High-throughput, memory-efficient inference and serving engine for LLMs.",
+  "license_price": "Apache-2.0",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "973863fb-7363-4ee5-ba02-7e0598b48737",
+  "kind": "tool",
+  "name": "llama.cpp",
+  "urls": [
+   "https://github.com/ggml-org/llama.cpp",
+   "https://github.com/ggml-org/llama.cpp"
+  ],
+  "summary": "LLM inference in C/C++ for local models.",
+  "license_price": "MIT",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "aa2e6a62-ee0c-4cfe-8037-f7b486a2d420",
+  "kind": "guide",
+  "name": "SheSparks 2027",
+  "urls": [
+   "https://yourstory.com/2026/11/shesparks-2027-multiplier-effect-collective-progress-women-entrepreneurs",
+   "https://yourstory.com/2026/11/shesparks-2027-multiplier-effect-collective-progress-women-entrepreneurs",
+   "https://events.yourstory.com/shesparks-2025"
+  ],
+  "summary": "YourStory flagship women-focused event, 19-20 Feb 2027 at The Ashok Hotel, Delhi, per YourStory's own article.",
+  "license_price": "Paid passes; price unknown",
+  "category": "product-startups",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "62e44780-0319-4c03-b0f7-071462d7da43",
+  "kind": "tool",
+  "name": "Selah",
+  "urls": [
+   "https://selahbibleapp.net/",
+   "https://selahbibleapp.net/",
+   "https://apps.apple.com/us/app/selah-bible-study-ai-chat/id6758280004"
+  ],
+  "summary": "Free Bible app that explains verses in plain English, offers daily devotionals and a scripture-grounded AI assistant.",
+  "license_price": "Free per developer site/App Store listing (not independently verified)",
+  "category": "spirituality-indian-knowledge",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "5ab2af11-2e41-487c-9734-0692b2eca41f",
+  "kind": "tool",
+  "name": "Billion Deeds",
+  "urls": [
+   "https://billiondeeds.com",
+   "https://billiondeeds.com"
+  ],
+  "summary": "Free website where visitors tap to count dhikr toward one billion, shown on a world map, powered by Quranly.",
+  "license_price": "Free, no account (per site)",
+  "category": "spirituality-indian-knowledge",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "aabbbd4a-3e56-43ec-b71e-980a7077f36c",
+  "kind": "tool",
+  "name": "ESP-NOW",
+  "urls": [
+   "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/network/esp_now.html",
+   "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/network/esp_now.html",
+   "https://docs.espressif.com/projects/arduino-esp32/en/latest/api/espnow.html"
+  ],
+  "summary": "Espressif's connectionless peer-to-peer wireless protocol for ESP32 devices that needs no router or access point.",
+  "license_price": "Part of ESP-IDF/Arduino-ESP32 (open source)",
+  "category": "hardware-electronics",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
+ },
+ {
+  "doc_id": "f0bf2b4f-83dc-4334-8e8a-fb1ba31a2291",
+  "kind": "tool",
+  "name": "Cursor",
+  "urls": [
+   "https://cursor.com"
+  ],
+  "summary": "AI code editor (cursor.com).",
+  "license_price": "unknown",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-24"
  }
 ]

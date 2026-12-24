@@ -22,6 +22,7 @@
 ## Exams & study
 
 - **Homogeneous function test (replace x,y by lambda x, lambda y)**: Substitute x with λx and y with λy; if the result equals λ^n f(x,y) the function is homogeneous of degree n, otherwise it is not.
+- **Professor Leonard**: YouTube channel with long-form math lecture courses (channel claim). ([link](https://www.youtube.com/@ProfessorLeonard) [link2](https://www.classcentral.com/course/youtube-calculus-1-playlist-1-90720) [link3](https://notes.billmill.org/math/videos/Professor_Leonard.html))
 
 ## Science, maths & tech explainers
 

@@ -2,7 +2,7 @@
 
 > Entries come from the public web and creator content. **verified** = checked against the project's own page or repo; **creator's claim** = repeated from the creator or vendor, not checked; finance, law, tax, crypto and health items are claims only and not advice. Not affiliated with any listed project.
 
-13 tools and skills · 15 lessons ([lessons](../lessons/learning.md))
+14 tools and skills · 16 lessons ([lessons](../lessons/learning.md))
 
 
 ## Learning, careers & languages
@@ -24,6 +24,7 @@
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
 | **Desmos Graphing Calculator** | — | Free online graphing calculator; the same Desmos calculator is built into the digital SAT (Bluebook) math section. | Free (desmos.com) | verified | [link](https://www.desmos.com/calculator) [link2](https://play.google.com/store/apps/details?id=com.desmos.calculator) |
+| **Quizlet** | — | Flashcard study platform with a free tier and paid Plus plans. | Free tier; Plus about $7.99/month or $35.99/year per third-party sources | creator's claim | [link](https://quizlet.com) [link2](https://help.quizlet.com/hc/en-us/articles/360041181691) |
 | **Studley AI** | — | AI study tool that turns uploaded notes, PDFs and videos into flashcards, quizzes, summaries and podcasts, with a tutor. | Freemium; paid about USD 13-15/mo (third-party reviews, conflicting) | creator's claim | [link](https://studley.ai) |
 | **Vaultcore engineering study notes** | — | Paid engineering course notes with equation sheets, practice problems and worked answers per major; one free calculus course. | $14.99 one time (seller's claim) | unverified | — |
 
