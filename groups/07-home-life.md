@@ -2,28 +2,30 @@
 
 > Entries come from the public web and creator content. **verified** = checked against the project's own page or repo; **creator's claim** = repeated from the creator or vendor, not checked; finance, law, tax, crypto and health items are claims only and not advice. Not affiliated with any listed project.
 
-16 tools and skills · 3 lessons ([lessons](../lessons/home-life.md))
+19 tools and skills · 3 lessons ([lessons](../lessons/home-life.md))
 
 
 ## Travel
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **Offline Translator** | 1,467 | Android on-device translation app with live camera translation overlay, translating text from other apps and PDF/ODT files, on-device OCR and language detection. Language packs download once and then work with no internet. | GPL-3.0; free | verified | [link](https://github.com/DavidVentura/offline-translator) |
+| **Offline Translator** | 1,477 | Android on-device translation app with live camera translation overlay, translating text from other apps and PDF/ODT files, on-device OCR and language detection. Language packs download once and then work with no internet. | GPL-3.0; free | verified | [link](https://github.com/DavidVentura/offline-translator) |
 
 ## Home automation & smart home
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **Project N.O.M.A.D.** | 45,873 | Offline-first server (Node for Offline Media, Archives, and Data) bundling Ollama + Qdrant AI chat, Kiwix Wikipedia, Kolibri courses, offline maps and CyberChef; Docker-based installer for Debian/Ubuntu with a web UI. | Apache-2.0, free | verified | [link](https://github.com/Crosstalk-Solutions/project-nomad) |
-| **Viseron (roflcoopter/viseron)** | 3,762 | Self-hosted, local-only network video recorder with AI object detection, face recognition and licence-plate recognition for RTSP cameras. Installed via Docker. | MIT; 3,753 stars (2026-12-14) | verified | [link](https://github.com/roflcoopter/viseron) |
+| **Project N.O.M.A.D.** | 46,016 | Offline-first server (Node for Offline Media, Archives, and Data) bundling Ollama + Qdrant AI chat, Kiwix Wikipedia, Kolibri courses, offline maps and CyberChef; Docker-based installer for Debian/Ubuntu with a web UI. | Apache-2.0, free | verified | [link](https://github.com/Crosstalk-Solutions/project-nomad) |
+| **Viseron (roflcoopter/viseron)** | 3,765 | Self-hosted, local-only network video recorder with AI object detection, face recognition and licence-plate recognition for RTSP cameras. Installed via Docker. | MIT; 3,753 stars (2026-12-14) | verified | [link](https://github.com/roflcoopter/viseron) |
 | **Clean Your TV** | — | Android app that debloats Android TV / Google TV over Wi-Fi via ADB without root and installs an Apple TV-style lightweight home screen. Disables apps with pm disable-user rather than uninstalling, so they can be restored. | GitHub lists licence as 'Other' (Creator claims MIT); check before reuse | verified | — |
 
 ## Hardware & electronics
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **CircuitJS (Falstad circuit simulator)** | 3,023 | Free open-source electronic circuit simulator that runs in the browser and animates current flow as you change component values. | Free, open source (GPLv2 per repo) | verified | [link](https://www.falstad.com/circuit/) [link2](https://github.com/sharpie7/circuitjs1) [link3](https://www.falstad.com/circuit/doc/js-interface.html) |
+| **MediaPipe Face Landmarker** | 38,298 | Google's on-device face landmark model (478 points incl. iris) used for webcam face/iris tracking. | Apache 2.0 | verified | [link](https://github.com/google-ai-edge/mediapipe) |
+| **CircuitJS (Falstad circuit simulator)** | 3,024 | Free open-source electronic circuit simulator that runs in the browser and animates current flow as you change component values. | Free, open source (GPLv2 per repo) | verified | [link](https://www.falstad.com/circuit/) [link2](https://github.com/sharpie7/circuitjs1) [link3](https://www.falstad.com/circuit/doc/js-interface.html) |
+| **Visual 6502** | 1,141 | Browser-based transistor-level JavaScript simulation of the 6502 CPU built from the photographed die; open-source. | Free, open source (GitHub trebonian/visual6502) | verified | [link](http://visual6502.org/) [link2](https://github.com/trebonian/visual6502) [link3](http://visual6502.org/expert/JSSim/index.html) |
 | **Altium Designer** | — | Commercial PCB and schematic design software. | Commercial subscription (current price not checked) | creator's claim | [link](https://www.altium.com) |
 | **Circuit Notebook** | — | Online circuit diagram and schematic editor with LaTeX/CircuiTikZ export. | — | creator's claim | [link](https://circuitnotebook.com/) |
 | **cocotb** | — | Python-based open-source verification framework: write RTL testbenches in Python and run them on simulators such as Icarus Verilog. | BSD-3-Clause (per Wikipedia EDA list) | verified | [link](https://docs.cocotb.org/en/v1.9.2/simulator_support.html) |
@@ -33,5 +35,6 @@
 | **Icarus Verilog** | — | Open-source Verilog simulator (iverilog): compiles and simulates Verilog RTL designs and can write waveform traces. | GPL-2.0-or-later (per Wikipedia) | verified | [link](https://en.wikipedia.org/wiki/Icarus_Verilog) |
 | **INA3221** | — | Texas Instruments 26V, 3-channel, 13-bit I2C current and bus-voltage monitor with warning and critical alerts; one chip can watch battery, board and solar rails. | Commercial IC; price not checked | verified | [link](https://www.ti.com/product/INA3221) |
 | **Ray-Ban Meta glasses** | — | Camera smart glasses from Meta and Ray-Ban with a built-in AI assistant and hands-free video capture, used to film short clips quickly. | Paid hardware; regional prices differ, not verified | creator's claim | [link](https://www.meta.com/in/ai-glasses/ray-ban-meta/) |
+| **SenseCAP MeshTracker X1** | — | Seeed Studio card-sized Meshtastic LoRa GPS tracker (dual-band L1+L5, nRF52840, IP66) for off-grid messaging and location sharing. | about US$49.90 list (launch $42.90); hardware, vendor figures | verified | [link](https://wiki.seeedstudio.com/meshtracker_x1_intro/) |
 | **Verilator** | — | Open-source Verilog/SystemVerilog simulator that compiles RTL to C++ for fast cycle-based simulation; usable with cocotb (experimental per cocotb docs). | LGPL-3.0 or Artistic-2.0 (dual, per veripool.org) | verified | [link](https://www.veripool.org/verilator/) |
 | **Voltage Learning** | — | Interview-prep platform for electrical, hardware and ASIC engineers covering RTL, digital design and computer architecture questions. | — | unverified | — |
