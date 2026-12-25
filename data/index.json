@@ -18722,5 +18722,420 @@
   "claims_only": false,
   "facts": [],
   "date": "2026-12-24"
+ },
+ {
+  "doc_id": "984e952c-00e3-4776-a348-4a986d8a0053",
+  "kind": "tool",
+  "name": "Ninja CREAMi",
+  "urls": [
+   "https://www.ninjakitchen.com/page/ice-cream-makers"
+  ],
+  "summary": "Ninja Kitchen countertop machine that turns frozen pints into ice cream, sorbet, gelato and similar frozen desserts.",
+  "license_price": "Paid consumer product; price unknown",
+  "category": "cooking-food",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "7a99ded6-f64c-4a63-b63e-41de42de098e",
+  "kind": "tool",
+  "name": "TheMathematics.app",
+  "urls": [
+   "https://themathematics.app/",
+   "https://thebhaktimathguru.com/"
+  ],
+  "summary": "Interactive maths app by The Bhakti Math Guru with guided lessons, worlds (geometry, algebra, fractals) and an AI math tutor.",
+  "license_price": "unknown",
+  "category": "science-maths-explainers",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "85eb326b-dde5-427f-a65e-e705fb376e62",
+  "kind": "guide",
+  "name": "JPMorgan python-training",
+  "urls": [
+   "https://github.com/jpmorganchase/python-training"
+  ],
+  "summary": "Claimed: nine free notebooks teach Python through finance problems; GitHub lists jpmorganchase/python-training, Apache-2.0, as Python training for business analysts and traders.",
+  "license_price": "Apache-2.0 (GitHub API)",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "7b2e454d-9f37-45cd-b041-a8f7d19e6ca6",
+  "kind": "tool",
+  "name": "GS Quant",
+  "urls": [
+   "https://github.com/goldmansachs/gs-quant"
+  ],
+  "summary": "Claimed: it measures stock risk and drawdown; GitHub lists goldmansachs/gs-quant as a Python toolkit for quantitative finance.",
+  "license_price": "Apache-2.0 (GitHub API)",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "907b27f5-4c12-454c-ada5-9eb2af402f13",
+  "kind": "tool",
+  "name": "Qlib",
+  "urls": [
+   "https://github.com/microsoft/qlib"
+  ],
+  "summary": "Claimed: it trains an AI model to pick and backtest stocks; GitHub lists microsoft/qlib as an AI-oriented quant investment platform (about 51k stars).",
+  "license_price": "MIT (GitHub API)",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "bf09ffd5-70a6-49a4-af96-c894ace2bc20",
+  "kind": "tool",
+  "name": "Caramel-2",
+  "urls": [
+   "https://huggingface.co/naklecha/caramel-2",
+   "https://alphasignal.ai/model/caramel-2-brings-expressive-open-source-voice-ai-to-your-macbook"
+  ],
+  "summary": "Open-source 1.1B-parameter English text-to-speech model with two voices and six tones that runs offline on Apple Silicon Macs.",
+  "license_price": "Apache 2.0, free; needs ~4 GB disk, up to 5.3 GB memory, uv and ffmpeg (model card)",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "163bffb7-3761-4c23-b497-6d93fa5b5b78",
+  "kind": "guide",
+  "name": "MIT The Missing Semester of Your CS Education",
+  "urls": [
+   "https://missing.csail.mit.edu/"
+  ],
+  "summary": "Free MIT IAP course on practical tooling; 2026 syllabus includes Agentic Coding and Debugging and Profiling lectures.",
+  "license_price": "Free to read; CC BY-NC-SA",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "3d946a96-3077-4a7e-a87b-8b61a68231dd",
+  "kind": "guide",
+  "name": "Use The Index, Luke",
+  "urls": [
+   "https://use-the-index-luke.com/"
+  ],
+  "summary": "Free web edition of Markus Winand's SQL indexing and tuning book for developers (Db2, MySQL, Oracle, PostgreSQL, SQL Server).",
+  "license_price": "Free web edition; copyright Markus Winand, no open license named; print book sold separately",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "e5c3b995-97e7-4fc7-a731-81f5dfcef1f7",
+  "kind": "guide",
+  "name": "System Design Primer",
+  "urls": [
+   "https://github.com/donnemartin/system-design-primer"
+  ],
+  "summary": "Open-source GitHub guide to large-scale system design with interview questions, OO exercises and Anki decks.",
+  "license_price": "Free; license file not read, unknown",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "4062a681-27b7-4269-b99a-86db1116f870",
+  "kind": "guide",
+  "name": "PortSwigger Web Security Academy",
+  "urls": [
+   "https://portswigger.net/web-security"
+  ],
+  "summary": "Free web security training with interactive labs from the makers of Burp Suite, including an access control topic.",
+  "license_price": "Free (\"100% free\")",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "34623e99-a7f8-45ef-9313-533535d65690",
+  "kind": "tool",
+  "name": "SadServers",
+  "urls": [
+   "https://sadservers.com/"
+  ],
+  "summary": "Platform for practising Linux/DevOps troubleshooting on live broken servers.",
+  "license_price": "Free trial without sign-up; paid Pro/Business plans, prices not seen",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "1a18aa28-6e5b-4980-a812-6c1efc209501",
+  "kind": "guide",
+  "name": "build-your-own-x",
+  "urls": [
+   "https://github.com/codecrafters-io/build-your-own-x"
+  ],
+  "summary": "GitHub collection of tutorials for recreating technologies (databases, git, shells, etc.) from scratch.",
+  "license_price": "Free; CC0 1.0",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "7f0f0d3c-efe4-45a1-96f5-785eb33a1aed",
+  "kind": "tool",
+  "name": "NVIDIA PAIR (Personal AI Router)",
+  "urls": [
+   "https://github.com/NVIDIA/Personal-AI-Router",
+   "https://developer.nvidia.com/blog/nvidia-pair-virtual-inference-router-expands-available-compute-on-your-local-network/",
+   "https://build.nvidia.com/playbooks/pair"
+  ],
+  "summary": "Open-source local inference router that sends each independent AI request to a suitable paired computer on the same network, exposing Ollama, OpenAI and Anthropic-compatible endpoints; it does not pool GPU memory.",
+  "license_price": "Apache-2.0, free (verified on repo page)",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "cb7ef46b-0eab-4561-9234-89af62fc394e",
+  "kind": "guide",
+  "name": "Human review calibration for LLM document extraction",
+  "urls": [
+   "https://www.instagram.com/reel/DhW5oJ2BHE6/"
+  ],
+  "summary": "Technique: measure per-field and per-document-type accuracy, calibrate model confidence scores against known answers, set per-field thresholds for auto-processing versus human review, and keep sampling after automation.",
+  "license_price": "unknown",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "6091bb64-adb4-4d86-b480-a9ad4d3beacc",
+  "kind": "guide",
+  "name": "Windows CMD network troubleshooting commands (ipconfig /all, ping, tracert, nslookup, netstat -ano)",
+  "urls": [],
+  "summary": "Checklist of five built-in Windows network diagnostic commands and what each output shows.",
+  "license_price": "unknown (built into Windows)",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "1f0e49fe-54d3-4a4d-91fa-3903dcfdc739",
+  "kind": "guide",
+  "name": "Course of Theoretical Physics (Landau and Lifshitz)",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Course_of_Theoretical_Physics"
+  ],
+  "summary": "Ten-volume graduate-level theoretical physics textbook series begun by Lev Landau and written with Evgeny Lifshitz, from mechanics to physical kinetics.",
+  "license_price": "unknown (commercial textbooks)",
+  "category": "science-maths-explainers",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "d39591e6-1b4c-4d93-9c25-3a901347acb1",
+  "kind": "tool",
+  "name": "Calibre",
+  "urls": [
+   "https://calibre-ebook.com/"
+  ],
+  "summary": "E-book library manager that organizes, converts and transfers e-books between devices.",
+  "license_price": "Free to download; optional donations (open source; license not stated on fetched page)",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "a518b2d4-c823-45b1-850f-a60f44ff66e8",
+  "kind": "tool",
+  "name": "Microsoft Intune",
+  "urls": [
+   "https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/what-is-intune"
+  ],
+  "summary": "Cloud endpoint management service that enrolls, configures, secures and can wipe devices and apps.",
+  "license_price": "Per-user/device licence; 30-day free trial",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "42b29952-365f-4b5a-83e5-ad305bd82195",
+  "kind": "tool",
+  "name": "Microsoft Defender XDR",
+  "urls": [
+   "https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender"
+  ],
+  "summary": "Unified defense suite that coordinates detection and response across endpoints, identities, email and apps.",
+  "license_price": "Requires licensing; see Microsoft prerequisites",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "c2ee3ec7-4f94-4841-a100-4d6ab1484e39",
+  "kind": "guide",
+  "name": "Dirty Wrap (CVE-2026-145930)",
+  "urls": [
+   "https://almalinux.org/blog/2026-12-17-dirtywrap-cve-2026-145930/",
+   "https://agus.red/DirtyWrap",
+   "https://tuxcare.com/blog/dirty-wrap-cve/"
+  ],
+  "summary": "Linux kernel kTLS flaw, present since 4.20, that lets an unprivileged local user overwrite the page-cache copy of a readable file such as su and gain root; fixed upstream and in distro kernels.",
+  "license_price": "not applicable (vulnerability)",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "b5a5e694-16e8-4e51-b33d-448ae55a5e8e",
+  "kind": "tool",
+  "name": "SquachWatch-CYD",
+  "urls": [
+   "https://github.com/skizzophrenic/SquachWatch-CYD",
+   "https://blog.adafruit.com/2026/09/28/squachwatch-firmware-for-the-cheap-yellow-display-that-gamifies-detecting-things/"
+  ],
+  "summary": "Open-source (GPL-3.0) ESP32 firmware that runs on the Cheap Yellow Display and similar boards and scans WiFi and Bluetooth for signatures of Flock cameras, recording glasses, AirTags, skimmers and drones.",
+  "license_price": "GPL-3.0 (free); board about $10-15",
+  "category": "hardware-electronics",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "2ab3b20a-7a7f-46b6-9dd8-12ac1024c5f4",
+  "kind": "tool",
+  "name": "Meshtastic",
+  "urls": [
+   "https://meshtastic.org/",
+   "https://meshtastic.org/docs/introduction/",
+   "https://github.com/meshtastic/firmware"
+  ],
+  "summary": "Open-source firmware for LoRa radios that builds an off-grid encrypted mesh messaging network.",
+  "license_price": "Firmware GPL-3.0 (free)",
+  "category": "hardware-electronics",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "df39bb5c-e266-4030-8af4-455fde9a3bba",
+  "kind": "guide",
+  "name": "Claude Academy",
+  "urls": [
+   "https://academy.claude.com",
+   "https://studytech.ai/blog/claude-academy-free-courses",
+   "https://aiproductivity.ai/blog/anthropic-academy-13-free-courses-guide/"
+  ],
+  "summary": "Anthropic free course site at academy.claude.com with quiz-based completion badges shareable to LinkedIn (course badge, not a paid certification).",
+  "license_price": "Free (per third-party reports); free Claude account saves progress",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "29841fb6-e48a-426d-bcf2-916035d1796c",
+  "kind": "tool",
+  "name": "strings (GNU binutils)",
+  "urls": [
+   "https://man7.org/linux/man-pages/man1/strings.1.html"
+  ],
+  "summary": "Command-line utility that prints sequences of printable characters in files, used to spot embedded keys, URLs and messages in binaries.",
+  "license_price": "Free; GNU GPL (binutils)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "c32ea4e1-ae31-4802-b74e-cfe196f11a03",
+  "kind": "tool",
+  "name": "Twingate",
+  "urls": [
+   "https://www.twingate.com/",
+   "https://www.twingate.com/pricing",
+   "https://www.twingate.com/docs/linux-headless",
+   "https://www.edgewisely.com/twingate-vs-tailscale/"
+  ],
+  "summary": "Zero-trust network access service; a Linux connector runs headless and gives remote access to a home machine/network via outbound-only connections.",
+  "license_price": "Free Starter plan (up to 5 users per third-party reviews); Teams about $5/user/mo, Business about $10/user/mo billed annually (unverified on official page)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "212ea6be-8f74-4b02-b53b-1f44684c9e9b",
+  "kind": "tool",
+  "name": "SkyHaul",
+  "urls": [
+   "https://sky-haul.com/"
+  ],
+  "summary": "Airliner flight simulator for iPhone and Android with multiple aircraft and real airports.",
+  "license_price": "unknown",
+  "category": "game-dev",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
+ },
+ {
+  "doc_id": "e17dcea6-040a-4f9c-aeeb-39112168095a",
+  "kind": "unidentified",
+  "name": "\"Gemini Neon\" model and linked resource list",
+  "urls": [],
+  "summary": "A model called \"Gemini Neon\" and a list of free resources were mentioned in a review of reported model-quality changes; neither could be identified online.",
+  "license_price": "unknown",
+  "category": "ai-models-llm-tools",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-25"
  }
 ]

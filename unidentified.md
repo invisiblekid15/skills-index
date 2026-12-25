@@ -4,6 +4,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 
 - **"Argon" motion-graphics guide**: A motion-graphics guide called "Argon" delivered via a DM after commenting "Argon". The creator claims to have rebuilt a viral line-motion video (timing, easing, type moves, dot-matrix flow) using Claude and Gemini. No repo or tool name was given.
 - **"Dual OTP" scheme for senior citizens (which bank is unstated)**: Creator claims a "Dual OTP" safeguard for senior citizens against fraud; no bank, product or scheme is named. Creator's claim, not verified, not advice.
+- **"Gemini Neon" model and linked resource list**: A model called "Gemini Neon" and a list of free resources were mentioned in a review of reported model-quality changes; neither could be identified online.
 - **"Grok Build (formerly Cursor)" coding tool**: Name given in a coding-assistant comparison; not verifiable, and Cursor itself is a separate known tool.
 - **"Interviews by AI" mock interview tool**: A creator recommends a tool called "Interviews by AI" for free AI mock interviews, but a web search found no product by that name. Similar free-tier tools found: Teal, Rezi, Careerflow, Sheets Resume, GoodSpace.
 - **'AI apply' job auto-apply tool**: Unspecified job auto-apply product; several products share the name, so it cannot be identified.

@@ -11,6 +11,7 @@
 - **Capital One high-yield savings**: High-yield savings account; the earnings figures are an unverified claim, not advice.
 - **Congress-trade ETFs NANC and GOP**: Creator claim, not advice: Subversive Capital ETFs NANC and GOP track disclosed stock trades of Democratic and Republican members of Congress. The promotion is a paid partnership.
 - **Credit-building steps for 18-year-olds**: Creator claim (not advice): get a student or secured card, put one small recurring bill on it, pay in full on autopay, keep balance under 30% of the limit and never close the first card.
+- **JPMorgan python-training**: Claimed: nine free notebooks teach Python through finance problems; GitHub lists jpmorganchase/python-training, Apache-2.0, as Python training for business analysts and traders. ([link](https://github.com/jpmorganchase/python-training))
 - **Marcus by Goldman Sachs savings**: High-yield savings account; the earnings figures are an unverified claim, not advice.
 - **Micron (MU) stock tip**: A stock pick; unverified financial claim, not advice.
 - **Personal-finance rules of thumb (take-home income)**: Claimed rules against monthly take-home income I: invest target 300xI (4% rule), living 0.5I, fun 0.05I, rent max 0.35I, investing 0.2I, emergency fund 3x monthly expenses. Promotes a paid eBook.
