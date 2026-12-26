@@ -61,3 +61,7 @@
 ## Photography & image editing
 
 - **ChatGPT couple photos with style keywords**: Technique: upload a couple image to ChatGPT and type a short keyword such as Hollywood Overhead, Hollywood Lift or Hollywood Twirl to get a styled scene.
+
+## Film-making & storytelling
+
+- **Filmastery True Storytelling Method**: Paid course teaching a framework for finding and building true stories for 2-5 minute short-form online video. ([link](https://www.filmastery.com/) [link2](https://www.filmastery.com/))

@@ -2,14 +2,14 @@
 
 > Entries come from the public web and creator content. **verified** = checked against the project's own page or repo; **creator's claim** = repeated from the creator or vendor, not checked; finance, law, tax, crypto and health items are claims only and not advice. Not affiliated with any listed project.
 
-13 tools and skills · 15 lessons ([lessons](../lessons/learning.md))
+15 tools and skills · 18 lessons ([lessons](../lessons/learning.md))
 
 
 ## Learning, careers & languages
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **Zapply Internships-2027** | 5,352 | GitHub list of 2027 tech and software-engineering internships for students (US focus), auto-refreshed, with tables per category showing company, role, location, posted date and visa-sponsor tag. | — | verified | [link](https://github.com/zapplyjobs/Internships-2027) |
+| **Zapply Internships-2027** | 5,350 | GitHub list of 2027 tech and software-engineering internships for students (US focus), auto-refreshed, with tables per category showing company, role, location, posted date and visa-sponsor tag. | — | verified | [link](https://github.com/zapplyjobs/Internships-2027) |
 | **Codedex** | 197 | Gamified browser-based learning platform for beginners (Python, HTML/CSS, JS, SQL, Git, etc.) with hands-on projects; open-source project catalog on GitHub. | Free tier limited; full library via paid Club subscription (about $10-19/month per third-party sources, unverified) | creator's claim | [link](https://www.codedex.io) [link2](https://github.com/codedex-io/projects) |
 | **Anthropic Academy (free Claude courses)** | — | Anthropic's free course catalogue for Claude, hosted on Skilljar; the creator says it covers Claude Code, MCP and Agent Skills. | Free courses (per the creator and site; not fully verified) | verified | [link](https://www.anthropic.com/learn) [link2](https://anthropic.skilljar.com/) |
 | **Danish Exams (danish-exams.bhanuchaddha.com)** | — | Free personal web app for practising the Danish citizenship and permanent-residence exams: AI Q&A, spaced repetition, past papers and daily news; installable on a phone. | Free per the creator | unverified | [link](https://danish-exams.bhanuchaddha.com/) |
@@ -24,6 +24,7 @@
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
 | **Desmos Graphing Calculator** | — | Free online graphing calculator; the same Desmos calculator is built into the digital SAT (Bluebook) math section. | Free (desmos.com) | verified | [link](https://www.desmos.com/calculator) [link2](https://play.google.com/store/apps/details?id=com.desmos.calculator) |
+| **Quizlet** | — | Flashcard study platform with a free tier and paid Plus plans. | Free tier; Plus about $7.99/month or $35.99/year per third-party sources | creator's claim | [link](https://quizlet.com) [link2](https://help.quizlet.com/hc/en-us/articles/360041181691) |
 | **Studley AI** | — | AI study tool that turns uploaded notes, PDFs and videos into flashcards, quizzes, summaries and podcasts, with a tutor. | Freemium; paid about USD 13-15/mo (third-party reviews, conflicting) | creator's claim | [link](https://studley.ai) |
 | **Vaultcore engineering study notes** | — | Paid engineering course notes with equation sheets, practice problems and worked answers per major; one free calculus course. | $14.99 one time (seller's claim) | unverified | — |
 
@@ -32,3 +33,4 @@
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
 | **AxoByte Live Anatomy** | — | Interactive 3D anatomy viewer reconstructed from CT scans (claim, not checked). | — | creator's claim | — |
+| **TheMathematics.app** | — | Interactive maths app by The Bhakti Math Guru with guided lessons, worlds (geometry, algebra, fractals) and an AI math tutor. | unknown | verified | [link](https://themathematics.app/) [link2](https://thebhaktimathguru.com/) |
