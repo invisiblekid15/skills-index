@@ -19137,5 +19137,225 @@
   "claims_only": false,
   "facts": [],
   "date": "2026-12-25"
+ },
+ {
+  "doc_id": "04ecfaa3-78c2-47a0-bbe9-480fa7db6a4c",
+  "kind": "tool",
+  "name": "tee (GNU coreutils)",
+  "urls": [
+   "https://www.gnu.org/software/coreutils/manual/html_node/tee-invocation.html"
+  ],
+  "summary": "Command that copies standard input to standard output and to files at the same time; -a appends instead of overwriting.",
+  "license_price": "Free, GPL (GNU coreutils)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-26"
+ },
+ {
+  "doc_id": "8e69299b-d125-4a8e-b3af-dc49e50800d8",
+  "kind": "tool",
+  "name": "EasyEDA",
+  "urls": [
+   "https://easyeda.com/"
+  ],
+  "summary": "Browser-based schematic, PCB layout and Gerber-export tool; used to design a home-etched ESP8266 board.",
+  "license_price": "Free Standard edition (with ads); optional paid tier and paid PCB fabrication",
+  "category": "hardware-electronics",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-26"
+ },
+ {
+  "doc_id": "a8b903d9-90e5-427b-bf3e-53c6b391c555",
+  "kind": "tool",
+  "name": "Wokwi",
+  "urls": [
+   "https://wokwi.com/",
+   "https://docs.wokwi.com/"
+  ],
+  "summary": "Browser-based simulator for Arduino, ESP32, STM32 and Raspberry Pi Pico boards, parts and sensors.",
+  "license_price": "Free Community plan (saved projects public); paid plans for private projects, faster builds and the VS Code extension",
+  "category": "hardware-electronics",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-26"
+ },
+ {
+  "doc_id": "7810917b-429c-4a93-9ad1-796fd76ba0ce",
+  "kind": "tool",
+  "name": "Bitburner",
+  "urls": [
+   "https://store.steampowered.com/app/1812820/Bitburner/"
+  ],
+  "summary": "Programming game where you automate hacking with real JavaScript scripts; listed among games that teach terminal skills.",
+  "license_price": "Free to play on Steam and in the browser",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-26"
+ },
+ {
+  "doc_id": "115eb2d8-f776-492c-a7b3-5c49d9f19c53",
+  "kind": "tool",
+  "name": "Grey Hack",
+  "urls": [
+   "https://store.steampowered.com/app/605230/Grey_Hack/"
+  ],
+  "summary": "Multiplayer hacking simulator with a persistent world, a terminal and in-game scripting.",
+  "license_price": "Paid, about $19.99 on Steam (may differ)",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-26"
+ },
+ {
+  "doc_id": "0e672e4c-3161-476c-97c4-2479050fd90e",
+  "kind": "tool",
+  "name": "NITE Team 4 - Military Hacking Division",
+  "urls": [
+   "https://store.steampowered.com/app/544390"
+  ],
+  "summary": "Cyberwarfare hacking simulation game with mission scenarios, by Alice & Smith.",
+  "license_price": "Paid, about $9.99-19.99 on Steam (undated price tracker)",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-26"
+ },
+ {
+  "doc_id": "8923bb31-941a-44c0-9278-ab659a8c2a4c",
+  "kind": "guide",
+  "name": "Quantum Physics (3rd ed.) by Stephen Gasiorowicz",
+  "urls": [
+   "https://www.wiley.com/en-us/quantum-physics-3rd-edition-p-9780471057000"
+  ],
+  "summary": "Undergraduate quantum mechanics textbook published by Wiley (first edition 1974, 3rd edition 2003).",
+  "license_price": "Commercial book; price not checked",
+  "category": "science-maths-explainers",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-26"
+ },
+ {
+  "doc_id": "8019ddb9-53a5-4f7f-bd79-4fd17bf91d9c",
+  "kind": "tool",
+  "name": "LD Media (Last Day Media) OBS lyrics and scripture plugin",
+  "urls": [
+   "https://www.lastdaymedia.com/resources"
+  ],
+  "summary": "Church-media company pitching an OBS-based way to show lyrics and scripture without NDI or a second app; waitlist only. Claimed: product details come from the company's own promotion.",
+  "license_price": "unknown",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-26"
+ },
+ {
+  "doc_id": "334890f5-3ad8-4520-b02c-8600dd5f3414",
+  "kind": "tool",
+  "name": "LUMO",
+  "urls": [
+   "https://apps.apple.com/us/app/lumo-a-muslim-friend/id6757131632"
+  ],
+  "summary": "Mobile app for Muslims that, per its store listing, offers a daily dua, small to-dos, prayer progress and streaks. Claimed: it helps you find words for your duas.",
+  "license_price": "unknown",
+  "category": "spirituality-indian-knowledge",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-26"
+ },
+ {
+  "doc_id": "1b41526f-b8c8-4d7a-bdc2-a9b758e046c8",
+  "kind": "tool",
+  "name": "atovio Pebble",
+  "urls": [
+   "https://atovio.in"
+  ],
+  "summary": "Neck-worn, fanless ion (anion) wearable air purifier sold in India. Claimed: it creates a clean-air zone around the face.",
+  "license_price": "About Rs 3,490 per reviews",
+  "category": "hardware-electronics",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-26"
+ },
+ {
+  "doc_id": "f4b60b31-3621-49bf-b835-39bd64354981",
+  "kind": "tool",
+  "name": "Able (Islamic finance card app, beta)",
+  "urls": [],
+  "summary": "Claimed: a Muslim-focused card and money-transfer app that gives sadaqah on each transaction. Only the app's own promotion is available; not independently verified.",
+  "license_price": "unknown",
+  "category": "finance-investing",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-26"
+ },
+ {
+  "doc_id": "3d29afa7-0540-4f73-b161-631d9636f96b",
+  "kind": "guide",
+  "name": "Movizzi joint supplement (Lightyears Health)",
+  "urls": [],
+  "summary": "Claimed by the advertiser: a Boswellia serrata sachet supplement with calcium, magnesium and vitamins D and K2 for joint inflammation. Not independently verified.",
+  "license_price": "unknown",
+  "category": "health-medical",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [],
+  "date": "2026-12-26"
+ },
+ {
+  "doc_id": "1c0a2f93-13d6-4061-a62b-cefe2d27782d",
+  "kind": "unidentified",
+  "name": "\"Luma\" Muslim manifestation / dua app",
+  "urls": [
+   "https://apps.apple.com/us/app/lumo-a-muslim-friend/id6757131632"
+  ],
+  "summary": "An app described as helping Muslims make better dua to manifest goals; identity unconfirmed (candidates: Lumo: A Muslim Friend, Luma: Manifest & Affirmations).",
+  "license_price": "unknown",
+  "category": "spirituality-indian-knowledge",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-26"
+ },
+ {
+  "doc_id": "f793fc3e-9ac7-4107-998f-f891af0f2dfd",
+  "kind": "unidentified",
+  "name": "Niyyah Quran Companion",
+  "urls": [
+   "https://niyyah.app/"
+  ],
+  "summary": "Free iOS Quran app promoted for reading the Quran after each prayer (khatm); could not be matched to a single store listing.",
+  "license_price": "Free on the App Store (claimed)",
+  "category": "spirituality-indian-knowledge",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-26"
+ },
+ {
+  "doc_id": "ce7b4dde-fb40-408c-aee0-493114846778",
+  "kind": "unidentified",
+  "name": "Skagotchi agent pet",
+  "urls": [],
+  "summary": "A day-one build of an agent pet on a microcontroller and small screen; the project and parts could not be identified.",
+  "license_price": "unknown",
+  "category": "hardware-electronics",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-26"
  }
 ]

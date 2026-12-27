@@ -28,4 +28,5 @@
 ## Science, maths & tech explainers
 
 - **Course of Theoretical Physics (Landau and Lifshitz)**: Ten-volume graduate-level theoretical physics textbook series begun by Lev Landau and written with Evgeny Lifshitz, from mechanics to physical kinetics. ([link](https://en.wikipedia.org/wiki/Course_of_Theoretical_Physics))
+- **Quantum Physics (3rd ed.) by Stephen Gasiorowicz**: Undergraduate quantum mechanics textbook published by Wiley (first edition 1974, 3rd edition 2003). ([link](https://www.wiley.com/en-us/quantum-physics-3rd-edition-p-9780471057000))
 - **Trig identity hexagon**: Draw a hexagon with 1 in the middle and trig functions at the corners; opposite corners multiply to 1, neighbours give quotients and products, and shaded triangles give the three Pythagorean identities.
