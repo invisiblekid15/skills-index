@@ -4,19 +4,19 @@ A catalogue of AI tools, agent skills, repos and practical techniques collected 
 
 > Entries come from the public web and creator content. **verified** = checked against the project's own page or repo; **creator's claim** = repeated from the creator or vendor, not checked; finance, law, tax, crypto and health items are claims only and not advice. Not affiliated with any listed project.
 
-**610 tools and skills · 435 lessons · 117 unidentified teasers**
+**616 tools and skills · 437 lessons · 119 unidentified teasers**
 
 ## Groups
 
 | Group | Tools | Lessons |
 |---|---|---|
-| [AI & Code](groups/01-ai-code.md) | 229 | 184 |
-| [Media Production](groups/02-media-production.md) | 137 | 42 |
+| [AI & Code](groups/01-ai-code.md) | 230 | 186 |
+| [Media Production](groups/02-media-production.md) | 138 | 42 |
 | [Design](groups/03-design.md) | 62 | 32 |
 | [Business & Growth](groups/04-business-growth.md) | 105 | 114 |
 | [Money & Law](groups/05-money-law.md) | 25 | 20 |
-| [Health & Body](groups/06-health-body.md) | 3 | 3 |
-| [Home & Life](groups/07-home-life.md) | 26 | 3 |
+| [Health & Body](groups/06-health-body.md) | 6 | 3 |
+| [Home & Life](groups/07-home-life.md) | 27 | 3 |
 | [Learning](groups/08-learning.md) | 15 | 19 |
 | [Mindset & Culture](groups/09-mindset-culture.md) | 5 | 17 |
 | [Hobbies](groups/10-hobbies.md) | 3 | 1 |
@@ -25,13 +25,13 @@ A catalogue of AI tools, agent skills, repos and practical techniques collected 
 
 ## Categories
 
-- **AI & Code**: AI agents & automation (80), AI models & LLM tools (50), Coding & engineering (65), Data & analytics (5), Security & privacy (29)
-- **Media Production**: Video production (58), Motion graphics & animation (20), Audio production (9), Music production (11), Sound engineering & design (6), 3D & modelling (23), Photography & image editing (10), Film-making & storytelling (0)
+- **AI & Code**: AI agents & automation (80), AI models & LLM tools (50), Coding & engineering (66), Data & analytics (5), Security & privacy (29)
+- **Media Production**: Video production (58), Motion graphics & animation (20), Audio production (9), Music production (12), Sound engineering & design (6), 3D & modelling (23), Photography & image editing (10), Film-making & storytelling (0)
 - **Design**: Image, graphic & brand design (8), Web & app design (30), Game dev (23), Interior design & architecture (1)
 - **Business & Growth**: Marketing & growth (17), Content creation & creator economy (11), Sales & outreach (8), Product & startups (5), Writing & copywriting (6), Freelancing & remote work (5), Public speaking & communication (0), Small business operations (6), Productivity & utilities (47)
 - **Money & Law**: Finance & investing (23), Law (1), Indian tax, GST & government services (0), Crypto & web3 (1), Real estate & property (0)
-- **Health & Body**: Health & medical (0), Fitness & nutrition (1), Mental health & habits (2)
-- **Home & Life**: Cooking & food (1), Travel (1), DIY & home repair (0), Cars, bikes & EVs (0), Home automation & smart home (3), Fashion, grooming & style (0), Parenting & relationships (0), Gardening & farming (0), Pets & animals (0), Events & wedding planning (0), Hardware & electronics (21)
+- **Health & Body**: Health & medical (1), Fitness & nutrition (3), Mental health & habits (2)
+- **Home & Life**: Cooking & food (1), Travel (1), DIY & home repair (0), Cars, bikes & EVs (0), Home automation & smart home (4), Fashion, grooming & style (0), Parenting & relationships (0), Gardening & farming (0), Pets & animals (0), Events & wedding planning (0), Hardware & electronics (21)
 - **Learning**: Learning, careers & languages (9), Exams & study (4), Science, maths & tech explainers (2), History, geography & general knowledge (0)
 - **Mindset & Culture**: Mindset & philosophy (0), Spirituality & Indian knowledge (5)
 - **Hobbies**: Art & drawing (0), Musical instruments & singing (0), Sports & athletics (0), Chess & strategy games (3)
