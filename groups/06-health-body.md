@@ -2,14 +2,24 @@
 
 > Entries come from the public web and creator content. **verified** = checked against the project's own page or repo; **creator's claim** = repeated from the creator or vendor, not checked; finance, law, tax, crypto and health items are claims only and not advice. Not affiliated with any listed project.
 
-3 tools and skills · 3 lessons ([lessons](../lessons/health-body.md))
+6 tools and skills · 3 lessons ([lessons](../lessons/health-body.md))
 
+
+## Health & medical
+
+_Claims only: summaries are the creators' claims, not advice._
+
+| Name | Stars | What it does | Licence / price | Status | Links |
+|---|---|---|---|---|---|
+| **Carbamide Forte Vitamin D3 + K2 MK7 tablets** | — | Vegan vitamin D3 plus K2 tablet marketed for bone and heart health; effects are seller claims only, not verified. | Retail listings show about INR 396-499 for 120 tablets (varies by seller) | creator's claim | — |
 
 ## Fitness & nutrition
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **GymMane (InlitX/GymMane)** | 2,659 | Free, offline, open-source Android gym log: muscle body-map session builder, rest timer, personal records, strength curves with estimated 1RM, 500+ exercises, and import from Hevy, Strong, JEFIT and FitNotes. No account, ads or internet permission (per the repo). | GPL-3.0; 2,522 stars (2026-12-14) | verified | [link](https://github.com/InlitX/GymMane) |
+| **GymMane (InlitX/GymMane)** | 2,685 | Free, offline, open-source Android gym log: muscle body-map session builder, rest timer, personal records, strength curves with estimated 1RM, 500+ exercises, and import from Hevy, Strong, JEFIT and FitNotes. No account, ads or internet permission (per the repo). | GPL-3.0; 2,522 stars (2026-12-14) | verified | [link](https://github.com/InlitX/GymMane) |
+| **Carbamide Forte Vegan Protein** | — | Plant protein supplement advertised with pea and brown rice protein, digestive enzymes, vitamins and minerals; all effects are seller claims only. | unknown | creator's claim | — |
+| **Isopure Zero Carb whey protein isolate** | — | Whey protein isolate powder marketed as zero carb, zero sugar and lactose free; nutrition claims are the seller's. | unknown | creator's claim | [link](https://theisopurecompany.com/product/isopurezerocarb.html) |
 
 ## Mental health & habits
 
