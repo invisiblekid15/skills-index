@@ -2,7 +2,7 @@
 
 > Entries come from the public web and creator content. **verified** = checked against the project's own page or repo; **creator's claim** = repeated from the creator or vendor, not checked; finance, law, tax, crypto and health items are claims only and not advice. Not affiliated with any listed project.
 
-27 tools and skills · 3 lessons ([lessons](../lessons/home-life.md))
+28 tools and skills · 3 lessons ([lessons](../lessons/home-life.md))
 
 
 ## Cooking & food
@@ -15,14 +15,15 @@
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **Offline Translator** | 1,509 | Android on-device translation app with live camera translation overlay, translating text from other apps and PDF/ODT files, on-device OCR and language detection. Language packs download once and then work with no internet. | GPL-3.0; free | verified | [link](https://github.com/DavidVentura/offline-translator) |
+| **Offline Translator** | 1,514 | Android on-device translation app with live camera translation overlay, translating text from other apps and PDF/ODT files, on-device OCR and language detection. Language packs download once and then work with no internet. | GPL-3.0; free | verified | [link](https://github.com/DavidVentura/offline-translator) |
+| **Tailfin** | 685 | Browser flight sim (Three.js, WebGPU) over real maps; weather, autopilot, aerial photos. | MIT, free | verified | [link](https://github.com/felixpy/tailfin) |
 
 ## Home automation & smart home
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **Project N.O.M.A.D.** | 46,239 | Offline-first server (Node for Offline Media, Archives, and Data) bundling Ollama + Qdrant AI chat, Kiwix Wikipedia, Kolibri courses, offline maps and CyberChef; Docker-based installer for Debian/Ubuntu with a web UI. | Apache-2.0, free | verified | [link](https://github.com/Crosstalk-Solutions/project-nomad) |
-| **Viseron (roflcoopter/viseron)** | 3,771 | Self-hosted, local-only network video recorder with AI object detection, face recognition and licence-plate recognition for RTSP cameras. Installed via Docker. | MIT; 3,753 stars (2026-12-14) | verified | [link](https://github.com/roflcoopter/viseron) |
+| **Project N.O.M.A.D.** | 46,347 | Offline-first server (Node for Offline Media, Archives, and Data) bundling Ollama + Qdrant AI chat, Kiwix Wikipedia, Kolibri courses, offline maps and CyberChef; Docker-based installer for Debian/Ubuntu with a web UI. | Apache-2.0, free | verified | [link](https://github.com/Crosstalk-Solutions/project-nomad) |
+| **Viseron (roflcoopter/viseron)** | 3,793 | Self-hosted, local-only network video recorder with AI object detection, face recognition and licence-plate recognition for RTSP cameras. Installed via Docker. | MIT; 3,753 stars (2026-12-14) | verified | [link](https://github.com/roflcoopter/viseron) |
 | **Clean Your TV** | — | Android app that debloats Android TV / Google TV over Wi-Fi via ADB without root and installs an Apple TV-style lightweight home screen. Disables apps with pm disable-user rather than uninstalling, so they can be restored. | GitHub lists licence as 'Other' (Creator claims MIT); check before reuse | verified | — |
 | **Native Lock Ultra (Urban Company)** | — | Smart door lock with 3D face unlock, doorbell live feed, two-way talk, and fingerprint, PIN and card access. | Listed at roughly Rs 24,999 to 34,999 (seller claims) | creator's claim | [link](https://www.urbancompany.com/native/smart-locks/ultra) |
 
@@ -30,11 +31,11 @@
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **MediaPipe Face Landmarker** | 38,375 | Google's on-device face landmark model (478 points incl. iris) used for webcam face/iris tracking. | Apache 2.0 | verified | [link](https://github.com/google-ai-edge/mediapipe) |
-| **Meshtastic** | 8,789 | Open-source firmware for LoRa radios that builds an off-grid encrypted mesh messaging network. | Firmware GPL-3.0 (free) | verified | [link](https://meshtastic.org/) [link2](https://meshtastic.org/docs/introduction/) [link3](https://github.com/meshtastic/firmware) |
-| **CircuitJS (Falstad circuit simulator)** | 3,033 | Free open-source electronic circuit simulator that runs in the browser and animates current flow as you change component values. | Free, open source (GPLv2 per repo) | verified | [link](https://www.falstad.com/circuit/) [link2](https://github.com/sharpie7/circuitjs1) [link3](https://www.falstad.com/circuit/doc/js-interface.html) |
+| **MediaPipe Face Landmarker** | 38,431 | Google's on-device face landmark model (478 points incl. iris) used for webcam face/iris tracking. | Apache 2.0 | verified | [link](https://github.com/google-ai-edge/mediapipe) |
+| **Meshtastic** | 8,804 | Open-source firmware for LoRa radios that builds an off-grid encrypted mesh messaging network. | Firmware GPL-3.0 (free) | verified | [link](https://meshtastic.org/) [link2](https://meshtastic.org/docs/introduction/) [link3](https://github.com/meshtastic/firmware) |
+| **CircuitJS (Falstad circuit simulator)** | 3,035 | Free open-source electronic circuit simulator that runs in the browser and animates current flow as you change component values. | Free, open source (GPLv2 per repo) | verified | [link](https://www.falstad.com/circuit/) [link2](https://github.com/sharpie7/circuitjs1) [link3](https://www.falstad.com/circuit/doc/js-interface.html) |
 | **Visual 6502** | 1,142 | Browser-based transistor-level JavaScript simulation of the 6502 CPU built from the photographed die; open-source. | Free, open source (GitHub trebonian/visual6502) | verified | [link](http://visual6502.org/) [link2](https://github.com/trebonian/visual6502) [link3](http://visual6502.org/expert/JSSim/index.html) |
-| **SquachWatch-CYD** | 712 | Open-source (GPL-3.0) ESP32 firmware that runs on the Cheap Yellow Display and similar boards and scans WiFi and Bluetooth for signatures of Flock cameras, recording glasses, AirTags, skimmers and drones. | GPL-3.0 (free); board about $10-15 | verified | [link](https://github.com/skizzophrenic/SquachWatch-CYD) [link2](https://blog.adafruit.com/2026/09/28/squachwatch-firmware-for-the-cheap-yellow-display-that-gamifies-detecting-things/) |
+| **SquachWatch-CYD** | 735 | Open-source (GPL-3.0) ESP32 firmware that runs on the Cheap Yellow Display and similar boards and scans WiFi and Bluetooth for signatures of Flock cameras, recording glasses, AirTags, skimmers and drones. | GPL-3.0 (free); board about $10-15 | verified | [link](https://github.com/skizzophrenic/SquachWatch-CYD) [link2](https://blog.adafruit.com/2026/09/28/squachwatch-firmware-for-the-cheap-yellow-display-that-gamifies-detecting-things/) |
 | **Altium Designer** | — | Commercial PCB and schematic design software. | Commercial subscription (current price not checked) | creator's claim | [link](https://www.altium.com) |
 | **atovio Pebble** | — | Neck-worn, fanless ion (anion) wearable air purifier sold in India. Claimed: it creates a clean-air zone around the face. | About Rs 3,490 per reviews | creator's claim | [link](https://atovio.in) |
 | **Circuit Notebook** | — | Online circuit diagram and schematic editor with LaTeX/CircuiTikZ export. | — | creator's claim | [link](https://circuitnotebook.com/) |

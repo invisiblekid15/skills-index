@@ -19497,5 +19497,766 @@
   "claims_only": false,
   "facts": [],
   "date": "2026-12-27"
+ },
+ {
+  "doc_id": "d64505d1-99cc-51c1-9654-e0ca4f45e913",
+  "kind": "tool",
+  "name": "TinyASR (Telegram)",
+  "urls": [
+   "https://github.com/dkaraush/tinyasr",
+   "https://dkaraush.github.io/tinyasr/web/"
+  ],
+  "summary": "On-device speech recognition models (~30-38 MiB per language pack, INT4 quantized, ~46 MB RAM), 75 languages, runs on phones/desktop/browser (WASM demo); companion language-ID model.",
+  "license_price": "GPL-3.0-or-later (code and weights), per secondary coverage",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Reported on Hugging Face Dec 24 2026 (sources differ: Dec 17)",
+   "Accuracy vs Google/Apple is vendor-reported",
+   "GPL-3.0 limits use in closed-source apps",
+   "Verified via secondary coverage (dev.to), not the official model card"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "23ca85e5-ea41-55c4-a328-18d6d02117a8",
+  "kind": "tool",
+  "name": "ufw (Uncomplicated Firewall)",
+  "urls": [
+   "https://launchpad.net/ufw"
+  ],
+  "summary": "Ubuntu front-end for iptables firewall rules.",
+  "license_price": "GPL-3.0 (from general knowledge)",
+  "category": "security-privacy",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "e7d997be-1110-55c2-a4bd-3f4c6967d0d1",
+  "kind": "tool",
+  "name": "fail2ban",
+  "urls": [
+   "https://github.com/fail2ban/fail2ban"
+  ],
+  "summary": "Bans IPs after repeated failed logins by parsing logs.",
+  "license_price": "GPL-2.0 (from general knowledge)",
+  "category": "security-privacy",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "8e2f3703-d5f0-5a62-9533-cf4db1a6f76f",
+  "kind": "guide",
+  "name": "SSH hardening checklist (ED25519 key, ssh-copy-id, disable root/password login, sshd -t)",
+  "urls": [],
+  "summary": "Technique: key-only SSH, test config before restart and keep old session open.",
+  "license_price": "n/a",
+  "category": "security-privacy",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "7a233d4a-54a5-5d44-bde5-d4f4c355bc1a",
+  "kind": "tool",
+  "name": "Atom (Android AI agent)",
+  "urls": [
+   "https://namanwtf.github.io/atom/",
+   "https://github.com/namanwtf/atom-old"
+  ],
+  "summary": "Free open-source AI agent for Android that operates apps via the accessibility service, runs scheduled tasks, supports 14 model providers, on-device models and MCP servers.",
+  "license_price": "GPL-3.0, free",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Requires Android 14+ and ARM64",
+   "7.3 MB APK"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "a7da7ab2-4e24-5810-abd8-a22d56768295",
+  "kind": "tool",
+  "name": "Qubit Forge",
+  "urls": [
+   "https://qubitforge.com.au/"
+  ],
+  "summary": "Browser platform where you build quantum circuits scored by a statevector simulator against challenges; free sandbox with Bloch spheres, open beta.",
+  "license_price": "Free sandbox without account; 120+ challenges free with an account (vendor claim, unchecked)",
+  "category": "science-maths-explainers",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Homepage: 121 challenges (6 Sep 2026), scored on correctness and efficiency",
+   "Institutions page cites 50+ challenges, counts differ"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "3e667cfa-d8f5-5a49-99db-e60ad263632a",
+  "kind": "tool",
+  "name": "Scroll The Bible",
+  "urls": [
+   "https://apps.apple.com/app/id6756558351"
+  ],
+  "summary": "iPhone app with full-screen vertical scroll through every Bible book and chapter; widgets and translations.",
+  "license_price": "Free with in-app purchases; premium about $4.99-6.99/month or $24.99/year (Canada listing)",
+  "category": "mental-health-habits",
+  "verification": "verified",
+  "claims_only": true,
+  "facts": [
+   "Several similarly named apps exist (HolyScroller, Bible Scroll, SCRL); check developer name."
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "8d58c190-5ac4-5580-a91d-489060e3e3cd",
+  "kind": "tool",
+  "name": "Deenly: Salah & Prayer Tracker",
+  "urls": [
+   "https://apps.apple.com/us/app/deenly-salah-prayer-tracker/id6763973767"
+  ],
+  "summary": "iOS prayer tracker that locks distracting apps during prayer windows, with daily dua and prayer stats shared with friends. Several similarly named Deenly apps exist; check the publisher before installing.",
+  "license_price": "unverified",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Several similarly named Deenly apps exist; this listing matches the app-locking description"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "f65df906-e4b2-5d0c-9650-caa5a6326e42",
+  "kind": "tool",
+  "name": "Figma AI agent",
+  "urls": [
+   "https://www.figma.com"
+  ],
+  "summary": "Figma's AI agent for designers to explore ideas, make bulk edits and finish repetitive tasks.",
+  "license_price": "unknown",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "bb78515e-a02a-5883-a12b-0ae7da76892d",
+  "kind": "tool",
+  "name": "OpenPixels",
+  "urls": [],
+  "summary": "Browser-based free open-source tool: colourise B&W photos, face restore, 2x/4x/8x upscale, no upload.",
+  "license_price": "free, open-source (claim)",
+  "category": "photography-image-editing",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Saving results asks for free sign-in",
+   "Colour is an AI guess"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "15d0a58a-9527-592f-a283-e9bf9d52ff3f",
+  "kind": "tool",
+  "name": "CurioMesh",
+  "urls": [],
+  "summary": "Free open-source Blender add-on for automatic all-quad retopology with UVs and normal bake, runs locally.",
+  "license_price": "free, open-source (claim)",
+  "category": "3d-modelling",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Blender 3.6 to 5.2",
+   "LOD and game export",
+   "Fine detail can get jagged at high reduction"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "afd74098-fa23-55d1-9a60-891011a35f0f",
+  "kind": "tool",
+  "name": "Dassault Systemes world-model AI (Aura, Leo, Marie)",
+  "urls": [],
+  "summary": "Three virtual-twin AI assistants shown at the 3DEXPERIENCE Forum Mumbai: Aura (project risk), Leo (2D drawing to 3D), Marie (materials and chemistry).",
+  "license_price": "unknown",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "87b6e258-62ab-5031-9ba6-e672480fc053",
+  "kind": "tool",
+  "name": "Pika Labs",
+  "urls": [
+   "https://pika.art"
+  ],
+  "summary": "Text/image-to-video AI generation, originally via Discord (/create) at pika.art.",
+  "license_price": "unknown",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "0fe2e19e-dbd2-54b5-bd63-8cf3951874f1",
+  "kind": "tool",
+  "name": "Explainer Video (Claude skill, Three.js/Canvas)",
+  "urls": [],
+  "summary": "Open-source MIT tool where Claude writes Three.js/Canvas code for 100+ studio-style explainer animations with overlap checks.",
+  "license_price": "MIT, free (claim)",
+  "category": "motion-graphics-animation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Cannot film real people"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "6bc565fe-3ad7-5e28-a1d1-6db88f96fe37",
+  "kind": "tool",
+  "name": "Ditch Linktree skills",
+  "urls": [],
+  "summary": "Claude skill that builds a custom link-in-bio page with a small interactive picker.",
+  "license_price": "unknown",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "a7c35d15-aff5-5fb6-b09b-b4833afbc74f",
+  "kind": "tool",
+  "name": "Hook Scorer skill",
+  "urls": [],
+  "summary": "Claude skill that scores a short-video hook out of 100 and rewrites it five ways.",
+  "license_price": "unknown",
+  "category": "content-creator-economy",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "3e5fe6fc-1d58-5a41-81bc-e613041a45e5",
+  "kind": "tool",
+  "name": "Bubble.io",
+  "urls": [
+   "https://bubble.io"
+  ],
+  "summary": "No-code platform to build web apps with AI templates and plugins.",
+  "license_price": "unknown",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "8c24df33-791c-5cfd-b029-7fef4e139b21",
+  "kind": "tool",
+  "name": "Unlimited-SVG (Baidu ERNIE)",
+  "urls": [
+   "https://unlimited-svg.github.io"
+  ],
+  "summary": "0.5B VLM converting raster images to editable SVG code; HF demo and ComfyUI extension exist",
+  "license_price": "MIT per secondary sources; check official repo",
+  "category": "graphic-brand-design",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "Released Dec 2026 per secondary sources"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "398dfb3e-d6be-56a1-bc66-dcdd80365245",
+  "kind": "tool",
+  "name": "Snipmunk",
+  "urls": [
+   "https://alternativeto.net/software/snipmunk/about/"
+  ],
+  "summary": "Windows screenshot clipboard: multi-capture, annotate, quick redact, copy text from image, offline",
+  "license_price": "Free, MIT per AlternativeTo",
+  "category": "productivity-utilities",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "1122b962-136c-5b83-a4e5-16d0ecda72f6",
+  "kind": "tool",
+  "name": "Unhobbling agent harnesses audit command (Anthropic)",
+  "urls": [
+   "https://claude.dev/blog/unhobbling-agent-harnesses"
+  ],
+  "summary": "Anthropic guidance and an audit command that removes prompt habits that raise cost (a support-desk test reported verification step +23%, reviewer +89%, emphasis +11%).",
+  "license_price": "free",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "98226735-bdd4-5abb-bd80-3d88236adb3d",
+  "kind": "tool",
+  "name": "Supahero",
+  "urls": [],
+  "summary": "Library of real website hero sections",
+  "license_price": "unknown",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "3222a702-9623-5534-9532-eeaf879be140",
+  "kind": "tool",
+  "name": "Pryzm",
+  "urls": [],
+  "summary": "Gradient, glass, grain and animated backgrounds",
+  "license_price": "unknown",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "9a9bc51f-197d-5cd5-a094-441356492db6",
+  "kind": "tool",
+  "name": "ASCII Magic",
+  "urls": [],
+  "summary": "Converts photos/video to pixel art, voxel, Lego, 100+ styles",
+  "license_price": "unknown",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "f5129621-d4a8-5f1e-9176-6c96d6c9e43e",
+  "kind": "tool",
+  "name": "CTA Gallery",
+  "urls": [],
+  "summary": "Real call-to-action button designs",
+  "license_price": "unknown",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "a9c7c9c7-8806-5040-bf1e-b319fcb27ff1",
+  "kind": "tool",
+  "name": "Screens Design",
+  "urls": [],
+  "summary": "App paywall examples",
+  "license_price": "unknown",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "9860ad0e-44a8-5af7-ae93-6b9af02a2421",
+  "kind": "tool",
+  "name": "Everything (voidtools)",
+  "urls": [
+   "https://www.voidtools.com"
+  ],
+  "summary": "Instant filename search for Windows",
+  "license_price": "Free",
+  "category": "productivity-utilities",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "93b894e8-69e7-50f6-bd43-4f85c9debb4f",
+  "kind": "tool",
+  "name": "10Web",
+  "urls": [
+   "https://10web.io"
+  ],
+  "summary": "AI website builder with URL recreation and SEO features",
+  "license_price": "unknown",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "3f62cd05-964c-59bf-b9d0-904b51b52d29",
+  "kind": "tool",
+  "name": "FolderPainter",
+  "urls": [
+   "https://github.com/FolderPainter/"
+  ],
+  "summary": "Windows app: right-click folder colouring, 8,088 icons, batch, history/undo, custom designer",
+  "license_price": "Free, MIT (vendor claim, unchecked)",
+  "category": "productivity-utilities",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "No account",
+   "Download setup from GitHub"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "5379d486-5955-5206-b33e-81bc5a292886",
+  "kind": "tool",
+  "name": "Screenity",
+  "urls": [
+   "https://github.com/alyssaxuu/screenity",
+   "https://chromewebstore.google.com/detail/screenity-screen-recorder/kbbdabhdfibnancpjfhlkhafgdilcnji"
+  ],
+  "summary": "Chrome screen recorder with annotation, blur, cursor highlight, MP4/GIF/WebM export",
+  "license_price": "Free core, GPL-3.0 (MV3 v3+); paid Pro tier exists",
+  "category": "video-production",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Local/offline storage",
+   "No sign-in for core"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "4c063e27-64f4-5907-b590-142d08fed98c",
+  "kind": "tool",
+  "name": "ZeroConverter",
+  "urls": [
+   "https://alternativeto.net/software/zeroconverter/about/"
+  ],
+  "summary": "Rename a file extension in Explorer to convert it locally; folder rename converts all; HEIC to JPG",
+  "license_price": "Free, MIT (per AlternativeTo listing)",
+  "category": "productivity-utilities",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "FFmpeg downloaded on first video use",
+   "Originals go to Recycle Bin",
+   "No uploads"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "e0874096-b66c-52c8-bef9-8f4deb4caad4",
+  "kind": "tool",
+  "name": "CapCut Web Marketing Skills",
+  "urls": [],
+  "summary": "Video Studio > Skills > Marketing tab; Sports Foodification advertising maker and Gravity Pause Video templates",
+  "license_price": "unverified",
+  "category": "marketing-growth",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "ae9a85bf-be5c-5aea-b7bc-8872f702f554",
+  "kind": "tool",
+  "name": "Court (Claude Code skill)",
+  "urls": [],
+  "summary": "Claude Code skill: one Claude argues the change fails, one argues it works, 12 jurors vote blind, and a judge lists the changes that would flip the verdict.",
+  "license_price": "Free, MIT (vendor claim, unchecked)",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "43d0f398-43b5-598e-809d-836069351560",
+  "kind": "tool",
+  "name": "Meta Business Agent (WhatsApp)",
+  "urls": [],
+  "summary": "AI agent that replies to customers on WhatsApp on a business's behalf",
+  "license_price": "unverified",
+  "category": "small-business-operations",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "2d2e9714-0104-5c5b-9ce9-a49ca533c577",
+  "kind": "tool",
+  "name": "TrendingHook.com",
+  "urls": [
+   "https://trendinghook.com"
+  ],
+  "summary": "Trending video hooks",
+  "license_price": "Free",
+  "category": "content-creator-economy",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "b3d5a43e-9564-5203-bc4c-5493d2e146e0",
+  "kind": "tool",
+  "name": "Memes.com",
+  "urls": [
+   "https://memes.com"
+  ],
+  "summary": "Trending memes",
+  "license_price": "Free",
+  "category": "content-creator-economy",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "3bea3fa1-9253-57cc-97d1-604012d4a979",
+  "kind": "tool",
+  "name": "ai-design-skills (elayadesign)",
+  "urls": [],
+  "summary": "One npx command gives the agent landing-page design knowledge.",
+  "license_price": "unknown",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "00974ea6-4cbb-51f9-beef-6f3eefeb0b45",
+  "kind": "tool",
+  "name": "Tailfin",
+  "urls": [
+   "https://github.com/felixpy/tailfin"
+  ],
+  "summary": "Browser flight sim (Three.js, WebGPU) over real maps; weather, autopilot, aerial photos.",
+  "license_price": "MIT, free",
+  "category": "travel",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "322 destinations",
+   "Needs WebGPU browser",
+   "Not for flight training"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "7a27abb2-9ddb-55e8-9427-b078d6c9e5a6",
+  "kind": "tool",
+  "name": "Androidbox",
+  "urls": [
+   "https://github.com/Wolklaw/Androidbox/releases/latest"
+  ],
+  "summary": "Android emulator in one window with Play Store, controller support, multiple instances.",
+  "license_price": "MIT, free",
+  "category": "productivity-utilities",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Android 16 with Google Play, up to 240 FPS",
+   "Needs Windows Hypervisor Platform, ~4 GB"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "128afa55-5e52-5b52-8db7-a556236bb708",
+  "kind": "tool",
+  "name": "Motion Sites",
+  "urls": [],
+  "summary": "Library of 100+ 3D website prompts to paste into Kimi or Claude.",
+  "license_price": "unknown; course paid",
+  "category": "web-app-design",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "4b829365-8afa-5590-b3ee-8620a62b7e6a",
+  "kind": "tool",
+  "name": "ChatGPT merchants program",
+  "urls": [
+   "https://chatgpt.com/merchants/"
+  ],
+  "summary": "OpenAI page for merchants to be surfaced in ChatGPT.",
+  "license_price": "unknown",
+  "category": "marketing-growth",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "f17a1404-54b1-52b8-87e8-8fc301eca0e1",
+  "kind": "tool",
+  "name": "Pixelcore",
+  "urls": [],
+  "summary": "Pixel art with a real light engine.",
+  "license_price": "unknown",
+  "category": "game-dev",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "f0f74a8d-5434-5d4c-b615-8442c3a00511",
+  "kind": "tool",
+  "name": "Sprite Stacking",
+  "urls": [],
+  "summary": "4 flat drawings into a spinnable pseudo-3D sprite (~1,900 stars).",
+  "license_price": "unknown",
+  "category": "game-dev",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "c70c5991-82ed-59a1-994c-e7028099dbe6",
+  "kind": "tool",
+  "name": "Godogen",
+  "urls": [],
+  "summary": "Plays and checks its own game.",
+  "license_price": "unknown",
+  "category": "game-dev",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "83c9056d-06ab-50fa-9e91-b5c123fec151",
+  "kind": "tool",
+  "name": "Kubai Icons",
+  "urls": [],
+  "summary": "Animated hover icon sets.",
+  "license_price": "unknown",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "0a25b9bc-3c14-5475-970b-be0d64ba56ac",
+  "kind": "tool",
+  "name": "Stack Diagram",
+  "urls": [],
+  "summary": "One sentence to architecture diagram with logos.",
+  "license_price": "unknown",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "751191d6-5cb7-5fa1-a41d-9108b83d5aa4",
+  "kind": "tool",
+  "name": "TTSMaker",
+  "urls": [
+   "https://ttsmaker.com/"
+  ],
+  "summary": "Free online text-to-speech with multiple languages and download.",
+  "license_price": "free (vendor claim, unchecked)",
+  "category": "audio-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "21547ae6-3c06-5b58-b605-368e9b4de4ac",
+  "kind": "tool",
+  "name": "Visibility (self-hosted SEO platform)",
+  "urls": [],
+  "summary": "Rank tracking, keyword research, backlinks, alerts; own data and API keys.",
+  "license_price": "open source (vendor claim, unchecked)",
+  "category": "marketing-growth",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "Search suggests it may be \"bisibility\" (AGPL-3.0 per third-party listing)"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "30e4b25a-49c4-5728-9d54-6db162a420ff",
+  "kind": "tool",
+  "name": "Opus Pro",
+  "urls": [],
+  "summary": "Cuts long videos into short clips.",
+  "license_price": "unknown",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "e59f1e2e-963b-53db-a390-be5ca999f23c",
+  "kind": "tool",
+  "name": "Adobe Speech Enhancement",
+  "urls": [],
+  "summary": "Makes voice recordings sound studio quality.",
+  "license_price": "unknown",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "ed22898c-09b7-5908-bbd6-6d802b77177a",
+  "kind": "tool",
+  "name": "OpenAI Whisper",
+  "urls": [],
+  "summary": "Speech to text.",
+  "license_price": "unknown",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
+ },
+ {
+  "doc_id": "7fdd1db6-85ed-552a-b381-94702f696b37",
+  "kind": "tool",
+  "name": "ElevenLabs",
+  "urls": [
+   "https://elevenlabs.io"
+  ],
+  "summary": "Text to speech and voice cloning.",
+  "license_price": "unknown",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-29"
  }
 ]
