@@ -4,20 +4,20 @@ A catalogue of AI tools, agent skills, repos and practical techniques collected 
 
 > Entries come from the public web and creator content. **verified** = checked against the project's own page or repo; **creator's claim** = repeated from the creator or vendor, not checked; finance, law, tax, crypto and health items are claims only and not advice. Not affiliated with any listed project.
 
-**666 tools and skills · 438 lessons · 119 unidentified teasers**
+**721 tools and skills · 454 lessons · 124 unidentified teasers**
 
 ## Groups
 
 | Group | Tools | Lessons |
 |---|---|---|
-| [AI & Code](groups/01-ai-code.md) | 237 | 187 |
-| [Media Production](groups/02-media-production.md) | 148 | 42 |
-| [Design](groups/03-design.md) | 79 | 32 |
-| [Business & Growth](groups/04-business-growth.md) | 118 | 114 |
+| [AI & Code](groups/01-ai-code.md) | 255 | 198 |
+| [Media Production](groups/02-media-production.md) | 160 | 44 |
+| [Design](groups/03-design.md) | 87 | 32 |
+| [Business & Growth](groups/04-business-growth.md) | 133 | 116 |
 | [Money & Law](groups/05-money-law.md) | 25 | 20 |
 | [Health & Body](groups/06-health-body.md) | 7 | 3 |
-| [Home & Life](groups/07-home-life.md) | 28 | 3 |
-| [Learning](groups/08-learning.md) | 16 | 19 |
+| [Home & Life](groups/07-home-life.md) | 28 | 4 |
+| [Learning](groups/08-learning.md) | 18 | 19 |
 | [Mindset & Culture](groups/09-mindset-culture.md) | 5 | 17 |
 | [Hobbies](groups/10-hobbies.md) | 3 | 1 |
 
@@ -25,14 +25,14 @@ A catalogue of AI tools, agent skills, repos and practical techniques collected 
 
 ## Categories
 
-- **AI & Code**: AI agents & automation (83), AI models & LLM tools (52), Coding & engineering (66), Data & analytics (5), Security & privacy (31)
-- **Media Production**: Video production (64), Motion graphics & animation (21), Audio production (10), Music production (12), Sound engineering & design (6), 3D & modelling (24), Photography & image editing (11), Film-making & storytelling (0)
-- **Design**: Image, graphic & brand design (9), Web & app design (43), Game dev (26), Interior design & architecture (1)
-- **Business & Growth**: Marketing & growth (20), Content creation & creator economy (14), Sales & outreach (8), Product & startups (5), Writing & copywriting (6), Freelancing & remote work (5), Public speaking & communication (0), Small business operations (7), Productivity & utilities (53)
+- **AI & Code**: AI agents & automation (91), AI models & LLM tools (54), Coding & engineering (72), Data & analytics (6), Security & privacy (32)
+- **Media Production**: Video production (74), Motion graphics & animation (22), Audio production (10), Music production (12), Sound engineering & design (6), 3D & modelling (25), Photography & image editing (11), Film-making & storytelling (0)
+- **Design**: Image, graphic & brand design (9), Web & app design (48), Game dev (28), Interior design & architecture (2)
+- **Business & Growth**: Marketing & growth (24), Content creation & creator economy (15), Sales & outreach (9), Product & startups (5), Writing & copywriting (7), Freelancing & remote work (5), Public speaking & communication (0), Small business operations (8), Productivity & utilities (60)
 - **Money & Law**: Finance & investing (23), Law (1), Indian tax, GST & government services (0), Crypto & web3 (1), Real estate & property (0)
 - **Health & Body**: Health & medical (1), Fitness & nutrition (3), Mental health & habits (3)
 - **Home & Life**: Cooking & food (1), Travel (2), DIY & home repair (0), Cars, bikes & EVs (0), Home automation & smart home (4), Fashion, grooming & style (0), Parenting & relationships (0), Gardening & farming (0), Pets & animals (0), Events & wedding planning (0), Hardware & electronics (21)
-- **Learning**: Learning, careers & languages (9), Exams & study (4), Science, maths & tech explainers (3), History, geography & general knowledge (0)
+- **Learning**: Learning, careers & languages (11), Exams & study (4), Science, maths & tech explainers (3), History, geography & general knowledge (0)
 - **Mindset & Culture**: Mindset & philosophy (0), Spirituality & Indian knowledge (5)
 - **Hobbies**: Art & drawing (0), Musical instruments & singing (0), Sports & athletics (0), Chess & strategy games (3)
 

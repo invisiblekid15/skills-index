@@ -32,6 +32,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **Board exam paper-matching website**: Site that compares an AI-generated sample paper to the real board paper; the site is not named.
 - **builtin.code skill pack**: Claimed pack of Claude Code skills that turn one sentence into code-drawn physics and particle simulation videos (photo-finish race, candy crusher, 2,566-bead particle series) for short-form content. Access only by commenting PACK for a DM.
 - **Canvas assignment organiser app (name garbled)**: Third-party software that students connect to Canvas to list upcoming assignments; name could not be recovered.
+- **ChatGPT "dot" (name unclear)**: Create a personal dot in ChatGPT sidebar that researches viral posts each morning; claimed separate quota.
 - **ChatGPT photo-edit prompt styles (aitools338)**: Teaser for four ChatGPT photo-edit styles: Doll House, Giant Flower, Mini Me and Liquid Aura. Full prompts are only in the creators broadcast channel.
 - **Claude AI animation skill (aispykartik)**: Claimed Claude skill that turns text into animation in 10 styles with no After Effects; the link is shared only by comment. The creator elsewhere lists 15 styles, so the claim is unreliable.
 - **Claude animation skill promoted by aispykartik**: Unidentified Claude skill promoted by a creator that claims to turn a text description into motion-graphics or animated videos without After Effects, in styles like claymation, pixel art, neon glow and stained glass. No name or repo given.
@@ -44,6 +45,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **Cold-email agent product (name garbled)**: Cold-email agent product recommended in a talk on agentic workflows simplifying cold-email operations; name unclear (heard as "drop bot" or "workforce").
 - **Comment-to-DM tool "Super Profile" (likely SuperProfile)**: Creator teaches comment-to-DM automation where a keyword comment makes the tool auto-DM a link, plus a follow-up DM. Tool heard as Super Profile, probably SuperProfile (superprofile.bio); unconfirmed.
 - **Dejargon**: Claimed routing, permissions and job-log layer that sits above AI agents; promotional only, nothing independent found.
+- **Documentary-short Claude skill (unnamed)**: Skill encoding hook, one-subject structure, no dead air, open loops, cinematic narration with word-by-word subtitles.
 - **ESP32 Flipper Zero-style handheld (unnamed)**: Unnamed DIY ESP32 handheld with a 3D-printed case, pitched as a cheaper Flipper Zero alternative (wifi deauth, bluetooth spam, rubber-ducky). Project name and repo unknown.
 - **Exam-prep planner site (name not given)**: Website tool said to build a timed study plan from uploaded slides, an exam date and a target grade. Site name not stated.
 - **Faceless Shorts formula skill**: Claude skill claimed to turn a topic into script, voice, maps and animation for faceless shorts, based on a pattern from 36 videos: a childhood fear, a question title and a shocking hook in 3 seconds. Skill not identified.
@@ -117,7 +119,10 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **Vekera**: Tool shown displaying molecular structures side by side and computing molecular properties; could not be identified online.
 - **Video editing learning playlist teaser (dhruv.nankani_)**: Teaser promising a curated playlist for learning video editing (software, cutting and pacing, storytelling, motion graphics); the videos are hidden behind a comment.
 - **Video-editing effect teaser (creator_lucky1)**: Video-editing effect clip with no tool or technique named. It only teases a tutorial if viewers follow the account and comment 'Tutorial'.
+- **Viral-formula video skill (unnamed)**: Claude skill that applies a fear + question title + hook + open-loop formula; mentions ElevenLabs.
 - **Viral-video analysis and rewrite Claude skills (unnamed)**: Two free open-source Claude Code skills that take a viral Reel link, pull frames, transcript and on-screen text, explain why it blew up (hook, structure), rewrite it in your voice, and score and rewrite weak hooks. Neither skill was identified.
 - **W1Privé app**: App with a referral code; purpose not identified.
 - **Website design-inspiration search API for Claude ("taste")**: Claimed service that searches a library of real well-designed sites and returns notes on colours, type and style for Claude to use when building a site. Product name not found; related to taste-skill and DesignTaste only by guess.
 - **Week in Rewind (Claude plugin)**: Claude plugin announced by @plugins_for_claude that claims to recap your recorded computer activity with chosen dates, tone and focus and an optional kind roast. No repo or listing found.
+- **Well-Kept Secrets**: Interactive learning website on encryption, HTTPS, Bitcoin, power grid and AI security.
+- **Zelva-style camera skill (unnamed, v3)**: Claude skill claimed from studying 14 videos / 586 camera moves; consistent character and light.

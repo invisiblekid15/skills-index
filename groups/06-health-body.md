@@ -17,7 +17,7 @@ _Claims only: summaries are the creators' claims, not advice._
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **GymMane (InlitX/GymMane)** | 2,772 | Free, offline, open-source Android gym log: muscle body-map session builder, rest timer, personal records, strength curves with estimated 1RM, 500+ exercises, and import from Hevy, Strong, JEFIT and FitNotes. No account, ads or internet permission (per the repo). | GPL-3.0; 2,522 stars (2026-12-14) | verified | [link](https://github.com/InlitX/GymMane) |
+| **GymMane (InlitX/GymMane)** | 2,812 | Free, offline, open-source Android gym log: muscle body-map session builder, rest timer, personal records, strength curves with estimated 1RM, 500+ exercises, and import from Hevy, Strong, JEFIT and FitNotes. No account, ads or internet permission (per the repo). | GPL-3.0; 2,522 stars (2026-12-14) | verified | [link](https://github.com/InlitX/GymMane) |
 | **Carbamide Forte Vegan Protein** | — | Plant protein supplement advertised with pea and brown rice protein, digestive enzymes, vitamins and minerals; all effects are seller claims only. | unknown | creator's claim | — |
 | **Isopure Zero Carb whey protein isolate** | — | Whey protein isolate powder marketed as zero carb, zero sugar and lactose free; nutrition claims are the seller's. | unknown | creator's claim | [link](https://theisopurecompany.com/product/isopurezerocarb.html) |
 

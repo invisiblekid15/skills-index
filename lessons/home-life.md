@@ -10,4 +10,5 @@
 ## Hardware & electronics
 
 - **Reading PLC Instruction List (IL) and Siemens STL**: How to read the accumulator-based IL language used by legacy PLCs: load, logic ops, store, timers, jumps, and how Siemens STL differs.
+- **Reality GPT**: Wearable AI assistant concept with AR glasses based on NReal Air, bracelet and necklace variants.
 - **Why consumer RAM prices are rising (AI demand)**: Claim: AI labs and data centres sign long-term DRAM supply deals at volumes consumers cannot match; with few DRAM makers, the demand shift reprices the whole market, making consumer RAM price rises structural.

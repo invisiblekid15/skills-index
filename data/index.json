@@ -20258,5 +20258,1198 @@
   "claims_only": false,
   "facts": [],
   "date": "2026-12-29"
+ },
+ {
+  "doc_id": "2020fc03-d241-5f05-8101-708de978682f",
+  "kind": "guide",
+  "name": "Kimi K3 vs Claude cost-per-task (Artificial Analysis benchmark)",
+  "urls": [],
+  "summary": "Claims the cheaper Kimi K3 averaged $10.57 per finished task with more turns than the pricier model.",
+  "license_price": "",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "K3 $3/$15 per M tokens",
+   "Benchmark scores 1574 vs 1543"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "f2c6ec36-8ae4-52f3-a8ce-ee0a8fbfcb41",
+  "kind": "tool",
+  "name": "Pixabay",
+  "urls": [
+   "https://pixabay.com"
+  ],
+  "summary": "Free SFX, b-roll",
+  "license_price": "Free",
+  "category": "content-creator-economy",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "3a13f723-a479-5567-b3a3-72ee5462b92d",
+  "kind": "tool",
+  "name": "OSIRIS AI Live",
+  "urls": [],
+  "summary": "Website for viewing live public cameras",
+  "license_price": "unverified",
+  "category": "productivity-utilities",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "b4bbbbd8-6406-57da-801e-9486a6979be7",
+  "kind": "tool",
+  "name": "taste-skill (Leonxlnx)",
+  "urls": [],
+  "summary": "Anti-AI-slop design skill.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "734c1b08-68c2-5234-8d84-b4f0d5af0e8e",
+  "kind": "tool",
+  "name": "3D Premium Website Development Course",
+  "urls": [],
+  "summary": "600+ prompts, recorded course (seller ad).",
+  "license_price": "paid",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "3d010cd5-3832-5c37-b3b2-f4e771e9ccb9",
+  "kind": "tool",
+  "name": "OpenGame",
+  "urls": [
+   "https://github.com/nexu-io/opengame"
+  ],
+  "summary": "25 playable games with code.",
+  "license_price": "",
+  "category": "game-dev",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "6e6c78b2-d5e9-55e8-91db-946a95e7f186",
+  "kind": "guide",
+  "name": "Claude Code v2.1.332: skills from MCP servers (beta)",
+  "urls": [
+   "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+  ],
+  "summary": "Skills served by MCP servers appear in the slash menu as server:skill.",
+  "license_price": "n/a",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Tap-mode voice dictation holds mic 60s (was 15s)",
+   "Monthly recap out of beta",
+   "Artifacts installable as desktop apps (beta)"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "01541d64-9e8b-5ff7-b711-9de74232cfdd",
+  "kind": "guide",
+  "name": "Claude Code v2.1.347: rm guard and auto-mode allow prompt",
+  "urls": [
+   "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+  ],
+  "summary": "Refuses rm of home/whole disk/top-level system folders, even in scripts.",
+  "license_price": "n/a",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Ctrl-X then Y always allow, Ctrl-X then O allow once",
+   "No overwriting of unread saved memories"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "555e0ff7-4910-5640-a1f4-ac0742be6c3e",
+  "kind": "guide",
+  "name": "Claude Code v2.1.336: freeze fix and status line change",
+  "urls": [
+   "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+  ],
+  "summary": "Fixes freeze on thousands-of-lines edits; Ctrl+O shows whole diff; /help gets search.",
+  "license_price": "n/a",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Fix for 2.1.335 stall regression",
+   "Anthropic and eight companies back NIST PQC migration"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "75d45438-67e2-554b-84c8-c0da3a2fe364",
+  "kind": "guide",
+  "name": "Claude Code v2.1.326: resume fixes and tighter Bash permissions",
+  "urls": [
+   "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+  ],
+  "summary": "Many fixes; some Bash/cp/mv commands now ask or are refused; sandbox blocks some home folders.",
+  "license_price": "n/a",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Anthropic text watermark on Opus 4.6/4.5, Sonnet 4.5, Haiku 4.5 on supported platforms"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "0b08cce3-04d6-51c1-bfc8-f26deb842dd4",
+  "kind": "tool",
+  "name": "Byte Sized Algorithms",
+  "urls": [
+   "https://bytesizedalgorithms.com/"
+  ],
+  "summary": "Browser-based visual course on data structures and algorithms: animated step-by-step lessons with code.",
+  "license_price": "Freemium; some lessons free, lifetime access paid (sources disagree on counts)",
+  "category": "learning-careers-languages",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "About 86 lessons (14-15 chapters per differing listings)",
+   "Covers stacks, linked lists, trees, graphs, DP, greedy, Big O"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "9425f1ce-1426-5023-923a-c336eeb139e0",
+  "kind": "guide",
+  "name": "Audit prompt: which database does my coding agent connect to",
+  "urls": [],
+  "summary": "Prompt for Lovable/Cursor/Claude Code to list DB connection and permissions without changes.",
+  "license_price": "free",
+  "category": "security-privacy",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Use dev copy; keep agent keys from deleting tables"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "faedf863-5b57-51fa-85b1-9776f6c08d0a",
+  "kind": "tool",
+  "name": "Undetectable AI",
+  "urls": [
+   "https://undetectable.ai"
+  ],
+  "summary": "AI text humanizer marketed to bypass AI detectors.",
+  "license_price": "Paid plans; API from about $29/month per third-party listing",
+  "category": "ai-models-llm-tools",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Company says its only site is undetectable.ai",
+   "Originality.ai test found humanized text still flagged by some detectors"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "1735f723-5885-5ac6-b4b0-629880a39a8b",
+  "kind": "guide",
+  "name": "TikTok Effect House (Generative AI / Asset Studio)",
+  "urls": [],
+  "summary": "TikTok's AR effect creation tool with text-prompt asset generation.",
+  "license_price": "unknown",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Workflow: Effect House, new project, Asset Studio, text prompt"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "b98292e9-4aed-56c6-a7a1-b19f4be77d8a",
+  "kind": "guide",
+  "name": "Reality GPT",
+  "urls": [],
+  "summary": "Wearable AI assistant concept with AR glasses based on NReal Air, bracelet and necklace variants.",
+  "license_price": "unknown",
+  "category": "hardware-electronics",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "6caa1990-80de-565f-8997-6d6d4aee7a04",
+  "kind": "guide",
+  "name": "Swagbucks",
+  "urls": [],
+  "summary": "Rewards site paying for surveys and videos.",
+  "license_price": "unknown",
+  "category": "freelancing-remote-work",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Claimed: Rs 500-2000"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "63ac177d-1c6d-5a51-ae9d-3cf0d9d03933",
+  "kind": "guide",
+  "name": "Toluna Pulse",
+  "urls": [],
+  "summary": "Survey app.",
+  "license_price": "unknown",
+  "category": "freelancing-remote-work",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Claimed: about Rs 1500"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "14e59176-67b2-5ab8-bf69-9ccf49070bf9",
+  "kind": "guide",
+  "name": "planning-with-files",
+  "urls": [
+   "https://github.com/OthmanAdi/planning-with-files"
+  ],
+  "summary": "Claude Code skill/plugin doing Manus-style persistent markdown planning in files so plans survive context loss; works with other agents too.",
+  "license_price": "MIT",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Install: /plugin marketplace add OthmanAdi/planning-with-files",
+   "Uses hooks that run automatically; review source before installing"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "a32dac6f-30e1-518d-86bb-0050f1f72368",
+  "kind": "tool",
+  "name": "Meta AI / Vibes video generation",
+  "urls": [
+   "https://www.meta.ai"
+  ],
+  "summary": "Free image-to-video and text-to-video in Meta AI app / Vibes, within an unpublished free usage limit.",
+  "license_price": "free with cap",
+  "category": "video-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "Limit size not published by Meta (secondary sources)"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "682d7543-60df-5e43-8de5-dc901ee20ba2",
+  "kind": "tool",
+  "name": "Arena (arena.ai) Video Arena",
+  "urls": [
+   "https://arena.ai"
+  ],
+  "summary": "Login-required battle mode where two anonymous video models answer one prompt and the user votes; clips about 5-8 s.",
+  "license_price": "free, daily cap (reported ~2/24h)",
+  "category": "video-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "Battle mode only, per secondary sources"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "d68d9753-b493-5f82-9707-10378826959e",
+  "kind": "tool",
+  "name": "YouTube Create / Shorts AI (Veo)",
+  "urls": [
+   "https://www.youtube.com"
+  ],
+  "summary": "YouTube Create app and Shorts offer Veo 3 Fast and Ingredients to Video for video makers.",
+  "license_price": "free (reported)",
+  "category": "video-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "Regional availability limited per secondary sources"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "dfa5127c-883d-54a6-9ee3-67422f9d73ba",
+  "kind": "tool",
+  "name": "Higgsfield AI",
+  "urls": [],
+  "summary": "Multi-model AI video generation platform.",
+  "license_price": "",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Already in index"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "a4c0ade9-fa15-5776-9afe-4343d454dcb1",
+  "kind": "tool",
+  "name": "Qwen AI (video editing)",
+  "urls": [],
+  "summary": "Listed as a free AI video-editing tool (unverified).",
+  "license_price": "",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Qwen entries already in index"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "0383c32a-8003-5bfb-93c0-eab2789fca0b",
+  "kind": "tool",
+  "name": "InShot",
+  "urls": [
+   "https://play.google.com/store/apps/details?id=com.camerasideas.instashot",
+   "https://apps.apple.com/app/inshot-video-editor/id997362197"
+  ],
+  "summary": "Mobile video editor with trending fonts and effects.",
+  "license_price": "free with watermark; Pro ~$4.99/mo, $19.99/yr, $49.99 lifetime (secondary, US)",
+  "category": "video-production",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [
+   "No official price page found"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "4a7ed468-169d-5c3d-ab1f-ed89ce599787",
+  "kind": "guide",
+  "name": "ChatGPT storyboard to Gemini video workflow",
+  "urls": [],
+  "summary": "Prompt 1 (ChatGPT): \"Turn this photo into a 16-shot storyboard for my video edit, with cuts every second.\" Prompt 2 (Gemini): \"Animate this storyboard into a cinematic video, changing shots every second.\"",
+  "license_price": "free tiers (unverified)",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "f6f7f4d5-8ded-5a08-bae1-2b22b0c9c141",
+  "kind": "guide",
+  "name": "Claude weekly-limit saving habits",
+  "urls": [],
+  "summary": "Five habits from Anthropic help pages to make the weekly limit last; Claude Code shares the same limit.",
+  "license_price": "",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "5-hour and weekly limits on Pro/Max"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "eb166fc8-c119-5be8-9c71-e712ebab7719",
+  "kind": "tool",
+  "name": "Autonomous AI Automation (course)",
+  "urls": [],
+  "summary": "Course by aiautomation.cc; Module 2 covers turning AI-assisted work into cron-triggered Claude routines.",
+  "license_price": "paid (link in bio, price unknown)",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Example: daily 7 AM scan of meeting notes creating project-board tasks"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "f8a4e87d-a07f-5ec4-949e-f11be8bb336f",
+  "kind": "tool",
+  "name": "Awesome (sindresorhus/awesome)",
+  "urls": [
+   "https://github.com/sindresorhus/awesome"
+  ],
+  "summary": "Meta-list of curated \"awesome\" lists across many topics.",
+  "license_price": "open source (repo)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Star counts reported ~450k-540k depending on source"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "2922b1ce-4d03-5d55-9f37-1f31c73e8e81",
+  "kind": "tool",
+  "name": "AI Job Search (Claude Code commands)",
+  "urls": [],
+  "summary": "Claude Code commands from profile to tailored application, tracking, skill gaps and interview prep.",
+  "license_price": "open source",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Towards AI roundup attributes the 69-application result to a repo called ai-job-search, not career-ops",
+   "Exact repo URL not confirmed"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "365dda18-b7f9-5080-a295-cba3d5002c19",
+  "kind": "tool",
+  "name": "CapCut Web Video Studio Skills: One-Take Food Ad, Ingredient-to-Product Storyteller",
+  "urls": [],
+  "summary": "Preset AI ad styles in CapCut Web Video Studio that turn uploaded photos into a video.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Found under Video Studio > Skills"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "a9b928b1-2e40-5730-98be-a5c2ebb529a7",
+  "kind": "tool",
+  "name": "Kling 4.5 Preview (CapCut Web)",
+  "urls": [],
+  "summary": "AI video model in CapCut Web; 480p draft mode, 1080p final, up to 45 s.",
+  "license_price": "from ~$0.05/s on first-month Ultra offer (claim)",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Coming soon",
+   "16,000 input token limit claimed"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "77739746-03d8-5232-a052-82606609d5fa",
+  "kind": "guide",
+  "name": "Quixel Megascans on Fab",
+  "urls": [
+   "https://www.fab.com"
+  ],
+  "summary": "Library of photogrammetry 3D scans, free on Fab again as of Nov 2026 per press coverage; check license for commercial use.",
+  "license_price": "free (press-reported)",
+  "category": "3d-modelling",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Free through Fab, permanent per press",
+   "Refund to Epic balance for purchases after Jan 2025",
+   "Requires Epic account"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "61556f10-8c14-550b-b228-7bdd0e99e87c",
+  "kind": "tool",
+  "name": "Ludo AI",
+  "urls": [
+   "https://ludo.ai"
+  ],
+  "summary": "AI game ideation/concept/pre-production platform that generates a GDD.",
+  "license_price": "",
+  "category": "game-dev",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Start new generation, enter idea, pick concept, produce GDD"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "69c5ed65-bac3-5374-a5b7-da74c8f02dd2",
+  "kind": "guide",
+  "name": "NVIDIA NOCA (NVIDIA-Labs Open Computer Agent)",
+  "urls": [],
+  "summary": "Experimental Apache-2.0 toolkit for secure computer-use agents across desktop, browser, terminal; runs inside NVIDIA OpenShell with approval gates.",
+  "license_price": "Apache 2.0 (press-reported)",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Experimental, bring your own model/API",
+   "Release Dec 2026 (v0.0.1/0.0.2)",
+   "Reported OSWorld ~88-90.8% (sources differ)"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "9298b009-0816-5ff0-b75c-41a37f2404a6",
+  "kind": "tool",
+  "name": "Gemini Web2API",
+  "urls": [
+   "https://github.com/Sophomoresty/gemini-web2api"
+  ],
+  "summary": "Reverse-engineers the Gemini web frontend into an OpenAI-compatible API; several forks exist.",
+  "license_price": "MIT (Sophomoresty version, per search)",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Not authorized by Google; gray area of terms of service",
+   "'Unlimited' claim unverified"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "268354e4-9ae0-5de1-aa1c-fe123bff1548",
+  "kind": "tool",
+  "name": "Piper",
+  "urls": [
+   "https://github.com/rhasspy/piper"
+  ],
+  "summary": "Free offline neural text-to-speech for voiceovers.",
+  "license_price": "",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "713e29a2-7c94-55f7-a8eb-100c8d865211",
+  "kind": "tool",
+  "name": "Remotion Skills",
+  "urls": [],
+  "summary": "Agent skills that handle timing and animation for Remotion videos.",
+  "license_price": "",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "0eb9423d-1f56-54ae-b6f3-cfba6b2483d9",
+  "kind": "tool",
+  "name": "FFmpeg / HyperFrames / Remotion / GSAP / Faster Whisper / Auto-Editor",
+  "urls": [],
+  "summary": "Already in index.",
+  "license_price": "",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "9bf2bba0-e457-56cd-b0fd-735cb0855391",
+  "kind": "tool",
+  "name": "ADHD Task Helper",
+  "urls": [],
+  "summary": "Claude plugin that finds one manageable first action, sorts brain dumps and resumes interrupted work.",
+  "license_price": "open source (claim)",
+  "category": "productivity-utilities",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "11cbb4ff-3ddb-599b-8c15-161d48b02012",
+  "kind": "tool",
+  "name": "Contact Follow-Up Tracker",
+  "urls": [],
+  "summary": "Claude plugin logging contacts, encounters and confirmed promises in Google Drive; answers 'who do I owe?'.",
+  "license_price": "open source (claim)",
+  "category": "sales-outreach",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "70fef87c-3471-5732-8ccd-6347ac8393fa",
+  "kind": "tool",
+  "name": "Generate Financial Dummy Data",
+  "urls": [],
+  "summary": "Claude plugin that builds test grant records or import files through conversation.",
+  "license_price": "open source (claim)",
+  "category": "data-analytics",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "8edf5a55-5ff5-5033-8046-fe0f7c855381",
+  "kind": "tool",
+  "name": "Friday Sprint Summary",
+  "urls": [],
+  "summary": "Claude plugin that posts weekly Completed/In Progress/Carried summaries and optional KPI canvas to client Slack channels.",
+  "license_price": "open source (claim)",
+  "category": "small-business-operations",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "6ee1efc8-4df1-5b8b-b2ed-dc50d480a692",
+  "kind": "tool",
+  "name": "Plain English Editor",
+  "urls": [],
+  "summary": "Claude plugin that rewrites or reviews text for clarity, cutting filler and jargon.",
+  "license_price": "open source (claim)",
+  "category": "writing-copywriting",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "ca74a626-e16c-54ac-96b1-f57fb9acbf3b",
+  "kind": "tool",
+  "name": "NVIDIA SkillEvaluator",
+  "urls": [
+   "https://github.com/NVIDIA/SkillEvaluator"
+  ],
+  "summary": "Framework with 500+ static rules, keyless quality-check, harness check, dedup and live evaluation, plus CI templates.",
+  "license_price": "Apache 2.0",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "pip install skillevaluator (Python 3.12-3.14)",
+   "Experimental, community-supported",
+   "Grades writing, not usefulness"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "15f45bbb-35d0-56fe-bbd9-60d05a316f4f",
+  "kind": "tool",
+  "name": "Tencent LoopForge",
+  "urls": [
+   "https://github.com/Tencent/LoopForge"
+  ],
+  "summary": "Self-hosted workspace with LOOP workflows, human approval gates, roles, run history; supports Claude Code, Codex, CodeBuddy.",
+  "license_price": "MIT",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Run ./start.sh (Docker); demo needs no key",
+   "v0.4.0, some parts CodeBuddy-only",
+   "Default port 8090"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "c3c43a8e-5adb-5299-bdd3-e86c89e867a9",
+  "kind": "tool",
+  "name": "Hyprland",
+  "urls": [
+   "https://hypr.land"
+  ],
+  "summary": "Dynamic tiling Wayland compositor with animations and plugin manager.",
+  "license_price": "open source (BSD-3 per project)",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Not yet 1.0, fast-moving"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "f8032b92-b0d3-5e41-b453-cb3bea4593de",
+  "kind": "tool",
+  "name": "nvm (Node Version Manager)",
+  "urls": [
+   "https://github.com/nvm-sh/nvm"
+  ],
+  "summary": "Per-project Node version switching via .nvmrc.",
+  "license_price": "MIT",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Pin version in .nvmrc, run nvm install",
+   "New terminals start on default version"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "ecabc4bc-148f-5c66-a5db-045e45fc48cd",
+  "kind": "tool",
+  "name": "Ruff",
+  "urls": [
+   "https://github.com/astral-sh/ruff"
+  ],
+  "summary": "Fast Python linter and formatter.",
+  "license_price": "MIT",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "uv tool install ruff@latest",
+   "ruff check --fix",
+   "Python stdlib: Flake8 91.6 s vs Ruff 0.98 s (claim)"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "5c1be47f-5a01-5eef-b284-0cebd5cac0dd",
+  "kind": "tool",
+  "name": "Codex Security (openai/codex-security)",
+  "urls": [
+   "https://github.com/openai/codex-security"
+  ],
+  "summary": "Application security harness to find, validate and fix vulnerabilities; CLI, SDK and GitHub Action.",
+  "license_price": "Apache 2.0; API-key scans billed",
+  "category": "security-privacy",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "npm install -g @openai/codex-security; cs login",
+   "cs scan . --diff origin/main",
+   "Needs Node 22.13+ and Python 3.10+"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "5205e76d-1e6e-5259-a620-9331fbfc18ce",
+  "kind": "tool",
+  "name": "mobile-agent-testers",
+  "urls": [
+   "https://github.com/pierridotite/mobile-agent-testers"
+  ],
+  "summary": "GitHub template/Claude Code plugin that assigns Claude Code agents with personas to iOS Simulators/Android emulators via GitHub Actions and produces bug reports with screenshots.",
+  "license_price": "MIT (per third-party summaries); costs Claude usage, about $0.15-0.55 per phone per README summaries",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Personas defined in personas.json (device, OS version, language, dark mode)",
+   "Reported run: 4 agents found 9 of 11 planted bugs"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "17aa01e0-6b08-5de3-807a-b502368a9385",
+  "kind": "tool",
+  "name": "awesome-llm-apps",
+  "urls": [
+   "https://github.com/Shubhamsaboo/awesome-llm-apps"
+  ],
+  "summary": "Curated collection of 100+ open-source LLM, AI agent and RAG applications with runnable source.",
+  "license_price": "Apache-2.0 (per Ecosyste.ms listing); per-project licences may differ",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Starter apps run with Streamlit (e.g. ai_travel_agent)",
+   "Includes MCP agents, chat-with-X, fine-tuning examples"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "9b8e0be0-4b01-5f7d-9417-21045ec9a5af",
+  "kind": "unidentified",
+  "name": "Well-Kept Secrets",
+  "urls": [],
+  "summary": "Interactive learning website on encryption, HTTPS, Bitcoin, power grid and AI security.",
+  "license_price": "",
+  "category": "security-privacy",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "a56e5033-c729-5758-901b-acaa4b7f4683",
+  "kind": "tool",
+  "name": "Jasper AI",
+  "urls": [
+   "https://www.jasper.ai"
+  ],
+  "summary": "AI writing tool for marketing/ad copy.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "450a7184-3ddb-5f56-b246-4d7f15b0c689",
+  "kind": "tool",
+  "name": "Sora",
+  "urls": [
+   "https://sora.com"
+  ],
+  "summary": "OpenAI text-to-video generator.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "2a6f7f47-d338-59db-bdb2-bc6cea419c4f",
+  "kind": "tool",
+  "name": "Canva AI",
+  "urls": [
+   "https://www.canva.com"
+  ],
+  "summary": "AI design features in Canva.",
+  "license_price": "",
+  "category": "marketing-growth",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "299f4a5a-cc6a-5f97-8625-e3ccec40c769",
+  "kind": "tool",
+  "name": "ProjectionLab",
+  "urls": [
+   "https://projectionlab.com"
+  ],
+  "summary": "Web financial-planning simulator for retirement/FIRE, taxes and what-if scenarios.",
+  "license_price": "Freemium (one-time or subscription)",
+  "category": "productivity-utilities",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "Founded by Kyle Nolan, 2021",
+   "Does not link to real accounts",
+   "Company says not a complete financial plan"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "f80fa491-64e7-5db6-9a04-5fbaa47ebf81",
+  "kind": "tool",
+  "name": "Osiris.io (name uncertain)",
+  "urls": [],
+  "summary": "All-in-one marketing platform for small budgets; name may be mis-transcribed.",
+  "license_price": "",
+  "category": "productivity-utilities",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "497b2d3b-a72d-5dd9-95c4-927b44e83a05",
+  "kind": "tool",
+  "name": "Bibli-AI Keyboard",
+  "urls": [],
+  "summary": "Mobile keyboard with AI writing for emails, tweets and posts.",
+  "license_price": "",
+  "category": "productivity-utilities",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "76ce1bcc-90c3-5aee-baf5-3b3c6f8e3952",
+  "kind": "tool",
+  "name": "Physika",
+  "urls": [
+   "https://github.com/voyager-so/physika"
+  ],
+  "summary": "Open-source physics engine and Blender add-on (rigid bodies, fracture, cloth, smoke, fire, liquid); install zip from Releases, press Bake in Scene Properties.",
+  "license_price": "Engine MIT or Apache-2.0, Blender add-on GPL-3.0; GitHub reports license NOASSERTION",
+  "category": "3d-modelling",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "GitHub repo voyager-so/physika, about 953 stars, pushed 2026-12-30",
+   "Needs Blender 4.5+; v0.2.1 CPU only",
+   "145,408 dominoes 2m14s vs 49m04s is the authors own benchmark, not independently checked"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "03f539f1-6418-512d-a81e-fe6e922ea040",
+  "kind": "tool",
+  "name": "Glint",
+  "urls": [
+   "https://github.com/shadijhade/glint"
+  ],
+  "summary": "Native Rust file explorer for Windows with folder sizes, disk-usage map, instant search, tabs, dual pane and archives opened like folders.",
+  "license_price": "MIT; free",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "About 801 stars, pushed 2026-12-30",
+   "Windows 10/11 64-bit; installer not code-signed yet, Microsoft Store copy is signed"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "8d890636-defa-5413-ade6-33ecf37e6de8",
+  "kind": "tool",
+  "name": "Simpler",
+  "urls": [
+   "https://github.com/lucarodolfi1970/Simpler",
+   "https://www.rodluc.com/simpler/en/"
+  ],
+  "summary": "Free GPL-3.0 architecture, interior and landscape rendering app; imports FBX, OBJ, glTF, USD; paint vegetation, sun, weather; bundles Blender 5.2.",
+  "license_price": "GPL-3.0, no paid tier; optional AI extras use own paid keys",
+  "category": "interior-architecture",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "GitHub about 53 stars, pushed 2026-12-17",
+   "646 MB download; NVIDIA RTX recommended, AMD/Intel untested"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "43062b0e-5d4e-5846-aaef-4bf1b1444404",
+  "kind": "tool",
+  "name": "Microsoft PowerToys",
+  "urls": [
+   "https://github.com/microsoft/PowerToys"
+  ],
+  "summary": "Free Microsoft utility collection for Windows incl. File Locksmith, Text Extractor (Win+Shift+T), FancyZones window layouts.",
+  "license_price": "MIT; free",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "About 143k stars, pushed 2026-12-30",
+   "Separate install from Microsoft Store or GitHub; not built into Windows"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "95aa4f46-8b9a-571e-83ea-78f51a1a081b",
+  "kind": "unidentified",
+  "name": "Zelva-style camera skill (unnamed, v3)",
+  "urls": [],
+  "summary": "Claude skill claimed from studying 14 videos / 586 camera moves; consistent character and light.",
+  "license_price": "",
+  "category": "motion-graphics-animation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Not affiliated with Zelva Studio"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "e2402dd9-28f7-5724-bd91-f3521d387e97",
+  "kind": "unidentified",
+  "name": "Viral-formula video skill (unnamed)",
+  "urls": [],
+  "summary": "Claude skill that applies a fear + question title + hook + open-loop formula; mentions ElevenLabs.",
+  "license_price": "",
+  "category": "content-creator-economy",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Claims 6 tricks behind 48M+ views"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "a1f24516-f0ea-54ed-bef6-182aa8f593d7",
+  "kind": "unidentified",
+  "name": "Documentary-short Claude skill (unnamed)",
+  "urls": [],
+  "summary": "Skill encoding hook, one-subject structure, no dead air, open loops, cinematic narration with word-by-word subtitles.",
+  "license_price": "",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "50600b85-6077-513a-b742-755d001c3302",
+  "kind": "tool",
+  "name": "ink-story-shorts",
+  "urls": [],
+  "summary": "Claude skill invoked as /ink-story-shorts [topic] [length]; draws frames in code (no image or video model) and uses ElevenLabs voice via connector.",
+  "license_price": "",
+  "category": "motion-graphics-animation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Part 2 promised with real video generation"
+  ],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "87569578-44a2-5494-a135-3ca202375b5b",
+  "kind": "guide",
+  "name": "Agentic AI from Scratch (Building AI Systems, YouTube)",
+  "urls": [],
+  "summary": "Free lesson series on building agents in Python; link in bio, not seen.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "7a1907e1-ac06-59e8-bef1-597e899a9162",
+  "kind": "tool",
+  "name": "/teach",
+  "urls": [],
+  "summary": "Builds personalised lessons and cheat sheets on a topic.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "399b0ef2-831c-5364-a4fc-97a80d1eeab6",
+  "kind": "tool",
+  "name": "/anatomy",
+  "urls": [
+   "https://github.com/wheresryan22/anatomy"
+  ],
+  "summary": "Turns explanations into interactive diagrams (index has Anatomy, wheresryan22/anatomy).",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "1371529d-c3c4-514d-bd42-dd5dee3d8da7",
+  "kind": "tool",
+  "name": "canvas-design",
+  "urls": [
+   "https://github.com/anthropics/skills"
+  ],
+  "summary": "Anthropic skill making flyers and social images.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "6dd69b82-91cc-55d3-8e11-33c485ee989c",
+  "kind": "tool",
+  "name": "marketing-psychology",
+  "urls": [
+   "https://claudemarketplaces.com/skills/coreyhaines31/marketingskills/marketing-psychology"
+  ],
+  "summary": "Applies ~50 psychology principles to copy; coreyhaines31/marketingskills is the most-cited version.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "cf802678-7acf-5c92-a007-8d2a3ba0f83c",
+  "kind": "tool",
+  "name": "find-skills",
+  "urls": [
+   "https://github.com/vercel-labs/skills"
+  ],
+  "summary": "Finds and installs skills for a task; vercel-labs/skills.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "fbe341f9-b764-5db0-aca3-ea83e13e973a",
+  "kind": "tool",
+  "name": "taste-skill",
+  "urls": [
+   "https://github.com/Leonxlnx/taste-skill"
+  ],
+  "summary": "247 reference sites.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "2735cf7c-7b03-5455-b759-fc7d5e728fee",
+  "kind": "tool",
+  "name": "Emil Kowalski animation skill",
+  "urls": [],
+  "summary": "Apple-style motion rules; exact repo not verified.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "540e54e3-a3b8-5cfa-8c4a-2433b302f816",
+  "kind": "tool",
+  "name": "Playwright (Microsoft)",
+  "urls": [
+   "https://playwright.dev"
+  ],
+  "summary": "Lets Claude click through the site to test it.",
+  "license_price": "",
+  "category": "web-app-design",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2026-12-30"
+ },
+ {
+  "doc_id": "2b0350e6-5d52-5085-a9c8-605bb51a9374",
+  "kind": "unidentified",
+  "name": "ChatGPT \"dot\" (name unclear)",
+  "urls": [],
+  "summary": "Create a personal dot in ChatGPT sidebar that researches viral posts each morning; claimed separate quota.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Claimed: limits are widened for now"
+  ],
+  "date": "2026-12-30"
  }
 ]

@@ -14,6 +14,7 @@
 - **CapCut cartoon-face effect**: Day 3 of a Telugu CapCut series: add a cartoon face effect. The steps could not be recovered; only the topic is given.
 - **CapCut trending template trick**: Make trending photo videos in CapCut: open Templates, scroll to the trending template, tap Use Template, add photos and export. Untested creator workflow.
 - **Change AI video backgrounds in CapCut Web instead of regenerating**: Instead of regenerating a Seedance AI video when a client wants a new environment, import the footage into CapCut Web, use AI Edit with a prompt to replace the background while keeping the product and camera movement, then export. Saves generation credits.
+- **ChatGPT storyboard to Gemini video workflow**: Prompt 1 (ChatGPT): "Turn this photo into a 16-shot storyboard for my video edit, with cuts every second." Prompt 2 (Gemini): "Animate this storyboard into a cinematic video, changing shots every second."
 - **Cinematic look in CapCut with Warm Film filter and colour grading**: Add the Warm Film filter then adjust colour grading in CapCut for a cinematic look, shown with before and after. Exact slider values were not captured.
 - **Dreamina Marketing Studio ad-recreation workflow**: Claimed workflow: in Dreamina Marketing Studio pick a trending ad template from the Inspiration Library, upload your product and generate a version copying style, shots and pacing. Sponsored.
 - **Dreamina Seedance 2.0: storyboard to cinematic sequence**: Two techniques: use Omni Reference mode with an uploaded storyboard image and a prompt asking for a cinematic sequence with dynamic movement; or use first-and-last-frame mode with a comic panel as the start and a hero frame as the end. Works in a mobile browser.
@@ -57,6 +58,10 @@
 ## Sound engineering & design
 
 - **Add a layer underneath for a fuller sound**: Adding a layer underneath the main sound makes it smoother and fuller.
+
+## 3D & modelling
+
+- **Quixel Megascans on Fab**: Library of photogrammetry 3D scans, free on Fab again as of Nov 2026 per press coverage; check license for commercial use. ([link](https://www.fab.com))
 
 ## Photography & image editing
 
