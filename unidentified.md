@@ -15,6 +15,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **/video-clone (short-form video cloning)**: Claimed one-slash command: show it a video you love and it makes a new one in the same style. No tool named video-clone was found; closest candidate is reelmimic, which rebuilds pacing, shots and transitions of a reference video as a new 2D animation.
 - **11-skill Claude YouTube automation pack (unidentified)**: Skill pack advertised with 11 skills: viral-video script analysis and writing, thumbnail generation, finding dead air and slips with timestamps, comment replies, weekly posting plan, and genre trend analysis. The install link is DM-only after an emoji comment, so the repo was not found.
 - **7 Claude skills for real estate and YouTube agent teaser (aiagently)**: Creator lists '7 best Claude skills for real estate': Real Estate Growth Analyst, AI Lead Generation System, Referral Growth System, Speed to Lead, Website CRO Expert, AI Ads Manager, CRM Expert. Skills are generic titles offered by DM; a second creator post describes an unnamed GitHub AI team for…
+- **Agent Flow**: Visualises spawned sub-agents
 - **AI Agent Playbook**: Paid playbook for running paid-media campaigns with an AI agent; the promoter claims large cost reductions, unverified. Product name not confirmed.
 - **AI receptionist / voice agent for service businesses**: Market pattern from creator posts: an AI receptionist answers every inbound call 24/7 for law firms and home services, qualifies leads, books appointments, sends confirmations and follows up. No product is named; leads are collected by DM.
 - **AI website builder with 3D mode (unnamed)**: A website builder said to have a 3D mode that generates an interactive animated 3D site from one prompt; name not given.
@@ -25,6 +26,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **Apinex (free AI model gateway)**: A creator promotes "Apinex" (also heard as "Appinix") as a single-API-key gateway to about 15-23 free AI models (GPT-6 Luna, DeepSeek V4, GLM 5.3, Kimi K3) usable in Claude Code or Codex. No official site or docs were found.
 - **Application essay-checking tool (unnamed)**: Claimed free tool for checking application essays; its name was not captured.
 - **AppSend (App Store ban-risk checker, name uncertain)**: Tool name from a checklist of App Store ban risks; web search found no "AppSend". Closest is AppScend AI (iOS App Review risk scanner), a spelling guess only.
+- **Architecture Map**: Draws app architecture
 - **Ashura (AI agent with phone and laptop access)**: Teased AI agent that pairs with an Android phone via QR code and a companion app handling notifications, calls, messages (including reading WhatsApp), location and media controls. Its creator says it goes fully open source in a few days; no repo, site or release was found.
 - **Ashura (Shura, the Dark Wolf)**: Teased AI agent that runs a laptop: sees the screen, controls windows and apps, browses the web, manages files, runs code and git, and watches CPU/memory to act on crashes. Unreleased; only a social-media teaser exists.
 - **Bible Pal**: App said to hold you accountable to reading one Bible verse a day; not identifiable via web search.
@@ -44,6 +46,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **Claude skills for skill-finding, planning questions and browser QA (names not stated)**: A list recommends three unnamed Claude skills: one that finds other skills, one that asks questions before planning and one that acts as a browser QA agent. Only frontend-design is named.
 - **Cold-email agent product (name garbled)**: Cold-email agent product recommended in a talk on agentic workflows simplifying cold-email operations; name unclear (heard as "drop bot" or "workforce").
 - **Comment-to-DM tool "Super Profile" (likely SuperProfile)**: Creator teaches comment-to-DM automation where a keyword comment makes the tool auto-DM a link, plus a follow-up DM. Tool heard as Super Profile, probably SuperProfile (superprofile.bio); unconfirmed.
+- **Context Monitor**: Context fullness bar; 16K installs claimed
 - **Dejargon**: Claimed routing, permissions and job-log layer that sits above AI agents; promotional only, nothing independent found.
 - **Documentary-short Claude skill (unnamed)**: Skill encoding hook, one-subject structure, no dead air, open loops, cinematic narration with word-by-word subtitles.
 - **ESP32 Flipper Zero-style handheld (unnamed)**: Unnamed DIY ESP32 handheld with a 3D-printed case, pitched as a cheaper Flipper Zero alternative (wifi deauth, bluetooth spam, rubber-ducky). Project name and repo unknown.
@@ -72,6 +75,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **imager.com (said to show trending videos by topic)**: Creator names a site "imager.com" for finding trending videos by topic. No matching site was found; the name may be misheard.
 - **Inbox tidying AI-agent teaser (kiagenten_templates)**: German teaser about tidying your inbox with AI-agent automation; the method is gated behind commenting a keyword and no tool is named.
 - **iota mini (VST, unconfirmed)**: VST called 'iota mini', claimed by a creator as holding every kind of sound (808s, basses, bells, guitars, keys, drums) with 'angelic vibes'. A web search found no product page, so the name, vendor, URL and price are unconfirmed.
+- **Live Preview**: Phone preview of edits
 - **Local Jarvis voice assistant repo (candidate Ascendlabs-webs/jarvis)**: Candidate only: Mac/Windows voice assistant triggered by 'Hey Jev', using Fish Audio voice and OpenRouter keys. Repo not confirmed as the one shown.
 - **Loyal 6GB (ternary 27B GGUF model)**: Claimed ternary-weight (-1,0,+1) 27B open model in a single 6.16 GB GGUF; claimed tool-calling 75 and agentic 84.2. Web search found no "Loyal" model; closest unrelated hit is PrismML Ternary Bonsai 27B.
 - **Motion Tools 2 (After Effects plugin, vendor not named)**: Paid After Effects plugin used in a logo-reveal tutorial for quick anchor and easing tools. The creator does not name the vendor and no product called Motion Tools 2 was confirmed.
@@ -82,14 +86,17 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **PM interview-practice trainer (unnamed)**: Unnamed product-management interview-practice trainer offered by creator only by commenting a keyword to get a DM. No name or link was given. The creator's lesson: avoidable interview rejections come from lack of preparation, so rehearse real interview questions.
 - **Prayer Lock (app that blocks social apps until scripture time)**: App said to block social media until time is spent in scripture. Several apps share the name, so the product is unconfirmed.
 - **Prime Terminal**: Claimed free Bloomberg-terminal alternative with 111 tools (news, market depth, tanker tracking, bank research). Vendor claim only; no official page found.
+- **Prompt Cache Control**: Cache expiry countdown
 - **Quaithin (unclear name)**: Charts and dashboards site with a free plan named in a list of stock-research sites; the spelling is probably a speech-to-text error and no matching product was found.
 - **Quant platform for building option-pricing models (unnamed)**: Unnamed quant platform with paper search, an options-model builder, validation and live-trade steps; identity unconfirmed.
 - **QWEEN Gemstone Ombre jewellery**: Jewellery line by a brand called QWEEN using ruby and rubellite in layered pink tones; no official page could be found.
 - **Real Studio**: Claimed free Claude skill that turns one idea into a script, draws each scene as code, syncs word-level captions and renders an MP4 locally with zero video credits, run via /real. Needs ElevenLabs for voice. No repository found.
+- **Replica Skill**: Several GitHub "replica" skills match (albertirgi/replica scores UI clones on layout/style/pixels/motion; Jakeschincariol/replica-skill is a broader app-replication suite); exact owner unconfirmed.
 - **Retarget Baker (AssetBench, name unconfirmed)**: Promo for a browser tool that bakes Mixamo/BVH/FBX/VRMA animations onto a rigged GLB/FBX/VRM/Collada character. The vendor site does not list this name; probably the FBX Retarget Animation tool (inference).
 - **Ricks Clips-style stickman animation Claude skill (by caesarscales)**: Claimed free open-source Claude skill that makes stickman shorts from one prompt (story, voice, 3D animation, captions). No repo found; only a third-party page describing a Claude Code and Blender stickman pipeline.
 - **Scholar2B / ScholarToBe (scholarship listing platform)**: Platform said to list scholarships with amounts and deadlines. Name given inconsistently and no match found.
 - **Scribbly (handwritten answer marking app)**: App said to read handwritten work and mark it on the page, with follow-up questions. No matching official listing found.
+- **Secret Scanner**: Blocks commits leaking API keys
 - **Skagotchi agent pet**: A day-one build of an agent pet on a microcontroller and small screen; the project and parts could not be identified.
 - **Skill Maintenance plugin (Rachael Quisel, name unconfirmed)**: Source-text-only announcement of a plugin said to keep agent skills tested and report what works and what needs fixing. No plugin with this name was found; identity not confirmed.
 - **Skydive alternatives: Freefall and OpenSky**: Freefall and OpenSky are named as computer-control alternatives to OpenAI Skydive; web search found no repo for either, and OpenSky collides with the OpenSky flight-data network.
@@ -107,6 +114,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **The replica skill**: Unidentified skill named only as "the replica skill" in a video. Possibly related to website/app cloning tools like Craft Anything, but unconfirmed.
 - **Three controversial websites teaser (hidden.tools.ai)**: Teaser about three unnamed websites: modded apps and games, a large tools directory, and a movie/TV/anime streaming site. the creator warns of malware and legal risk.
 - **Top 10 Claude Code / Codex skills by GitHub stars (gated list)**: A creator ranks the top 10 Claude Code and Codex skills by GitHub stars, but the list is gated behind commenting "skill". Only #2 is named: Matt Pocock's skills repo, "Skills for Real Engineers".
+- **Ultra Think**: Self-critique reasoning
 - **Unidentified tool teaser A (inaccessible)**: Source whose content could not be read because it was behind a login wall. No author, tool name or repository was retrieved. Needs a screenshot or direct link to identify.
 - **Unidentified tool teaser B (inaccessible)**: Source whose content could not be read because it was behind a login wall. No author, tool name or repository was retrieved. Needs a screenshot or direct link to identify.
 - **Unnamed Chrome extension for recreating an existing website**: Promo for a Chrome extension that opens an existing website and recreates its layout as a starting point. The extension is never named (DM-gated), so it could not be identified. Recreating sites may raise copyright and trademark issues.

@@ -2,22 +2,25 @@
 
 > Entries come from the public web and creator content. **verified** = checked against the project's own page or repo; **creator's claim** = repeated from the creator or vendor, not checked; finance, law, tax, crypto and health items are claims only and not advice. Not affiliated with any listed project.
 
-18 tools and skills · 19 lessons ([lessons](../lessons/learning.md))
+21 tools and skills · 20 lessons ([lessons](../lessons/learning.md))
 
 
 ## Learning, careers & languages
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **Zapply Internships-2027** | 5,356 | GitHub list of 2027 tech and software-engineering internships for students (US focus), auto-refreshed, with tables per category showing company, role, location, posted date and visa-sponsor tag. | — | verified | [link](https://github.com/zapplyjobs/Internships-2027) |
+| **Zapply Internships-2027** | 5,357 | GitHub list of 2027 tech and software-engineering internships for students (US focus), auto-refreshed, with tables per category showing company, role, location, posted date and visa-sponsor tag. | — | verified | [link](https://github.com/zapplyjobs/Internships-2027) |
 | **Codedex** | 199 | Gamified browser-based learning platform for beginners (Python, HTML/CSS, JS, SQL, Git, etc.) with hands-on projects; open-source project catalog on GitHub. | Free tier limited; full library via paid Club subscription (about $10-19/month per third-party sources, unverified) | creator's claim | [link](https://www.codedex.io) [link2](https://github.com/codedex-io/projects) |
+| **AI Foundations Claude tutorial (YouTube)** | — | 49-min full Claude tutorial. | free | creator's claim | — |
 | **AI Job Search (Claude Code commands)** | — | Claude Code commands from profile to tailored application, tracking, skill gaps and interview prep. | open source | creator's claim | — |
 | **Anthropic Academy (free Claude courses)** | — | Anthropic's free course catalogue for Claude, hosted on Skilljar; the creator says it covers Claude Code, MCP and Agent Skills. | Free courses (per the creator and site; not fully verified) | verified | [link](https://www.anthropic.com/learn) [link2](https://anthropic.skilljar.com/) |
 | **Byte Sized Algorithms** | — | Browser-based visual course on data structures and algorithms: animated step-by-step lessons with code. | Freemium; some lessons free, lifetime access paid (sources disagree on counts) | verified | [link](https://bytesizedalgorithms.com/) |
 | **Danish Exams (danish-exams.bhanuchaddha.com)** | — | Free personal web app for practising the Danish citizenship and permanent-residence exams: AI Q&A, spaced repetition, past papers and daily news; installable on a phone. | Free per the creator | unverified | [link](https://danish-exams.bhanuchaddha.com/) |
+| **Enhancv** | — | Resume builder that tailors a resume to a job description (paid partnership). | unknown (freemium assumed, not verified) | creator's claim | [link](https://enhancv.com) |
 | **Lenny's Newsletter and Podcast** | — | Product and growth newsletter and podcast by Lenny Rachitsky, a former Airbnb product lead, named as a free source for becoming a PM. | Free and paid tiers (details not verified) | creator's claim | [link](https://www.lennysnewsletter.com) |
 | **Product Growth newsletter (Aakash Gupta)** | — | Product management and AI PM newsletter by Aakash Gupta, named as a learning source for PMs. | Paid tier ~USD 150/year per an aggregator (unverified) | creator's claim | [link](https://www.aakashg.com/product-management-newsletters/) |
 | **Scholarly (swipe and apply app)** | — | US iOS app that matches students to scholarships. Swiping right queues an application that the app fills in and submits after user approval. | Free setup; subscription needed to swipe and auto-apply (per vendor site) | verified | [link](https://www.tryscholarly.app/) |
+| **Teacher's Tech Claude Code desktop video** | — | 11-min Claude Code in desktop app, no terminal. | free | creator's claim | — |
 | **The Product Compass (Pawel Huryn)** | — | AI and product management newsletter by Pawel Huryn, named as a learning source for PMs. | Free and paid tiers (details not verified) | creator's claim | [link](https://www.productcompass.pm) |
 | **Wonderin** | — | AI resume and cover-letter builder that tailors documents to a job description; the auto-apply feature is unconfirmed. | Freemium; one directory lists about $9.99/month (unconfirmed) | creator's claim | [link](https://wonderin.ai/) [link2](https://www.producthunt.com/products/wonderin-resume-ai) [link3](https://theresanaiforthat.com/ai/wonderin-ai/) |
 
