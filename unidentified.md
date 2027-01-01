@@ -16,6 +16,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **11-skill Claude YouTube automation pack (unidentified)**: Skill pack advertised with 11 skills: viral-video script analysis and writing, thumbnail generation, finding dead air and slips with timestamps, comment replies, weekly posting plan, and genre trend analysis. The install link is DM-only after an emoji comment, so the repo was not found.
 - **7 Claude skills for real estate and YouTube agent teaser (aiagently)**: Creator lists '7 best Claude skills for real estate': Real Estate Growth Analyst, AI Lead Generation System, Referral Growth System, Speed to Lead, Website CRO Expert, AI Ads Manager, CRM Expert. Skills are generic titles offered by DM; a second creator post describes an unnamed GitHub AI team for…
 - **Agent Flow**: Visualises spawned sub-agents
+- **Agent SDK / APIs**: Route for turning an agent into a product.
 - **AI Agent Playbook**: Paid playbook for running paid-media campaigns with an AI agent; the promoter claims large cost reductions, unverified. Product name not confirmed.
 - **AI receptionist / voice agent for service businesses**: Market pattern from creator posts: an AI receptionist answers every inbound call 24/7 for law firms and home services, qualifies leads, books appointments, sends confirmations and follows up. No product is named; leads are collected by DM.
 - **AI website builder with 3D mode (unnamed)**: A website builder said to have a 3D mode that generates an interactive animated 3D site from one prompt; name not given.
@@ -34,6 +35,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **Board exam paper-matching website**: Site that compares an AI-generated sample paper to the real board paper; the site is not named.
 - **builtin.code skill pack**: Claimed pack of Claude Code skills that turn one sentence into code-drawn physics and particle simulation videos (photo-finish race, candy crusher, 2,566-bead particle series) for short-form content. Access only by commenting PACK for a DM.
 - **Canvas assignment organiser app (name garbled)**: Third-party software that students connect to Canvas to list upcoming assignments; name could not be recovered.
+- **Caption AI**: Web tool for subtitles; exact product unclear.
 - **ChatGPT "dot" (name unclear)**: Create a personal dot in ChatGPT sidebar that researches viral posts each morning; claimed separate quota.
 - **ChatGPT photo-edit prompt styles (aitools338)**: Teaser for four ChatGPT photo-edit styles: Doll House, Giant Flower, Mini Me and Liquid Aura. Full prompts are only in the creators broadcast channel.
 - **Claude AI animation skill (aispykartik)**: Claimed Claude skill that turns text into animation in 10 styles with no After Effects; the link is shared only by comment. The creator elsewhere lists 15 styles, so the claim is unreliable.
@@ -41,14 +43,17 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **Claude Code animation prompt pack**: Unidentified pack of single-prompt animation styles for Claude Code (maps, product teardowns, headlines, charts, app mockups). Access gated behind commenting ANIMATE.
 - **Claude Code video effects script (sohamumap_ai)**: Creator claims one 6-second clip plus a Claude Code-written script produces 7 edits such as giant words behind head, ASCII self, paper collage, colour echo trails and polaroid prints. No tool or repo named.
 - **Claude Code video-analysis skill "EYES"**: Unnamed Claude Code skill claimed to give Claude eyes for video: splits a video into frames and scores hook, pacing, cuts and retention, running 100% locally at $0 API cost.
+- **Claude game-graphics prompt pack (6 prompts)**: Prompt pack asking Claude for instancing, PBR, planar reflections, bloom and volumetric lighting.
 - **Claude plugin that rebuilds viral short videos and auto-posts**: Plugin described but never named: finds viral short videos, rebuilds them for the user's own app and posts them as trial posts.
 - **Claude skill for Zack D style 3D videos**: Claimed Claude skill that makes a ~30 minute 3D video from one topic without Blender: script, scenes, library 3D assets rendered in Three.js, voiceover and captions. Skill itself is not identified.
 - **Claude skills for skill-finding, planning questions and browser QA (names not stated)**: A list recommends three unnamed Claude skills: one that finds other skills, one that asks questions before planning and one that acts as a browser QA agent. Only frontend-design is named.
 - **Cold-email agent product (name garbled)**: Cold-email agent product recommended in a talk on agentic workflows simplifying cold-email operations; name unclear (heard as "drop bot" or "workforce").
 - **Comment-to-DM tool "Super Profile" (likely SuperProfile)**: Creator teaches comment-to-DM automation where a keyword comment makes the tool auto-DM a link, plus a follow-up DM. Tool heard as Super Profile, probably SuperProfile (superprofile.bio); unconfirmed.
+- **Content planning skills (builtin.code)**: Three Claude skills for monthly content calendars and repurposing.
 - **Context Monitor**: Context fullness bar; 16K installs claimed
 - **Dejargon**: Claimed routing, permissions and job-log layer that sits above AI agents; promotional only, nothing independent found.
 - **Documentary-short Claude skill (unnamed)**: Skill encoding hook, one-subject structure, no dead air, open loops, cinematic narration with word-by-word subtitles.
+- **Dots, Grok Bot, Muse**: Finished agent products named in one source, not yet identified.
 - **ESP32 Flipper Zero-style handheld (unnamed)**: Unnamed DIY ESP32 handheld with a 3D-printed case, pitched as a cheaper Flipper Zero alternative (wifi deauth, bluetooth spam, rubber-ducky). Project name and repo unknown.
 - **Exam-prep planner site (name not given)**: Website tool said to build a timed study plan from uploaded slides, an exam date and a target grade. Site name not stated.
 - **Faceless Shorts formula skill**: Claude skill claimed to turn a topic into script, voice, maps and animation for faceless shorts, based on a pattern from 36 videos: a childhood fear, a question title and a shocking hook in 3 seconds. Skill not identified.
@@ -80,6 +85,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **Loyal 6GB (ternary 27B GGUF model)**: Claimed ternary-weight (-1,0,+1) 27B open model in a single 6.16 GB GGUF; claimed tool-calling 75 and agentic 84.2. Web search found no "Loyal" model; closest unrelated hit is PrismML Ternary Bonsai 27B.
 - **Motion Tools 2 (After Effects plugin, vendor not named)**: Paid After Effects plugin used in a logo-reveal tutorial for quick anchor and easing tools. The creator does not name the vendor and no product called Motion Tools 2 was confirmed.
 - **Niyyah Quran Companion**: Free iOS Quran app promoted for reading the Quran after each prayer (khatm); could not be matched to a single store listing.
+- **Nodus (outreach)**: Automated cold-outreach service (claim).
 - **Observer (Claude skill suggester)**: Claimed tool that watches how you work and suggests better skills over time; not identified.
 - **Opus 5.5 prompt-library site**: Claimed free site of copyable Opus 5.5 prompts for motion graphics, 3D, games, product ads and explainers. The exact site was not identified; known candidates did not match the creator's numbers.
 - **Personal daily newspaper Claude skill**: Claude skill that prints a personal daily newspaper: list sources once in a text file; at 6 AM Claude reads the last day of them, merges duplicate stories, drops ads and minor updates, lays out the top 6-8 stories as a front page, saves a PDF and sends it to the printer. The skill link was DM-only…

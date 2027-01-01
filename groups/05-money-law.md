@@ -11,17 +11,17 @@ _Claims only: summaries are the creators' claims, not advice._
 
 | Name | Stars | What it does | Licence / price | Status | Links |
 |---|---|---|---|---|---|
-| **TradingAgents** | 128,077 | Multi-agent LLM framework simulating a trading firm of AI analysts. | Apache-2.0, free | creator's claim | [link](https://github.com/TauricResearch/TradingAgents) |
-| **Freqtrade** | 58,592 | Free open-source crypto trading bot with dry-run (paper) mode and backtesting. | GPL-3.0, free | creator's claim | [link](https://github.com/freqtrade/freqtrade) |
-| **Qlib** | 51,781 | Claimed: it trains an AI model to pick and backtest stocks; GitHub lists microsoft/qlib as an AI-oriented quant investment platform (about 51k stars). | MIT (GitHub API) | creator's claim | [link](https://github.com/microsoft/qlib) |
-| **CCXT** | 45,447 | Unified API to 100+ crypto exchanges for JavaScript/TypeScript, Python, C# and PHP. | MIT, free | creator's claim | [link](https://github.com/ccxt/ccxt) |
-| **NautilusTrader** | 33,022 | Rust-native, production-grade trading engine with a Python API. | LGPL-3.0, free | creator's claim | [link](https://github.com/nautechsystems/nautilus_trader) |
-| **Backtrader** | 23,997 | Python backtesting library for trading strategies. | GPL-3.0, free | creator's claim | [link](https://github.com/mementum/backtrader) |
-| **Hummingbot** | 21,944 | Open-source framework for market-making and high-frequency crypto trading bots. | Apache-2.0, free | creator's claim | [link](https://github.com/hummingbot/hummingbot) |
-| **FinRL** | 17,431 | Financial reinforcement-learning library for training trading agents. | MIT, free | creator's claim | [link](https://github.com/AI4Finance-Foundation/FinRL) |
-| **GS Quant** | 15,519 | Claimed: it measures stock risk and drawdown; GitHub lists goldmansachs/gs-quant as a Python toolkit for quantitative finance. | Apache-2.0 (GitHub API) | creator's claim | [link](https://github.com/goldmansachs/gs-quant) |
-| **VectorBT** | 10,384 | Vectorised Python backtesting and research engine for testing many strategy ideas fast. | Free core; a PRO tier exists (unverified) | creator's claim | [link](https://github.com/polakowo/vectorbt) |
-| **OpenAlgo** | 3,258 | Open-source algo-trading platform for Indian brokers such as Zerodha, Angel and Upstox. | AGPL-3.0, free | creator's claim | [link](https://github.com/marketcalls/openalgo) |
+| **TradingAgents** | 128,173 | Multi-agent LLM framework simulating a trading firm of AI analysts. | Apache-2.0, free | creator's claim | [link](https://github.com/TauricResearch/TradingAgents) |
+| **Freqtrade** | 58,615 | Free open-source crypto trading bot with dry-run (paper) mode and backtesting. | GPL-3.0, free | creator's claim | [link](https://github.com/freqtrade/freqtrade) |
+| **Qlib** | 51,817 | Claimed: it trains an AI model to pick and backtest stocks; GitHub lists microsoft/qlib as an AI-oriented quant investment platform (about 51k stars). | MIT (GitHub API) | creator's claim | [link](https://github.com/microsoft/qlib) |
+| **CCXT** | 45,462 | Unified API to 100+ crypto exchanges for JavaScript/TypeScript, Python, C# and PHP. | MIT, free | creator's claim | [link](https://github.com/ccxt/ccxt) |
+| **NautilusTrader** | 33,050 | Rust-native, production-grade trading engine with a Python API. | LGPL-3.0, free | creator's claim | [link](https://github.com/nautechsystems/nautilus_trader) |
+| **Backtrader** | 24,002 | Python backtesting library for trading strategies. | GPL-3.0, free | creator's claim | [link](https://github.com/mementum/backtrader) |
+| **Hummingbot** | 21,947 | Open-source framework for market-making and high-frequency crypto trading bots. | Apache-2.0, free | creator's claim | [link](https://github.com/hummingbot/hummingbot) |
+| **FinRL** | 17,441 | Financial reinforcement-learning library for training trading agents. | MIT, free | creator's claim | [link](https://github.com/AI4Finance-Foundation/FinRL) |
+| **GS Quant** | 15,572 | Claimed: it measures stock risk and drawdown; GitHub lists goldmansachs/gs-quant as a Python toolkit for quantitative finance. | Apache-2.0 (GitHub API) | creator's claim | [link](https://github.com/goldmansachs/gs-quant) |
+| **VectorBT** | 10,394 | Vectorised Python backtesting and research engine for testing many strategy ideas fast. | Free core; a PRO tier exists (unverified) | creator's claim | [link](https://github.com/polakowo/vectorbt) |
+| **OpenAlgo** | 3,259 | Open-source algo-trading platform for Indian brokers such as Zerodha, Angel and Upstox. | AGPL-3.0, free | creator's claim | [link](https://github.com/marketcalls/openalgo) |
 | **Lumibot** | 2,373 | Python trading framework for backtesting, paper and live trading across brokers. | GPL-3.0, free | creator's claim | [link](https://github.com/Lumiwealth/lumibot) |
 | **Able (Islamic finance card app, beta)** | — | Claimed: a Muslim-focused card and money-transfer app that gives sadaqah on each transaction. Only the app's own promotion is available; not independently verified. | unknown | creator's claim | — |
 | **ChatGPT Finances** | — | Feature inside ChatGPT that links bank, card and brokerage accounts through Plaid (12,000+ institutions) and optionally Experian credit info, then shows spending, subscriptions, upcoming payments and portfolio and answers questions about them. Read-only: it cannot move money, pay bills or trade. | US Pro users first (May 2026), rolling out to more US plans | creator's claim | [link](https://chatgpt.com) |
