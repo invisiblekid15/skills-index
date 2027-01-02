@@ -5,6 +5,7 @@
 
 ## Travel
 
+- **Google Maps Timeline export to Claude Code travel recap video**: Export Timeline data as JSON from Google Maps on phone, upload to Claude, paste a prompt, Claude Code builds a vertical video with growing route, city names and km counter.
 - **How RAC and waiting list work on Indian Railways**: RAC (Reservation Against Cancellation) tickets sit in a per-train, per-class list (RAC 1, 2, ... then Waiting List); each confirmed cancellation promotes the first RAC passenger and everyone moves up. The big jump comes at chart preparation about 10 hours before a night train, with a second chart about 30 minutes before departure.
 
 ## Hardware & electronics
