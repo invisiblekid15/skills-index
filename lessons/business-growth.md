@@ -125,6 +125,8 @@
 - **LinkedIn tips for AI-era job seekers**: Add AI projects to the new Projects section; check Analytics to see which searches you appear under and fix keywords; add many relevant skills and keywords across work experience since recruiters search by them; use Connected apps to show AI tools; fill in Recommendations, which hiring managers check.
 - **Start freelancing with the resources you have**: You need skills, a portfolio, a profile and communication, not a degree or expensive laptop; a phone suffices for Canva design, social media or content writing, a laptop is needed for pro video editing.
 - **Story Bank for PM interviews with ChatGPT**: Instead of rehearsing answers, build a Story Bank: brain-dump every project, launch, failure and conflict into ChatGPT; bucket stories by competency; per story capture Situation, Problem, Actions, Decisions, Metrics, Lessons; then ask the bank for the strongest examples for any question.
+- **Swagbucks**: Rewards site paying for surveys and videos.
+- **Toluna Pulse**: Survey app.
 
 ## Public speaking & communication
 
