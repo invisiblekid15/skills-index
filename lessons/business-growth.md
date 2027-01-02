@@ -130,6 +130,7 @@
 - **Story Bank for PM interviews with ChatGPT**: Instead of rehearsing answers, build a Story Bank: brain-dump every project, launch, failure and conflict into ChatGPT; bucket stories by competency; per story capture Situation, Problem, Actions, Decisions, Metrics, Lessons; then ask the bank for the strongest examples for any question.
 - **Swagbucks**: Rewards site paying for surveys and videos.
 - **Toluna Pulse**: Survey app.
+- **Upwork In-Demand Skills 2026 report**: Upwork report (2026-02-04) on fastest-growing skills; growth figures measure freelancer earnings, not job counts. ([link](https://investors.upwork.com/news-releases/news-release-details/upworks-demand-skills-2026-demand-top-ai-skills-more-doubles-ai))
 
 ## Public speaking & communication
 
@@ -146,5 +147,6 @@
 
 - **12-week planning instead of 12-month plans**: Procrastinators may do better with 12-week quarterly planning than 12-month plans.
 - **9 GitHub repos replacing paid software**: List of open-source alternatives to paid tools: OpenHiggsField, VoiceStudio, OpenSEO, AppFlowy, OpenWhispr, OpenProject, Cal.com, Chatwoot and Cap. The $3,570/year saving is a creator claim. ([link](https://github.com/AppFlowy-IO/AppFlowy) [link2](https://github.com/OpenWhispr/openwhispr) [link3](https://github.com/calcom/cal.diy))
+- **Android Notification History**: Built-in Android setting that logs recent notifications, so deleted-message notifications can still be read.
 - **Self-hosted alternatives to paid apps (jesse_ai_ list)**: Creator listing free self-hosted replacements: Zapier to n8n, Notion to AppFlowy, Adobe Acrobat to Stirling-PDF, ElevenLabs to Voicebox. Most need a small server and some are free for personal use only. Five more alternatives were DM-only and unidentified. ([link](https://github.com/AppFlowy-IO/AppFlowy) [link2](https://github.com/jamiepine/voicebox))
 - **Time audit (Alex Hormozi)**: Most people do not waste time on purpose, they just do not track it. Break the day into 15-minute blocks and write down exactly what you did in each block to see where the time goes.

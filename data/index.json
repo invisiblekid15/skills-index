@@ -23511,5 +23511,1025 @@
   "claims_only": false,
   "facts": [],
   "date": "2027-01-01"
+ },
+ {
+  "doc_id": "bc9d7774-b0bd-5ab1-bd3d-34c67bd1879a",
+  "kind": "unidentified",
+  "name": "viralskillstudio 3D video skill V6",
+  "urls": [],
+  "summary": "Paid/linked Claude-style 3D video skill by viralskillstudio; Claims study of 400 videos.",
+  "license_price": "",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "6b297554-d11f-5139-8a76-a2a2ba5c426b",
+  "kind": "tool",
+  "name": "DeepTutor",
+  "urls": [
+   "https://github.com/HKUDS/DeepTutor"
+  ],
+  "summary": "Open-source AI learning assistant from HKU Data Intelligence Lab: turns notes, textbooks and lectures into tutoring, Q&A, quizzes; web UI plus CLI, Docker images.",
+  "license_price": "Apache-2.0 (per dev.co listing)",
+  "category": "learning-careers-languages",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Official repo github.com/HKUDS/DeepTutor; arXiv 2604.26962"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "91c7924b-beee-5d8e-86a7-932f50c189ab",
+  "kind": "tool",
+  "name": "billion-context (bili)",
+  "urls": [
+   "https://github.com/ranxianglei/billion-context",
+   "https://www.npmjs.com/package/billion-context"
+  ],
+  "summary": "Local context-compression proxy for AI coding agents incl. Claude Code: folds old conversation into summaries and unfolds on demand; adds compress, decompress, search_context tools.",
+  "license_price": "npm package, free (license not checked)",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Install: npm install -g billion-context --prefix=~/.local",
+   "Launch Claude Code with: bili claude",
+   "Version 0.1.x, fast-moving; every request passes through the proxy",
+   "README benchmark claims (199/199) are vendor claims; independent HackerNoon test showed 6/8 with tools"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "3ee5d6dd-e668-5154-b9f4-ab00e488f725",
+  "kind": "guide",
+  "name": "Chrome Safe Browsing Enhanced Protection",
+  "urls": [],
+  "summary": "Chrome setting (Settings > Privacy and security > Safe Browsing > Enhanced protection) that shares more browsing data with Google for proactive threat checks.",
+  "license_price": "free, built in",
+  "category": "security-privacy",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "0373304b-0e74-5d87-b98a-60c104a60c8c",
+  "kind": "tool",
+  "name": "CLAUDE.local.md",
+  "urls": [
+   "https://code.claude.com/docs/en/memory"
+  ],
+  "summary": "Personal, uncommitted per-project memory file loaded alongside CLAUDE.md; add it to .gitignore.",
+  "license_price": "built into Claude Code",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Loaded after CLAUDE.md in each directory",
+   "Older docs once marked it deprecated in favour of @imports; current docs still describe it"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "4a3cfe7b-7075-58a7-987b-31708c44baf5",
+  "kind": "guide",
+  "name": "Claude Code hooks: Prettier on edit and .env block",
+  "urls": [
+   "https://code.claude.com/docs/en/hooks"
+  ],
+  "summary": "Hooks are shell commands run at fixed points; matcher Edit|Write; exit code 2 blocks the action and feeds stderr to Claude. Go in .claude/settings.json or ~/.claude/settings.json.",
+  "license_price": "built into Claude Code",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Hooks run with your permissions"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "d0b221d9-8439-5f22-9c07-5b4eda075da4",
+  "kind": "guide",
+  "name": "Claude Code subagents (code-reviewer example)",
+  "urls": [
+   "https://code.claude.com/docs/en/sub-agents"
+  ],
+  "summary": "Markdown file in .claude/agents/ with frontmatter name, description, tools (Read, Glob, Grep); own context window, returns summary only.",
+  "license_price": "built into Claude Code",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "95aeea1b-d343-5358-9617-0ed28e4c7552",
+  "kind": "guide",
+  "name": "US Copyright Office AI report Part 2",
+  "urls": [],
+  "summary": "Copyright and Artificial Intelligence Part 2: Copyrightability (29 Jan 2025).",
+  "license_price": "",
+  "category": "law",
+  "verification": "claim",
+  "claims_only": true,
+  "facts": [
+   "AI-only output not protected",
+   "Human edits, selection and arrangement can be protected"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "cc6bc41c-c64d-5968-a258-fdd070c82c72",
+  "kind": "unidentified",
+  "name": "aiagently premium Claude video-editing skill",
+  "urls": [],
+  "summary": "Unnamed skill added via Claude plugins; user drops in raw video and waits.",
+  "license_price": "",
+  "category": "video-production",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "5a190227-ce12-5373-9b23-c50a3dd82d85",
+  "kind": "guide",
+  "name": "CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS",
+  "urls": [
+   "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+  ],
+  "summary": "Env var setting the concurrent subagent ceiling in Claude Code.",
+  "license_price": "built into Claude Code",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Default 64; 32 on machines with 4 GB or less"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "93ec1ea6-6cf8-58a3-9f22-afc96e076b5e",
+  "kind": "guide",
+  "name": "Pre-unattended-run checklist (Claude Code)",
+  "urls": [
+   "https://code.claude.com/docs/en/best-practices"
+  ],
+  "summary": "Five-question checklist: what does done look like, can it check its own work, what can it touch, what stops it, who signs off.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Mentions Stop hook, deny rules, sandbox, worktree, max turns/budget."
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "d1ab0683-ee1b-5e80-9e5e-982a8076fb74",
+  "kind": "guide",
+  "name": "Gemini Spark",
+  "urls": [],
+  "summary": "Google always-on personal agent in the Gemini app announced at I/O on 2026-05-19; runs in the cloud, built on Gemini 3.5 and Antigravity, connects Workspace apps, checks before major actions.",
+  "license_price": "Ultra tier; sources disagree on price",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Announced May 19, 2026.",
+   "Beta for AI Ultra subscribers in the US."
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "80df4962-25d7-5c40-bd2c-f5419ada1258",
+  "kind": "guide",
+  "name": "Grok Bot / Muse / Dots / Claude Duet / OpenClaw",
+  "urls": [
+   "https://claude.com/product/claude-duet",
+   "https://x.ai/news/introducing-grok-bot"
+  ],
+  "summary": "Other agents named; already covered in index.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "e218af60-8046-57b4-be2d-9a839e8437cb",
+  "kind": "tool",
+  "name": "Claude Code allow rules with wildcards",
+  "urls": [
+   "https://code.claude.com/docs/en/settings-reference"
+  ],
+  "summary": "Permission allow rules in settings.json (e.g. Bash(bun run *)) cover whole command families; project .claude/settings.json can be shared via git.",
+  "license_price": "",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Rule entries can be exact, prefix or wildcard patterns.",
+   "Project allow rules apply after the workspace trust dialog is accepted."
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "3e52aabc-779f-5db3-8703-adf688793dd6",
+  "kind": "guide",
+  "name": "Gibberlink",
+  "urls": [
+   "https://github.com/PennyroyalTea/gibberlink"
+  ],
+  "summary": "Hackathon project where two ElevenLabs voice agents switch from speech to ggwave data-over-sound when they detect each other is AI.",
+  "license_price": "MIT (per community post)",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Built at ElevenLabs London hackathon; agents were explicitly prompted to switch.",
+   "Uses ggwave."
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "48fd030a-34dd-594b-8366-5b095c44b547",
+  "kind": "guide",
+  "name": "Emergence World",
+  "urls": [
+   "https://github.com/EmergenceAI/Emergence-World",
+   "https://arxiv.org/pdf/2606.08367"
+  ],
+  "summary": "Open-source platform from Emergence AI placing LLM agents in a persistent simulated town to study long-horizon autonomy.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Season 1: 5 worlds, 15 days, 10 agents each."
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "20db440e-3ee5-5d2c-9369-8650b3fcc44a",
+  "kind": "guide",
+  "name": "Upwork In-Demand Skills 2026 report",
+  "urls": [
+   "https://investors.upwork.com/news-releases/news-release-details/upworks-demand-skills-2026-demand-top-ai-skills-more-doubles-ai"
+  ],
+  "summary": "Upwork report (2026-02-04) on fastest-growing skills; growth figures measure freelancer earnings, not job counts.",
+  "license_price": "Free",
+  "category": "freelancing-remote-work",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "329% for AI video generation & editing confirmed."
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "d25888fd-c91a-5a86-8ba6-a8e103a69b95",
+  "kind": "unidentified",
+  "name": "Show-the-agent-your-method pattern",
+  "urls": [],
+  "summary": "Teach an agent your manual research method instead of letting it plan; output saved to Notion.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "The agent product used is not named."
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "244caddd-618b-5725-a7c7-e3a73a2d23cb",
+  "kind": "tool",
+  "name": "NVIDIA Auto Ontology",
+  "urls": [
+   "https://github.com/NVIDIA/auto-ontology"
+  ],
+  "summary": "Open library that drafts a business-term ontology over SQL databases, human-certified, served to agents via MCP/CLI/API so answers come with SQL.",
+  "license_price": "Open source (Apache-2.0 per secondary sources); needs NVIDIA API key",
+  "category": "data-analytics",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Supports Postgres, Snowflake, Databricks, DuckDB per secondary sources"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "aa05c710-e1fb-5afc-80aa-d449901b31ce",
+  "kind": "tool",
+  "name": "Claude Code auto memory",
+  "urls": [
+   "https://code.claude.com/docs"
+  ],
+  "summary": "Claude keeps per-project notes across sessions in the project memory folder; not removed by cleanup sweep.",
+  "license_price": "Built-in",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "4d9447ab-eda6-5502-9515-b6e5df80113e",
+  "kind": "tool",
+  "name": "Google Goldfish",
+  "urls": [],
+  "summary": "Plan-review setup: agent writes a plan, a fresh AI that has not seen it critiques it before approval.",
+  "license_price": "Open source (claimed)",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "b72f616b-e225-54cd-9423-9612e8684bf8",
+  "kind": "tool",
+  "name": "Cloudflare audit (security-audit-skill)",
+  "urls": [
+   "https://github.com/cloudflare/security-audit-skill"
+  ],
+  "summary": "Agent teams find and try to disprove problems.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "70404e3e-87e6-5212-92ee-258675e2e8e3",
+  "kind": "tool",
+  "name": "Obsidian CEO's skills",
+  "urls": [],
+  "summary": "Skills making AI write real Obsidian notes.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "b588b1a8-6cec-56ea-9a62-44486d7b8d03",
+  "kind": "tool",
+  "name": "Matt Pocock's skills",
+  "urls": [
+   "https://github.com/mattpocock/skills"
+  ],
+  "summary": "Roundup of five open-source agent setups from Google, Cloudflare, Obsidian CEO, Pocock and Osmani.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "485d0892-df5d-5443-aa34-466049bb4711",
+  "kind": "tool",
+  "name": "Addy Osmani's skills",
+  "urls": [
+   "https://github.com/addyosmani/agent-skills"
+  ],
+  "summary": "Roundup of five open-source agent setups from Google, Cloudflare, Obsidian CEO, Pocock and Osmani.",
+  "license_price": "",
+  "category": "ai-agents-automation",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "82233376-9312-5316-a656-3e1fdae19c46",
+  "kind": "tool",
+  "name": "The Cherno (YouTube)",
+  "urls": [],
+  "summary": "C++ from basics.",
+  "license_price": "Free",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "a802f6e7-e383-5a80-a1f0-1fb9690237c5",
+  "kind": "tool",
+  "name": "Freya Holmer (YouTube)",
+  "urls": [],
+  "summary": "Visual game maths.",
+  "license_price": "Free",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "9f015f8b-5e84-5fc7-9104-87c615ad0e49",
+  "kind": "tool",
+  "name": "Acerola (YouTube)",
+  "urls": [],
+  "summary": "Shaders and game effects.",
+  "license_price": "Free",
+  "category": "learning-careers-languages",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "e3b5cbd9-1ff9-5040-8f66-01b013245285",
+  "kind": "tool",
+  "name": "LibreOffice",
+  "urls": [],
+  "summary": "Office suite alternative.",
+  "license_price": "Free",
+  "category": "productivity-utilities",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "440cf3f1-98c1-5a7b-aaa8-a73dff75aaf2",
+  "kind": "tool",
+  "name": "Open source alternative website",
+  "urls": [],
+  "summary": "Find open-source alternatives to paid software.",
+  "license_price": "Free",
+  "category": "productivity-utilities",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "0e37c5ac-e7be-5cfc-8860-d9ec923ce4ea",
+  "kind": "tool",
+  "name": "Clerk",
+  "urls": [],
+  "summary": "14-tool stack from idea to launch.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "2b0ea9df-16bb-57ae-90ae-2a63c4af7fe1",
+  "kind": "tool",
+  "name": "Sentry",
+  "urls": [],
+  "summary": "14-tool stack from idea to launch.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "7a3026f8-2eba-5908-95aa-a3c2ab14f8c4",
+  "kind": "tool",
+  "name": "Trigger.dev",
+  "urls": [],
+  "summary": "14-tool stack from idea to launch.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "9981e541-7513-5775-ace5-b28fc304ce58",
+  "kind": "tool",
+  "name": "Resend",
+  "urls": [],
+  "summary": "14-tool stack from idea to launch.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "0eb5df54-5214-5cd5-92f2-205b1fc0db8d",
+  "kind": "tool",
+  "name": "Supabase",
+  "urls": [],
+  "summary": "14-tool stack from idea to launch.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "0ca35954-5a77-59f3-8e99-22badcb825e0",
+  "kind": "tool",
+  "name": "Vercel",
+  "urls": [],
+  "summary": "14-tool stack from idea to launch.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "9f19bbef-fdfb-5d54-9011-f7f09f18d67e",
+  "kind": "tool",
+  "name": "Stripe",
+  "urls": [],
+  "summary": "14-tool stack from idea to launch.",
+  "license_price": "",
+  "category": "product-startups",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "fbd5c371-927e-525c-8d3e-2301ffdfbe7f",
+  "kind": "tool",
+  "name": "TwinDesk",
+  "urls": [
+   "https://github.com/InukaAsith/TwinDesk"
+  ],
+  "summary": "Share mouse/keyboard, clipboard, files across Windows, macOS, Linux, Android.",
+  "license_price": "Free, GPL-3.0",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "No account or cloud"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "e7794963-8b64-531e-954d-17bb4e3711ca",
+  "kind": "tool",
+  "name": "Apex Drone",
+  "urls": [],
+  "summary": "Draw a track and drive on it.",
+  "license_price": "",
+  "category": "game-dev",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "f36402ad-d9b6-5c7a-8af9-adc8d6411dd1",
+  "kind": "tool",
+  "name": "Sanscape",
+  "urls": [],
+  "summary": "Drawing/text to playable 3D game.",
+  "license_price": "",
+  "category": "game-dev",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "638f9890-ec7e-5a8f-a1f8-cb1d40f8bdff",
+  "kind": "tool",
+  "name": "Open Code Review (alibaba/open-code-review)",
+  "urls": [
+   "https://github.com/alibaba/open-code-review",
+   "https://github.com/alibaba/open-code-review/blob/main/plugins/open-code-review/README.md"
+  ],
+  "summary": "Hybrid code-review tool: deterministic pipeline picks changed files, LLM judges; npm CLI @alibaba-group/open-code-review plus Claude Code plugin with /open-code-review:review and :delegate-review.",
+  "license_price": "free/open source (license not confirmed)",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Benchmark numbers are from the README, not independently run; finds fewer bugs overall (20% vs 29%).",
+   "Also integrates with Codex, Cursor, Copilot CLI."
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "abadeb3f-84b8-5c5e-92d3-0af79ee6feb6",
+  "kind": "tool",
+  "name": "Music Mashup Studio (UceyL1n/music-mashup-studio)",
+  "urls": [
+   "https://github.com/UceyL1n/music-mashup-studio"
+  ],
+  "summary": "Deterministic mashup and DJ extended-mix production skill plus Python DSP toolkit; runs locally; install to ~/.claude/skills.",
+  "license_price": "free (license not confirmed)",
+  "category": "music-production",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Some demo mashups were blocked by copyright claims on SoundCloud."
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "c8eecd10-c2a0-5de8-90df-7de5a847f418",
+  "kind": "guide",
+  "name": "Claude Code output styles (Explanatory, Learning)",
+  "urls": [
+   "https://docs.claude.com/en/docs/claude-code/output-styles"
+  ],
+  "summary": "Built-in /output-style command changes how Claude responds for the session.",
+  "license_price": "included with Claude Code",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Explanatory adds Insight blocks; Learning leaves small pieces for the user."
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "81f90ff0-6781-510e-825b-c8f2e59e2084",
+  "kind": "guide",
+  "name": "ArtStation",
+  "urls": [
+   "https://www.artstation.com"
+  ],
+  "summary": "Artist portfolio/inspiration site.",
+  "license_price": "",
+  "category": "game-dev",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "acd56593-1256-5345-b98c-3a7ba8543c21",
+  "kind": "guide",
+  "name": "Poly Haven",
+  "urls": [
+   "https://polyhaven.com"
+  ],
+  "summary": "Free textures, HDRIs and models.",
+  "license_price": "free",
+  "category": "game-dev",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "7e44e110-d866-5a9a-9936-0ee4269f7444",
+  "kind": "guide",
+  "name": "CG Channel",
+  "urls": [],
+  "summary": "CG industry news site.",
+  "license_price": "",
+  "category": "game-dev",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "f41f5954-6659-5736-a338-4b496faf64f5",
+  "kind": "guide",
+  "name": "Free character animation site (name garbled, likely Mixamo)",
+  "urls": [],
+  "summary": "Free character animations.",
+  "license_price": "",
+  "category": "game-dev",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "f1948511-668c-5a08-a8e7-74fde956b1b7",
+  "kind": "unidentified",
+  "name": "Identity Lock prompt commands",
+  "urls": [],
+  "summary": "Slash-style prompt commands for ChatGPT image editing that preserve facial identity.",
+  "license_price": "unknown",
+  "category": "photography-image-editing",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "15 commands claimed; four shown."
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "da7232a8-6adb-55c6-86ee-75f01b50df48",
+  "kind": "guide",
+  "name": "Claude Code /context command",
+  "urls": [
+   "https://code.claude.com/docs/en/slash-commands"
+  ],
+  "summary": "Built-in Claude Code slash command showing current context window usage broken down by category.",
+  "license_price": "Included with Claude Code",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Check before /compact to decide compact vs fresh start"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "5aa69ade-02e4-567d-baf5-f9e6c46f45a3",
+  "kind": "tool",
+  "name": "PraisonAI",
+  "urls": [
+   "https://github.com/MervinPraison/PraisonAI"
+  ],
+  "summary": "Open-source Python multi-agent framework; runs offline with Ollama/vLLM/LM Studio, MCP tools, YAML config, RAG, memory, praisonai-bot for Telegram/Discord/Slack/WhatsApp.",
+  "license_price": "MIT, free",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "README: no telemetry unless enabled"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "5c53afde-c7d0-505a-9f64-e0e5b920af93",
+  "kind": "guide",
+  "name": "Claude home screen widgets",
+  "urls": [
+   "https://claude.com/changelog/home-screen-widgets-from-claude"
+  ],
+  "summary": "Describe a widget in chat and Claude builds it for the home screen; can use connectors or websites.",
+  "license_price": "Beta; Pro, Max, Ultra only",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Needs iOS 26.4+ or Android 12+",
+   "Each widget refresh counts toward usage limits"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "bfcc2dd2-a9cc-5789-9355-446aa1ccffb6",
+  "kind": "tool",
+  "name": "Grant Abbitt",
+  "urls": [],
+  "summary": "YouTube channel for Blender/game art learning.",
+  "license_price": "Free",
+  "category": "3d-modelling",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "3dd40f3c-19d7-54ed-82f6-326fca87700b",
+  "kind": "tool",
+  "name": "Josh Gambrell",
+  "urls": [],
+  "summary": "YouTube channel for Blender/game art learning.",
+  "license_price": "Free",
+  "category": "3d-modelling",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "1352f839-2b98-58c8-b84b-02fc47eb268b",
+  "kind": "tool",
+  "name": "Blender Guru",
+  "urls": [],
+  "summary": "YouTube channel for Blender/game art learning.",
+  "license_price": "Free",
+  "category": "3d-modelling",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "65b24cd2-b177-538e-92c7-6a29ada432fe",
+  "kind": "tool",
+  "name": "Ryan King Art",
+  "urls": [],
+  "summary": "YouTube channel for Blender/game art learning.",
+  "license_price": "Free",
+  "category": "3d-modelling",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "3bd0f4d4-61ec-5a2e-99ea-f4dc3871391f",
+  "kind": "tool",
+  "name": "Polygon Runway",
+  "urls": [],
+  "summary": "YouTube channel for Blender/game art learning.",
+  "license_price": "Free",
+  "category": "3d-modelling",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "86401f55-5508-5a4b-bdf0-c6514c40e09e",
+  "kind": "tool",
+  "name": "OpenAI Cookbook",
+  "urls": [
+   "https://github.com/openai/openai-cookbook",
+   "https://cookbook.openai.com"
+  ],
+  "summary": "Repository of runnable examples and guides for building with the OpenAI API, mostly Python.",
+  "license_price": "MIT, free",
+  "category": "coding-engineering",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "d33f61c0-835c-56ee-92f7-d5cbb32ed952",
+  "kind": "tool",
+  "name": "OpenCLI",
+  "urls": [
+   "https://github.com/jackwener/opencli"
+  ],
+  "summary": "Turns websites, Electron apps and local CLIs into command-line interfaces for humans and AI agents, reusing the logged-in Chrome session; built-in site adapters; npm install -g @jackwener/opencli; needs a Chrome extension.",
+  "license_price": "Open source (Apache-2.0 per one source; forks differ)",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Many forks share the name; main project appears to be jackwener/opencli",
+   "Adapter count varies by version (91 to 100+)"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "4a543cb1-c380-5e4b-af61-c0b994cc5ae2",
+  "kind": "guide",
+  "name": "Claude Code /review",
+  "urls": [],
+  "summary": "Built-in Claude Code command that reviews your changes for issues before shipping.",
+  "license_price": "part of Claude Code",
+  "category": "coding-engineering",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "ece524fc-8f1a-5e97-85ec-d306dee902fd",
+  "kind": "guide",
+  "name": "Android Notification History",
+  "urls": [],
+  "summary": "Built-in Android setting that logs recent notifications, so deleted-message notifications can still be read.",
+  "license_price": "free, built in",
+  "category": "productivity-utilities",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "1d39d637-230c-590e-a4c6-48830a136119",
+  "kind": "tool",
+  "name": "BIMCraft",
+  "urls": [],
+  "summary": "Free open-source BIM house design app for Windows, Mac and Linux; floor plans, sections, sheets and 3D from one model.",
+  "license_price": "free; MIT / Apache-2.0",
+  "category": "interior-architecture",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Repo not confirmed: searches found only a parametric-architecture.com article and a CadCraft family listing"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "9041c1fb-5a53-5c42-ae6a-ea73fa3daf7f",
+  "kind": "tool",
+  "name": "grill-me (mattpocock/skills)",
+  "urls": [
+   "https://github.com/mattpocock/skills"
+  ],
+  "summary": "Claude skill that interviews you relentlessly about a plan before drafting; depends on a 'grilling' skill.",
+  "license_price": "MIT",
+  "category": "ai-agents-automation",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [
+   "Install: npx skills@latest add mattpocock/skills --skill=grill-me --skill=grilling"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "33f03a40-804d-515e-81fa-10568eea0dde",
+  "kind": "unidentified",
+  "name": "builtin.code video skill (PACK)",
+  "urls": [],
+  "summary": "Satisfying mirror-ball physics simulation video;",
+  "license_price": "",
+  "category": "motion-graphics-animation",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "c265e723-ee4c-5640-bfe8-883682b8673c",
+  "kind": "guide",
+  "name": "ant auth login / claude auth status billing check",
+  "urls": [],
+  "summary": "Claude Code 2.1.319 adds warning and startup line naming the billed org when falling back to ant CLI sign-in.",
+  "license_price": "",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Only affects users who ran ant auth login",
+   "Usage bills to Console org not plan",
+   "Check: claude auth status"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "9b102fc6-f7fa-56bf-b465-3bd06feb7ac7",
+  "kind": "unidentified",
+  "name": "viralskillstudio motion-graphics skill",
+  "urls": [],
+  "summary": "link by DM.",
+  "license_price": "",
+  "category": "motion-graphics-animation",
+  "verification": "unverified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "19429c1b-8edd-5191-b46b-13731716301a",
+  "kind": "guide",
+  "name": "Sign in with Claude (plugins beta)",
+  "urls": [],
+  "summary": "Claude account acts as identity provider for plugin MCP servers; login only, no credit sharing",
+  "license_price": "beta on Free, Pro, Max, Ultra, Team",
+  "category": "ai-models-llm-tools",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [
+   "Launched around 2026-12-16 per secondary sources",
+   "Live partners include Airtable, Vercel, Zapier, Supabase, Netlify, Webflow, Wix",
+   "HubSpot and Plaud coming"
+  ],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "5202f27b-d404-536a-b98d-1ac278decc30",
+  "kind": "tool",
+  "name": "Flectar Mail",
+  "urls": [
+   "https://github.com/flectar/mail"
+  ],
+  "summary": "Native Rust email client with mail, calendar, contacts; Slint UI, Blitz HTML renderer; blocks remote images by default",
+  "license_price": "AGPL-3.0, free, not yet stable",
+  "category": "productivity-utilities",
+  "verification": "verified",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
+ },
+ {
+  "doc_id": "7120293c-3bcd-5556-bfa6-28d6148cf02c",
+  "kind": "tool",
+  "name": "Shodan",
+  "urls": [
+   "https://www.shodan.io"
+  ],
+  "summary": "Search engine for internet-connected devices",
+  "license_price": "freemium",
+  "category": "security-privacy",
+  "verification": "claim",
+  "claims_only": false,
+  "facts": [],
+  "date": "2027-01-02"
  }
 ]

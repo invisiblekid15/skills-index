@@ -36,10 +36,14 @@
 
 ## Game dev
 
+- **ArtStation**: Artist portfolio/inspiration site. ([link](https://www.artstation.com))
 - **Bullet-impact particles and a dynamic crosshair in Godot**: Showcase of bullet-impact particle effects and a dynamically updated crosshair in a low-poly Godot shooter. Shows the result only, no how-to.
+- **CG Channel**: CG industry news site.
 - **Claude Code refuses to recreate specific existing games**: Claude Code with Opus 5.5 reportedly has prompt sentences telling it not to build a recreation of a specific existing game, even renamed. Original games and genre games are allowed, and reportedly there is no setting to disable it. Design original mechanics when vibe-coding games.
 - **Fake cloth instead of simulating it**: Game-dev principle: many games fake cloth rather than simulate it, keeping objects solid or partly animated to cut per-frame cost. Rule: simulate what needs to move, fake what doesn't.
+- **Free character animation site (name garbled, likely Mixamo)**: Free character animations.
 - **Hidden tricks that make games feel good**: Game-feel tricks: Fallout 3 'Broken Steel' train is an engine object ridden by a hidden character; loading screens hidden as elevator rides; coyote time (jump just after leaving a ledge, as in Celeste) and jump buffering as forgiveness windows in platformers.
+- **Poly Haven**: Free textures, HDRIs and models. ([link](https://polyhaven.com))
 - **Unity: copy a component in Play mode, paste its values after exit**: 2017 Unity tip: to keep changes made during Play mode, use Copy Component while playing, then Paste Component Values in edit mode. Works one component at a time. ([link](https://github.com/inkle/Unity-Save-Play-Mode-Changes) [link2](https://discussions.unity.com/t/copy-play-mode-values-to-scene/842841))
 - **Unity: hold Ctrl (Cmd on macOS) while dragging a gizmo to snap**: 2017 Unity tip: with incremental snapping off, hold Ctrl (Cmd on macOS) while dragging a transform gizmo to move, rotate or scale by the snap increment. ([link](https://docs.unity3d.com/Manual/GridSnapping.html))
 - **Unity: lock the Inspector, then multi-drag into an array field**: 2017 Unity tip: lock the Inspector window, select many objects and drag them all at once into an array or list field instead of one by one. ([link](https://docs.unity3d.com/Manual/InspectorOptions.html))

@@ -22,6 +22,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **AI website builder with 3D mode (unnamed)**: A website builder said to have a 3D mode that generates an interactive animated 3D site from one prompt; name not given.
 - **AI-provenance metadata remover (unnamed)**: Unnamed browser tool claimed to strip C2PA/OpenAI provenance metadata from ChatGPT images so Instagram shows no AI info tag. Site name hidden behind a comment gate.
 - **aiagently Claude AI team packs**: Unidentified "AI team" packs for Claude, offered via DM to commenters. Creator claims a team of 60 specialists or a 10-agent team (lead gen, research, content, sales, support). Product, repo and URL are never stated.
+- **aiagently premium Claude video-editing skill**: Unnamed skill added via Claude plugins; user drops in raw video and waits.
 - **Annie Doodle self-drawing doodle loops**: Unidentified tool for self-drawing doodle loops mentioned by a creator. No matching GitHub repo was found; it may be a skill by the author or a different spelling.
 - **Anthropic "Forward Deployed Engineer" 11-course path (as claimed)**: Creator claims Anthropic has an 11-course, ~9.5 hour Forward Deployed Engineer path, 8 courses free and 3 for Claude Partner Network companies. No source confirmed the path, course count or free/partner split.
 - **Apinex (free AI model gateway)**: A creator promotes "Apinex" (also heard as "Appinix") as a single-API-key gateway to about 15-23 free AI models (GPT-6 Luna, DeepSeek V4, GLM 5.3, Kimi K3) usable in Claude Code or Codex. No official site or docs were found.
@@ -34,6 +35,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **Blender Skills (claimed 4.8K stars, 28 workflows)**: Blender agent-skills collection claimed by a creator to have 4.8K stars and 28 tested workflows for Blender 5.2+. It could not be identified: the closest GitHub matches are EL4CTEO/blender-skills and arjun988/blender-skills, neither of which matches the numbers.
 - **Board exam paper-matching website**: Site that compares an AI-generated sample paper to the real board paper; the site is not named.
 - **builtin.code skill pack**: Claimed pack of Claude Code skills that turn one sentence into code-drawn physics and particle simulation videos (photo-finish race, candy crusher, 2,566-bead particle series) for short-form content. Access only by commenting PACK for a DM.
+- **builtin.code video skill (PACK)**: Satisfying mirror-ball physics simulation video;
 - **Canvas assignment organiser app (name garbled)**: Third-party software that students connect to Canvas to list upcoming assignments; name could not be recovered.
 - **Caption AI**: Web tool for subtitles; exact product unclear.
 - **ChatGPT "dot" (name unclear)**: Create a personal dot in ChatGPT sidebar that researches viral posts each morning; claimed separate quota.
@@ -77,6 +79,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **Hairline**: Ambiguous name. Candidates are lucasmarkes/hairline (33 isometric line figures for React and any DOM) and Hairline-UI/hairline-icons (1,200 free React icons installed via shadcn).
 - **Help-desk to SOC analyst training lab (unnamed)**: Training lab for moving from help-desk work to SOC analyst skills; name not stated.
 - **Higgsfield editorial motion graphics skill**: Unidentified Claude Code + Higgsfield MCP skill from a creator post, claimed to make an animated explainer with scenes, voiceover and subtitles from a topic. No matching single GitHub repo was found.
+- **Identity Lock prompt commands**: Slash-style prompt commands for ChatGPT image editing that preserve facial identity.
 - **imager.com (said to show trending videos by topic)**: Creator names a site "imager.com" for finding trending videos by topic. No matching site was found; the name may be misheard.
 - **Inbox tidying AI-agent teaser (kiagenten_templates)**: German teaser about tidying your inbox with AI-agent automation; the method is gated behind commenting a keyword and no tool is named.
 - **iota mini (VST, unconfirmed)**: VST called 'iota mini', claimed by a creator as holding every kind of sound (808s, basses, bells, guitars, keys, drums) with 'angelic vibes'. A web search found no product page, so the name, vendor, URL and price are unconfirmed.
@@ -103,6 +106,7 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **Scholar2B / ScholarToBe (scholarship listing platform)**: Platform said to list scholarships with amounts and deadlines. Name given inconsistently and no match found.
 - **Scribbly (handwritten answer marking app)**: App said to read handwritten work and mark it on the page, with follow-up questions. No matching official listing found.
 - **Secret Scanner**: Blocks commits leaking API keys
+- **Show-the-agent-your-method pattern**: Teach an agent your manual research method instead of letting it plan; output saved to Notion.
 - **Skagotchi agent pet**: A day-one build of an agent pet on a microcontroller and small screen; the project and parts could not be identified.
 - **Skill Maintenance plugin (Rachael Quisel, name unconfirmed)**: Source-text-only announcement of a plugin said to keep agent skills tested and report what works and what needs fixing. No plugin with this name was found; identity not confirmed.
 - **Skydive alternatives: Freefall and OpenSky**: Freefall and OpenSky are named as computer-control alternatives to OpenAI Skydive; web search found no repo for either, and OpenSky collides with the OpenSky flight-data network.
@@ -135,6 +139,8 @@ Items where the creator did not name the tool or the details were unclear. Liste
 - **Video-editing effect teaser (creator_lucky1)**: Video-editing effect clip with no tool or technique named. It only teases a tutorial if viewers follow the account and comment 'Tutorial'.
 - **Viral-formula video skill (unnamed)**: Claude skill that applies a fear + question title + hook + open-loop formula; mentions ElevenLabs.
 - **Viral-video analysis and rewrite Claude skills (unnamed)**: Two free open-source Claude Code skills that take a viral Reel link, pull frames, transcript and on-screen text, explain why it blew up (hook, structure), rewrite it in your voice, and score and rewrite weak hooks. Neither skill was identified.
+- **viralskillstudio 3D video skill V6**: Paid/linked Claude-style 3D video skill by viralskillstudio; Claims study of 400 videos.
+- **viralskillstudio motion-graphics skill**: link by DM.
 - **W1Privé app**: App with a referral code; purpose not identified.
 - **Website design-inspiration search API for Claude ("taste")**: Claimed service that searches a library of real well-designed sites and returns notes on colours, type and style for Claude to use when building a site. Product name not found; related to taste-skill and DesignTaste only by guess.
 - **Week in Rewind (Claude plugin)**: Claude plugin announced by @plugins_for_claude that claims to recap your recorded computer activity with chosen dates, tone and focus and an optional kind roast. No repo or listing found.
