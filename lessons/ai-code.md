@@ -17,6 +17,7 @@
 - **Claude Code /team-onboarding delete bugs and agent safety**: Claude Code v2.1.317 fixed two /team-onboarding bugs: it deleted the latest guide when asked to delete one without saying which, and reported a guide deleted when the server refused. Lesson: ask which item is meant, and verify delete results.
 - **Claude Code /usage tip and 7 token-saving repos**: Tip: type /usage in Claude Code and press F to see usage details with no install. The same creator recaps 7 token-saving repos: CodeBurn, CodeGraph, RTK, claude-mem, Caveman, Graphify and Ponytail. Savings figures are each project's own claims.
 - **Claude Code 30-day scheduled tasks and loops**: Claude Code v2.1.330 raised the lifetime of recurring scheduled tasks and /loop from 7 to 30 days while the session runs. Use for read-only watchers, not unattended spend or production writes. Older tasks still stop at 7 days and must be recreated.
+- **Claude Code agent teams**: Experimental feature where one Claude Code session leads teammates that work in parallel and message each other. ([link](https://code.claude.com/docs/en/agent-teams))
 - **Claude Code AI video editor workflow**: Set up a Claude Code folder with FFmpeg, Parakeet speech-to-text, a music library and a HeyGen connector, seed it with example videos, let Claude interview you on your style, then feed it raw clips.
 - **Claude Code Stop and Notification hooks with a push notification**: A Stop hook fires when Claude finishes a turn and a Notification hook when it needs you; point both at a push notification so you stop watching the terminal. ([link](https://code.claude.com/docs/en/hooks))
 - **Claude Code v2.1.325: audit your Bash allow rules**: Claude Code 2.1.325 fixed a case where a Bash allow rule could run a different program than the one it names. Advice: update and audit your allow rules. ([link](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
@@ -55,6 +56,7 @@
 - **/buddy (Claude Code)**: Virtual pet beside the message box that reacts to your work (claim).
 - **10 local AI tools**: Ranked list of ten tools for running AI locally: Ollama, LM Studio, Jan, Open WebUI, AnythingLLM, ComfyUI, Chatterbox, Handy, Buzz and Upscayl. Includes Chatterbox details.
 - **25 LLM concepts glossary (Hindi)**: Two-minute Hindi glossary of 25 AI/LLM terms: Training, Parameters, Inference, Tokens, Embeddings, Attention, Context window, Prefill, Decode, KV cache, Paged attention, Continuous batching, Quantization, Temperature, Hallucination, Fine-tuning, LoRA, RLHF, Distillation, RAG, Vector database, Tool calling, Agents, MCP, Evals.
+- **AI Atlas**: Educational website with simplified visualizations of LLM concepts; not an official OpenAI product.
 - **AI Video Bootcamp**: Paid course on directing AI-generated UGC/product videos for brand clients; ad claims $0 ad spend landed 7 clients.
 - **ChatGPT keywords: ELI5, TL;DR, 10X**: Three keyword prompts for steering any chat LLM: ELI5 for simple explanations, TL;DR for summaries of long content, and 10X for a deep analysis of an idea.
 - **ChatGPT learning prompt shortcuts**: Ten ChatGPT prompt shortcuts for learning: ELI5, 80/20, sticky notes, Feynman, mind map, quiz me, study sheet, first principles, Socrates, schematic.
@@ -63,6 +65,8 @@
 - **Claude Code v2.1.332: skills from MCP servers (beta)**: Skills served by MCP servers appear in the slash menu as server:skill. ([link](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
 - **Claude Code v2.1.336: freeze fix and status line change**: Fixes freeze on thousands-of-lines edits; Ctrl+O shows whole diff; /help gets search. ([link](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
 - **Claude Code v2.1.347: rm guard and auto-mode allow prompt**: Refuses rm of home/whole disk/top-level system folders, even in scripts. ([link](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
+- **Claude live conversation translation**: Phone-based live interpreter mode in Claude apps
+- **Claude Opus 5.6**: Anthropic model discussed via its system card.
 - **Claude weekly-limit saving habits**: Five habits from Anthropic help pages to make the weekly limit last; Claude Code shares the same limit.
 - **Export Claude Design projects before the standalone app closes**: Deadline alert: standalone Claude Design (claude.ai/design) closes on 14 Dec 2026 and now lives inside Claude. Chats, comments and public links are not carried over; projects and design systems must be moved or exported. ([link](https://claude.com/changelog/claude-design-has-moved-into-claude))
 - **Free Kaggle GPU plus Claude in Chrome to run a Hugging Face model**: Kaggle gives free GPUs (two 16 GB T4s, ~30 h/week after phone verification); have Claude in Chrome build a notebook that runs a Hugging Face model.
@@ -73,6 +77,7 @@
 - **Kimi K3 vs Claude cost-per-task (Artificial Analysis benchmark)**: Claims the cheaper Kimi K3 averaged $10.57 per finished task with more turns than the pricier model.
 - **LLM serving scale-up playbook (8 GPUs, 70B model, 1M users)**: Interview-style walk-through: estimate load, then add continuous batching, 8-bit weights, paged KV cache, prefix caching, and route most traffic to a small model.
 - **MyGun.ai**: Site listing AI-image prompts per photo (claim); spelling of name unconfirmed. ([link](https://mygun.ai))
+- **Remote Labor Index (RLI)**: Benchmark by CAIS and Scale AI measuring whether AI agents complete real paid freelance projects to client standard. ([link](https://scale.com/blog/rli) [link2](https://epoch.ai/benchmarks/rli))
 - **Run Claude Code on DeepSeek V4.1 Flash**: Change three settings (Anthropic-compatible base URL, DeepSeek key, model name) so Claude Code runs on DeepSeek V4.1 Flash. Claimed $0.15 vs Opus $4 per M input tokens and Terminal Bench 61 vs 66. Caveat: your code goes to DeepSeek.
 - **TikTok Effect House (Generative AI / Asset Studio)**: TikTok's AR effect creation tool with text-prompt asset generation.
 - **Verify LLM facts before acting**: LLMs predict next words, so they sound equally confident when wrong; check names, numbers, dates and quotes against a real source. Trick: ask the model which facts should be double-checked, then verify those in official sources.
@@ -91,6 +96,7 @@
 - **Block-level file sync (Dropbox-style)**: Don't re-upload a whole large file for a small edit: split files into fixed-size blocks (for example 4 MB) so only the changed block is sent to storage and collaborators, saving bandwidth and storage.
 - **build-your-own-x**: GitHub collection of tutorials for recreating technologies (databases, git, shells, etc.) from scratch. ([link](https://github.com/codecrafters-io/build-your-own-x))
 - **Choosing databases by access pattern**: Interview rule: pick the store per use. Redis for OTP/cache with TTL in RAM, Elasticsearch for inverted-index fuzzy search, MongoDB for flexible documents such as menu items, MySQL for structured data.
+- **Claude Code /plugin install from git address**: Install plugins straight from git@, https:// or owner/repo
 - **Claude Code artifacts (publish session output as a live page)**: Ask Claude Code to publish a private live page on claude.ai (for example an annotated PR diff), update it in place, list with /artifacts and share with a team or via link. Needs a paid plan signed in with /login. ([link](https://code.claude.com/docs/en/artifacts))
 - **Claude Code MCP events subscription**: Experimental: Claude starts work when an MCP server pushes an event.
 - **Claude Code plugin optionalDependencies field**: Claude Code plugin manifests can list optionalDependencies so companion plugins install with the parent plugin, and each can be disabled or uninstalled independently. Recommended when a plugin works best with companions.
@@ -149,6 +155,7 @@
 - **Organise the codebase early when vibe-coding**: Lesson: a messy app (one giant file, the same login button written three times) makes the model re-read everything, grab the wrong copy and fix one duplicate, wasting tokens. Give the agent folder rules on day one: pages, components, data, one feature per folder; or ask it to reorganise an existing project.
 - **OTP system design**: OTP system outline: API gateway, secure random OTP stored in Redis with expiry and attempt limits, asynchronous delivery via Kafka and a notification service.
 - **Parking Lot low-level design (interview classic)**: Low-level design exercise built on the Single Responsibility Principle with four classes: Vehicle (type enum car/bike/truck), ParkingSpot (knows its own size and state), ParkingLot (manager that finds a spot and delegates) and Ticket (entry time and stay details). Different vehicles need different spot sizes.
+- **permissions.denyInsteadOfPrompting (Claude Code)**: settings.json option denying would-be prompts instead of blocking
 - **Polyglot persistence: pick the database per data shape**: Use a different database per data shape: relational SQL for rigid tabular data needing strong ACID consistency (such as financial transactions); NoSQL key-value for flexible, fast data like caching; wide-column stores for a constant flood of new writes. The frame is consistency versus scale.
 - **PortSwigger Web Security Academy**: Free web security training with interactive labs from the makers of Burp Suite, including an access control topic. ([link](https://portswigger.net/web-security))
 - **PostgreSQL write skew under Repeatable Read; fix with Serializable**: Repeatable Read still allows write skew (two transactions both insert and oversell seats, 101 of 100). Serializable, implemented as serializable snapshot isolation, prevents it.

@@ -62,12 +62,17 @@
 
 ## 3D & modelling
 
+- **Claude 3D Builds**: Describe, photo or sketch to printable 3D design with STL/3MF export
 - **NeDO (Neural Deformable Optimizer)**: Learned optimizer solving cloth physics per frame without simulation training data; code reportedly Apache-2.0. ([link](https://github.com/zhojyu/nedo/wiki))
 - **Quixel Megascans on Fab**: Library of photogrammetry 3D scans, free on Fab again as of Nov 2026 per press coverage; check license for commercial use. ([link](https://www.fab.com))
 
 ## Photography & image editing
 
 - **ChatGPT couple photos with style keywords**: Technique: upload a couple image to ChatGPT and type a short keyword such as Hollywood Overhead, Hollywood Lift or Hollywood Twirl to get a styled scene.
+- **Nano Banana 3**: Google's image model with object-level edits, layer splitting, hex colors and transparent backgrounds. ([link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) [link2](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/))
+- **Snapchat Bol Na Halke / Selfie Edit lens**: Viral Snapchat lens.
+- **Snapchat Favorite Pic lens**: Snapchat lens creating photo-montage video.
+- **Snapchat Vintage Slides lens**: Snapchat lens/template.
 
 ## Film-making & storytelling
 
