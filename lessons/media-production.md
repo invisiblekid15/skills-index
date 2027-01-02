@@ -39,6 +39,7 @@
 - **After Effects: day-to-night from layered Illustrator art**: Take a free vector with day and night versions, split it into layers in Illustrator, save as .ai, import into After Effects as a composition, then colour-grade the layers. The grading steps were not captured.
 - **After Effects: shape-layer morph animation (table to closet)**: Morph one object into another by redrawing the photo with shape layers (rectangle tool, eyedropper fill, no stroke), animating parts and finishing with a bounce.
 - **Animate Stories-style graphics in After Effects (teaser)**: Teaser for a YouTube tutorial on animating story-format graphics in After Effects. Only the result is shown; the steps are in the linked video, which was not watched. ([link](https://www.youtube.com/watch?v=3hyGseWmJms))
+- **collage-motion**: Skill that builds halftone paper-collage motion; a directory lists an Arcads version (runs on Arcads MCP), but its origin is unconfirmed. ([link](https://www.skills.sh/arcads-ai/skills/collage-motion))
 - **Free 6-step motion-graphics video workflow**: Six-step workflow for making motion-graphics videos free: tight AI script (~30s), free AI voiceover (ElevenLabs, Hindi), fixed design, animation (blink, bob, lip sync), light sound, Full HD render. Full guide is gated behind commenting "MOTION".
 - **Kinetic typography with Claude (free 3-step method)**: Claimed free method for motion-graphics videos: ask Claude for the style, paste a reference video or frame, then generate and fix in the browser as code. Google Antigravity can do the same.
 - **Motion graphics: squash-and-stretch logo reveal in After Effects**: 2022 tutorial: build a logo reveal in After Effects using squash and stretch (circle layer, anchor at centre, keyframes on position, circle bouncing in). Uses a paid plugin for anchor and easing tools. Only the first ~75 s was transcribed.
@@ -61,11 +62,17 @@
 
 ## 3D & modelling
 
+- **Claude 3D Builds**: Describe, photo or sketch to printable 3D design with STL/3MF export
+- **NeDO (Neural Deformable Optimizer)**: Learned optimizer solving cloth physics per frame without simulation training data; code reportedly Apache-2.0. ([link](https://github.com/zhojyu/nedo/wiki))
 - **Quixel Megascans on Fab**: Library of photogrammetry 3D scans, free on Fab again as of Nov 2026 per press coverage; check license for commercial use. ([link](https://www.fab.com))
 
 ## Photography & image editing
 
 - **ChatGPT couple photos with style keywords**: Technique: upload a couple image to ChatGPT and type a short keyword such as Hollywood Overhead, Hollywood Lift or Hollywood Twirl to get a styled scene.
+- **Nano Banana 3**: Google's image model with object-level edits, layer splitting, hex colors and transparent backgrounds. ([link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) [link2](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/))
+- **Snapchat Bol Na Halke / Selfie Edit lens**: Viral Snapchat lens.
+- **Snapchat Favorite Pic lens**: Snapchat lens creating photo-montage video.
+- **Snapchat Vintage Slides lens**: Snapchat lens/template.
 
 ## Film-making & storytelling
 

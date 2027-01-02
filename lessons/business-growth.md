@@ -85,8 +85,10 @@
 - **EIC Accelerator**: EU Innovation Council funding for scaling innovative startups, claimed at up to EUR 2.5M grant without giving up equity. An equity component may exist; not checked.
 - **Empty states: educate and delight (Slack sad-emoji example)**: 2017 product tip: use your own product to educate users. Example is Slack showing a sad emoji when emoji search finds nothing (empty-state microcopy).
 - **EXIST-Gründungsstipendium**: German federal programme paying founders a monthly stipend (EUR 1,000-3,000 by qualification) for about 12 months, plus material and coaching budgets. Aimed at students, graduates and researchers with innovative ideas. ([link](https://exist.de/en/programm/gruendungsstipendium/faq/))
+- **GoPractice**: Course platform for product analytics, metrics and experimentation.
 - **Gründungsbonus Plus (Berlin)**: Berlin start-up grant said to cover up to 50% of eligible costs, up to EUR 50,000. Not checked against an official source.
 - **Leading without authority as a product manager**: Technique for product managers with no direct reports: state the goal, ask the expert (engineer, designer) for their opinion, and involve people in building the solution.
+- **Marty Cagan product books**: Books on the product role.
 - **Meesho checkout UX to reduce fake COD returns**: Lesson on Meesho checkout design: cost-efficient badges, tooltips, exchange-policy trust badges, discount badges and nudges to prepaid, plus an Ask friends to pay QR link for users without payment methods.
 - **New PM first 90 days: listen first, ask the problem, partner with engineers**: Avoid shipping in week one (listen for a month to users, devs, sales, support), saying yes to everyone (ask what problem is being solved) and treating engineers as a delivery team.
 - **Olive Young beauty-profile filter pattern**: Product pattern: the Olive Young Global app stores skin tone, type and concerns once, then a single toggle filters products and reviews to matching people and items. Principle: capture user attributes once and apply them as a one-tap filter across catalogue and reviews.
@@ -96,6 +98,7 @@
 - **PM Product Sense interview framework (7 steps)**: Seven steps: clarify the question, identify the user, define the problem, brainstorm solutions, prioritize by impact vs effort, define success metrics, summarize the recommendation. Interviewers grade structured thinking.
 - **PM technical literacy: APIs, build effort, data, system basics**: PMs need not code but should know APIs, how products are built (quick vs hard changes), data and metrics, and system basics. The full list is gated behind a comment.
 - **Prioritise a funnel: cheapest to fix, fastest to test, highest leverage**: When every stage loses 50%, do not chase the biggest bar; fix the stage that is cheapest to fix, fastest to test and highest leverage (the creator's answer: payment completion).
+- **Product Playbook (Dan Olson)**: Resource on building a product from scratch.
 - **Rework (book by Jason Fried and David Heinemeier Hansson)**: Short contrarian 2010 business book from 37signals/Basecamp: skip planning and funding, ship small, stay profitable, avoid meetings and build for real customers. Suited to bootstrapping a startup or small product business.
 - **Rocket.new shutdown and app-builder resilience**: Rocket (rocket.new, formerly DhiWise), an Indian AI app builder, announced a shutdown: building off from 6 Dec 2026, platform closing 31 Dec 2026 with hosted sites going offline. Lesson: on day one connect GitHub or export code, keep your own domain and DNS, and know how to redeploy.
 - **Sell before you build**: Creator lesson: validate demand with a waitlist, deposit or pre-order before building; if nobody pays you saved a year. Cites unverified GTA 6 pre-launch figures.
@@ -127,6 +130,7 @@
 - **Story Bank for PM interviews with ChatGPT**: Instead of rehearsing answers, build a Story Bank: brain-dump every project, launch, failure and conflict into ChatGPT; bucket stories by competency; per story capture Situation, Problem, Actions, Decisions, Metrics, Lessons; then ask the bank for the strongest examples for any question.
 - **Swagbucks**: Rewards site paying for surveys and videos.
 - **Toluna Pulse**: Survey app.
+- **Upwork In-Demand Skills 2026 report**: Upwork report (2026-02-04) on fastest-growing skills; growth figures measure freelancer earnings, not job counts. ([link](https://investors.upwork.com/news-releases/news-release-details/upworks-demand-skills-2026-demand-top-ai-skills-more-doubles-ai))
 
 ## Public speaking & communication
 
@@ -143,5 +147,6 @@
 
 - **12-week planning instead of 12-month plans**: Procrastinators may do better with 12-week quarterly planning than 12-month plans.
 - **9 GitHub repos replacing paid software**: List of open-source alternatives to paid tools: OpenHiggsField, VoiceStudio, OpenSEO, AppFlowy, OpenWhispr, OpenProject, Cal.com, Chatwoot and Cap. The $3,570/year saving is a creator claim. ([link](https://github.com/AppFlowy-IO/AppFlowy) [link2](https://github.com/OpenWhispr/openwhispr) [link3](https://github.com/calcom/cal.diy))
+- **Android Notification History**: Built-in Android setting that logs recent notifications, so deleted-message notifications can still be read.
 - **Self-hosted alternatives to paid apps (jesse_ai_ list)**: Creator listing free self-hosted replacements: Zapier to n8n, Notion to AppFlowy, Adobe Acrobat to Stirling-PDF, ElevenLabs to Voicebox. Most need a small server and some are free for personal use only. Five more alternatives were DM-only and unidentified. ([link](https://github.com/AppFlowy-IO/AppFlowy) [link2](https://github.com/jamiepine/voicebox))
 - **Time audit (Alex Hormozi)**: Most people do not waste time on purpose, they just do not track it. Break the day into 15-minute blocks and write down exactly what you did in each block to see where the time goes.

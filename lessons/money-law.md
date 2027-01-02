@@ -27,6 +27,7 @@
 - **India: railway liable when confirmed seat is occupied**: Creator claim (not advice) that a District Consumer Commission held the railway must give confirmed passengers a safe journey and ordered compensation of about Rs 50,000 plus Rs 25,000 costs.
 - **India: suspension of sentence during appeal**: Creator claim (not advice) that after a conviction under Indian criminal law a person can appeal and apply for suspension of sentence, a bail-like pause until the appeal is decided.
 - **Legal traps when shipping AI-built products**: Creator's list of four compliance traps: EU AI Act chatbot disclosure, CAN-SPAM email rules, ADA web accessibility lawsuits, and US Copyright Office authorship of AI prompts. Checklist: AI label, unsubscribe footer, aria labels, real human edits. Not legal advice.
+- **US Copyright Office AI report Part 2**: Copyright and Artificial Intelligence Part 2: Copyrightability (29 Jan 2025).
 
 ## Real estate & property
 
